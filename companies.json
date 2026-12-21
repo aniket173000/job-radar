@@ -36,13 +36,9 @@
  },
  {
   "name": "ServiceNow",
-  "type": "html",
-  "url": "https://careers.servicenow.com/jobs/?page={page}&search=software%20engineer&country=India",
-  "link_re": "/jobs/\\d{6,}/[^\"'#?]+",
-  "base": "https://careers.servicenow.com",
-  "prefiltered": false,
-  "pages": 3,
-  "careers_url": "https://careers.servicenow.com/jobs/?search=software%20engineer&country=India"
+  "careers_url": "https://careers.servicenow.com/jobs/?search=software%20engineer&country=India",
+  "type": "chrome",
+  "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
  },
  {
   "name": "MongoDB",
@@ -73,13 +69,9 @@
  },
  {
   "name": "Intuit",
-  "type": "html",
-  "url": "https://jobs.intuit.com/search-jobs/software%20engineer/27595/1?p={page}",
-  "link_re": "/job/bengaluru/[^\"']+/27595/\\d+",
-  "base": "https://jobs.intuit.com",
-  "prefiltered": true,
-  "pages": 3,
-  "careers_url": "https://jobs.intuit.com/search-jobs/software%20engineer/27595/1"
+  "careers_url": "https://jobs.intuit.com/search-jobs/software%20engineer/27595/1",
+  "type": "chrome",
+  "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
  },
  {
   "name": "Twilio",
@@ -572,13 +564,9 @@
  },
  {
   "name": "SAP Labs",
-  "type": "html",
-  "url": "https://jobs.sap.com/search/?q=developer&locationsearch=Bangalore&startrow={row}",
-  "link_re": "/job/[^\"']+/\\d+/?",
-  "base": "https://jobs.sap.com",
-  "prefiltered": true,
-  "pages": 3,
-  "careers_url": "https://jobs.sap.com/go/Developer-Jobs-in-Bangalore/896601/"
+  "careers_url": "https://jobs.sap.com/go/Developer-Jobs-in-Bangalore/896601/",
+  "type": "chrome",
+  "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
  },
  {
   "name": "Delhivery",

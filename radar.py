@@ -112,14 +112,37 @@ def ashby(c):
     return out
 
 
+LOC_FACET = re.compile(r"\bindia\b|bengaluru|bangalore", re.I)
+
+
+def india_facets(facets, param=None, found=None):
+    """Walk Workday's facet tree and collect {facetParameter: [ids]} for India / Bengaluru values."""
+    found = {} if found is None else found
+    for f in facets or []:
+        p = f.get("facetParameter", param)
+        if f.get("id") and LOC_FACET.search(f.get("descriptor", "")):
+            found.setdefault(p, []).append(f["id"])
+        india_facets(f.get("values"), p, found)
+    # A country facet is enough; city facets only when no country facet exists.
+    country = {k: v for k, v in found.items() if "country" in (k or "").lower()}
+    return country or found
+
+
 def workday(c):
     base = f"https://{c['tenant']}.wd{c['wd']}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{c['tenant']}/{c['site']}/jobs"
+    hdr = {"Origin": base, "Referer": f"{base}/{c['site']}", "Accept-Language": "en-US,en;q=0.9"}
+    q = c.get("search", "software engineer")
+    time.sleep(6)  # Workday rate-limits GitHub's IPs across all tenants, so go slowly
+    first = json.loads(req(api, {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": q}, hdr))
+    facets = india_facets(first.get("facets"))
+    # Location words in searchText only match descriptions, so prefer the India location filter.
+    searches = [(facets, q)] if facets else [({}, q + " Bangalore"), ({}, q + " India")]
     out = []
-    for q in [c.get("search", "software engineer") + " Bangalore"]:
+    for applied, text in searches:
         for off in range(0, 100, 20):
-            time.sleep(2)  # Workday rate-limits by source IP across all tenants
-            d = json.loads(req(api, {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}))
+            time.sleep(6)
+            d = json.loads(req(api, {"appliedFacets": applied, "limit": 20, "offset": off, "searchText": text}, hdr))
             posts = d.get("jobPostings", [])
             for j in posts:
                 out.append(job(c, j.get("title"), j.get("locationsText"),
