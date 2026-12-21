@@ -1,0 +1,1385 @@
+[
+ {
+  "name": "100ms",
+  "type": "lever",
+  "token": "100ms",
+  "careers_url": "https://jobs.lever.co/100ms",
+  "note": "11 jobs Bengaluru; PM AI Agents posted"
+ },
+ {
+  "name": "Acceldata",
+  "type": "lever",
+  "token": "acceldata",
+  "careers_url": "https://jobs.lever.co/acceldata",
+  "note": "41 jobs; product ops roles seen"
+ },
+ {
+  "name": "ACKO",
+  "type": "kula",
+  "token": "acko",
+  "careers_url": "https://careers.kula.ai/acko",
+  "note": "19 jobs Bengaluru; no PM roles today"
+ },
+ {
+  "name": "Adobe",
+  "type": "workday",
+  "tenant": "adobe",
+  "wd": 5,
+  "site": "external_experienced",
+  "careers_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+ },
+ {
+  "name": "AiDash",
+  "type": "lever",
+  "token": "aidash",
+  "careers_url": "https://jobs.lever.co/aidash"
+ },
+ {
+  "name": "AiPrise",
+  "type": "ashby",
+  "token": "aiprise",
+  "careers_url": "https://jobs.ashbyhq.com/aiprise",
+  "note": "Bengaluru; Senior PM seen in search"
+ },
+ {
+  "name": "Amadeus",
+  "type": "workday",
+  "tenant": "amadeus",
+  "wd": "502",
+  "site": "jobs",
+  "careers_url": "https://amadeus.wd502.myworkdayjobs.com/jobs",
+  "note": "Workday URL from amadeus.com Bengaluru careers page; API not fetched (POST only)",
+  "search": "product"
+ },
+ {
+  "name": "apna",
+  "type": "workable",
+  "token": "apna",
+  "careers_url": "https://apply.workable.com/apna",
+  "note": "Workable widget API OK (77 jobs incl. Associate Product Manager Bengaluru); needs workable fetcher, else manual"
+ },
+ {
+  "name": "AppsForBharat",
+  "type": "kula",
+  "token": "appsforbharat",
+  "careers_url": "https://careers.kula.ai/appsforbharat"
+ },
+ {
+  "name": "Aspora",
+  "type": "ashby",
+  "token": "aspora",
+  "careers_url": "https://www.ycombinator.com/companies/aspora/jobs",
+  "note": "Ashby API answers but 0 jobs today; also check YC page"
+ },
+ {
+  "name": "Atlan",
+  "type": "ashby",
+  "token": "atlan",
+  "careers_url": "https://jobs.ashbyhq.com/atlan",
+  "note": "API live; no product titles in first page"
+ },
+ {
+  "name": "Atlassian",
+  "type": "atlassian",
+  "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
+  "note": "iCIMS outage since 2026-12-17 paused applications"
+ },
+ {
+  "name": "Atomicwork",
+  "type": "greenhouse",
+  "token": "atomicwork",
+  "careers_url": "https://job-boards.greenhouse.io/atomicwork",
+  "note": "17 jobs; PM Platform, Bangalore"
+ },
+ {
+  "name": "Autodesk",
+  "type": "workday",
+  "tenant": "autodesk",
+  "wd": 1,
+  "site": "Ext",
+  "careers_url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
+ },
+ {
+  "name": "Bluevine India",
+  "type": "greenhouse",
+  "token": "bluevineindia",
+  "careers_url": "https://job-boards.greenhouse.io/bluevineindia",
+  "note": "2 jobs; PM II Bengaluru"
+ },
+ {
+  "name": "Bolna AI",
+  "type": "ashby",
+  "token": "bolna",
+  "careers_url": "https://jobs.ashbyhq.com/bolna",
+  "note": "Product Manager Bengaluru"
+ },
+ {
+  "name": "Branch International",
+  "type": "applytojob",
+  "token": "branchinternational",
+  "careers_url": "https://branchinternational.applytojob.com/apply",
+  "note": "JazzHR OK; Associate PM (Remote) listed"
+ },
+ {
+  "name": "Canonical",
+  "type": "greenhouse",
+  "token": "canonical",
+  "careers_url": "https://canonical.com/careers",
+  "note": "API OK; mostly remote/home-based roles"
+ },
+ {
+  "name": "Cashfree Payments",
+  "type": "html",
+  "url": "https://careers.kula.ai/cashfree",
+  "link_re": "/cashfree/\\d+-[^\"'?]+",
+  "base": "https://careers.kula.ai",
+  "prefiltered": false,
+  "loc_from_context": true,
+  "pages": 1,
+  "careers_url": "https://careers.kula.ai/cashfree",
+  "extra": true,
+  "note": "copied from job-radar companies.json"
+ },
+ {
+  "name": "CleverTap",
+  "type": "lever",
+  "token": "clevertap",
+  "careers_url": "https://jobs.lever.co/clevertap",
+  "note": "31 jobs; no PM titles today"
+ },
+ {
+  "name": "CloudSEK",
+  "type": "greenhouse",
+  "token": "cloudsek",
+  "careers_url": "https://job-boards.greenhouse.io/cloudsek",
+  "note": "19 jobs Bengaluru; product specialist/PMM roles"
+ },
+ {
+  "name": "CommerceIQ",
+  "type": "greenhouse",
+  "token": "commerceiq",
+  "careers_url": "https://job-boards.greenhouse.io/commerceiq"
+ },
+ {
+  "name": "Couchbase",
+  "type": "greenhouse",
+  "token": "couchbaseinc",
+  "careers_url": "https://job-boards.greenhouse.io/couchbaseinc",
+  "note": "Went private (Haveli) in 2025; copied from job-radar companies.json"
+ },
+ {
+  "name": "CRED",
+  "type": "lever",
+  "token": "cred",
+  "careers_url": "https://jobs.lever.co/cred",
+  "note": "Lever API OK"
+ },
+ {
+  "name": "Databricks",
+  "type": "greenhouse",
+  "token": "databricks",
+  "careers_url": "https://www.databricks.com/company/careers/open-positions"
+ },
+ {
+  "name": "DevRev",
+  "type": "greenhouse",
+  "token": "devrev",
+  "careers_url": "https://job-boards.greenhouse.io/devrev",
+  "note": "42 jobs; no Bengaluru product titles today"
+ },
+ {
+  "name": "Diligent",
+  "type": "greenhouse",
+  "token": "diligentcorporation",
+  "careers_url": "https://job-boards.greenhouse.io/diligentcorporation",
+  "note": "APM job URL seen in search; fetch rate-limited"
+ },
+ {
+  "name": "Dozee",
+  "type": "lever",
+  "token": "dozee",
+  "careers_url": "https://jobs.lever.co/dozee"
+ },
+ {
+  "name": "Drivetrain",
+  "type": "lever",
+  "token": "drivetrain",
+  "careers_url": "https://jobs.lever.co/drivetrain"
+ },
+ {
+  "name": "Ema",
+  "type": "ashby",
+  "token": "ema",
+  "careers_url": "https://jobs.ashbyhq.com/ema",
+  "note": "India roles Bengaluru; PM posted before"
+ },
+ {
+  "name": "Emergent",
+  "type": "greenhouse",
+  "token": "emergentlabsinc",
+  "careers_url": "https://job-boards.greenhouse.io/emergentlabsinc",
+  "note": "53 jobs; Bengaluru"
+ },
+ {
+  "name": "Enterpret",
+  "type": "greenhouse",
+  "token": "enterpret",
+  "careers_url": "https://job-boards.greenhouse.io/enterpret",
+  "note": "14 jobs; Bengaluru"
+ },
+ {
+  "name": "Epifi / Fi Money",
+  "type": "lever",
+  "token": "epifi",
+  "careers_url": "https://jobs.lever.co/epifi"
+ },
+ {
+  "name": "Ethos Life",
+  "type": "greenhouse",
+  "token": "ethoslife",
+  "careers_url": "https://job-boards.greenhouse.io/ethoslife"
+ },
+ {
+  "name": "FamPay",
+  "type": "lever",
+  "token": "fampay",
+  "careers_url": "https://jobs.lever.co/fampay"
+ },
+ {
+  "name": "Freshworks",
+  "type": "smartrecruiters",
+  "id": "Freshworks",
+  "careers_url": "https://careers.smartrecruiters.com/Freshworks"
+ },
+ {
+  "name": "Glance (InMobi)",
+  "type": "greenhouse",
+  "token": "glance",
+  "careers_url": "https://job-boards.greenhouse.io/glance",
+  "note": "34 jobs; Product Analyst II Bangalore"
+ },
+ {
+  "name": "Glean",
+  "type": "greenhouse",
+  "token": "gleanwork",
+  "careers_url": "https://job-boards.greenhouse.io/gleanwork"
+ },
+ {
+  "name": "Glomopay",
+  "type": "ashby",
+  "token": "glomo",
+  "careers_url": "https://jobs.ashbyhq.com/glomo",
+  "note": "Associate PM / PM at Bengaluru HQ"
+ },
+ {
+  "name": "Goodera",
+  "type": "kula",
+  "token": "goodera",
+  "careers_url": "https://careers.kula.ai/goodera",
+  "note": "31 jobs Bengaluru; no product roles today"
+ },
+ {
+  "name": "Google",
+  "type": "google_html",
+  "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Bengaluru%20India&q=product%20manager"
+ },
+ {
+  "name": "Grab",
+  "type": "smartrecruiters",
+  "id": "Grab",
+  "careers_url": "https://grab.careers/jobs/"
+ },
+ {
+  "name": "Groww",
+  "type": "html",
+  "careers_url": "https://job-boards.eu.greenhouse.io/groww",
+  "urls": [
+   "https://job-boards.eu.greenhouse.io/groww",
+   "https://job-boards.eu.greenhouse.io/growwreferrals"
+  ],
+  "link_re": "/(?:groww|growwreferrals)/jobs/\\d+",
+  "base": "https://job-boards.eu.greenhouse.io",
+  "prefiltered": true,
+  "pages": 1,
+  "note": "EU Greenhouse board pages (the EU API host does not exist)"
+ },
+ {
+  "name": "Gushwork",
+  "type": "lever",
+  "token": "gushwork",
+  "careers_url": "https://jobs.lever.co/gushwork"
+ },
+ {
+  "name": "H1",
+  "type": "lever",
+  "token": "h1",
+  "careers_url": "https://jobs.lever.co/h1"
+ },
+ {
+  "name": "HackerRank",
+  "type": "greenhouse",
+  "token": "hackerrank",
+  "careers_url": "https://job-boards.greenhouse.io/hackerrank",
+  "note": "32 jobs; Product Analyst II Bangalore"
+ },
+ {
+  "name": "Headout",
+  "type": "ashby",
+  "token": "headout",
+  "careers_url": "https://jobs.ashbyhq.com/headout",
+  "note": "API OK; Product Analyst (Bengaluru) listed"
+ },
+ {
+  "name": "Hevo Data",
+  "type": "lever",
+  "token": "hevodata",
+  "careers_url": "https://jobs.lever.co/hevodata"
+ },
+ {
+  "name": "HighLevel",
+  "type": "lever",
+  "token": "gohighlevel",
+  "careers_url": "https://jobs.lever.co/gohighlevel"
+ },
+ {
+  "name": "Infineon",
+  "type": "eightfold",
+  "host": "jobs.infineon.com",
+  "domain": "infineon.com",
+  "careers_url": "https://jobs.infineon.com/careers",
+  "note": "Eightfold pcsx API OK; Product Owner roles in Bangalore"
+ },
+ {
+  "name": "InMobi",
+  "type": "greenhouse",
+  "token": "inmobi",
+  "careers_url": "https://job-boards.greenhouse.io/inmobi",
+  "note": "80 jobs; Product Analyst II + APM history, Bangalore"
+ },
+ {
+  "name": "Innovaccer",
+  "type": "greenhouse",
+  "token": "innovaccer",
+  "careers_url": "https://job-boards.greenhouse.io/innovaccer",
+  "note": "board page lists 85 jobs (boards-api fetch errored once); mostly Noida"
+ },
+ {
+  "name": "Instawork",
+  "type": "greenhouse",
+  "token": "instawork",
+  "careers_url": "https://job-boards.greenhouse.io/instawork"
+ },
+ {
+  "name": "Interview Kickstart",
+  "type": "greenhouse",
+  "token": "interviewkickstart",
+  "careers_url": "https://job-boards.greenhouse.io/interviewkickstart",
+  "note": "Board page OK (Product Management depts); boards-api fetch errored from here, retest in script"
+ },
+ {
+  "name": "Jar",
+  "type": "applytojob",
+  "token": "changejar",
+  "careers_url": "https://changejar.applytojob.com/apply"
+ },
+ {
+  "name": "Josys",
+  "type": "ashby",
+  "token": "josys",
+  "careers_url": "https://jobs.ashbyhq.com/josys",
+  "note": "Senior PM Bangalore seen in search"
+ },
+ {
+  "name": "JoVE",
+  "type": "workable",
+  "token": "jove",
+  "careers_url": "https://apply.workable.com/jove",
+  "note": "Workable widget API OK; AI Product Manager Bengaluru/Gurugram listed; needs workable fetcher, else manual"
+ },
+ {
+  "name": "JPMorgan Chase",
+  "type": "oracle_hcm",
+  "host": "jpmc.fa.oraclecloud.com",
+  "site": "CX_1001",
+  "careers_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?location=India"
+ },
+ {
+  "name": "Karya",
+  "type": "greenhouse",
+  "token": "karya",
+  "careers_url": "https://job-boards.greenhouse.io/karya",
+  "note": "API OK (19 jobs, Bengaluru)"
+ },
+ {
+  "name": "Kenko AI",
+  "type": "lever",
+  "token": "kenko",
+  "careers_url": "https://jobs.lever.co/kenko",
+  "note": "5 jobs Bangalore; Product Analyst posted before"
+ },
+ {
+  "name": "Kotak Mahindra Bank",
+  "type": "oracle_hcm",
+  "host": "hcbt.fa.em2.oraclecloud.com",
+  "site": "CX",
+  "careers_url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+  "note": "Oracle site link seen on kotak.bank.in careers page; REST API fetch errored from here"
+ },
+ {
+  "name": "LetsTransport",
+  "type": "freshteam",
+  "token": "letstransport",
+  "careers_url": "https://letstransport.freshteam.com/jobs",
+  "note": "3 jobs; Product Manager Bengaluru"
+ },
+ {
+  "name": "Lokal",
+  "type": "workable",
+  "token": "lokal-app",
+  "careers_url": "https://apply.workable.com/lokal-app",
+  "note": "Workable widget API OK (70 jobs, PM roles Bengaluru); needs workable fetcher, else manual"
+ },
+ {
+  "name": "Meesho",
+  "type": "lever",
+  "token": "meesho",
+  "careers_url": "https://jobs.lever.co/meesho"
+ },
+ {
+  "name": "Mindtickle",
+  "type": "lever",
+  "token": "mindtickle",
+  "careers_url": "https://jobs.lever.co/mindtickle",
+  "note": "18 jobs; Pune/Bengaluru product roles"
+ },
+ {
+  "name": "MiQ",
+  "type": "greenhouse",
+  "token": "miqdigital",
+  "careers_url": "https://job-boards.greenhouse.io/miqdigital",
+  "note": "API OK (47 jobs)"
+ },
+ {
+  "name": "MiQ Digital",
+  "type": "greenhouse",
+  "token": "miqdigital",
+  "careers_url": "https://job-boards.greenhouse.io/miqdigital",
+  "note": "47 jobs (China PMs); also Workday tenant miqdigital wd3 site MiQ_Careers has a Bengaluru PM job - may be migrating"
+ },
+ {
+  "name": "Multiplier",
+  "type": "kula",
+  "token": "usemultiplier",
+  "careers_url": "https://careers.kula.ai/usemultiplier",
+  "note": "~99 jobs; Senior PM Bengaluru"
+ },
+ {
+  "name": "Myntra",
+  "type": "greenhouse",
+  "token": "myntra",
+  "careers_url": "https://job-boards.greenhouse.io/myntra",
+  "note": "Many job-boards.greenhouse.io/myntra/jobs/... URLs in search; board fetch errored from here"
+ },
+ {
+  "name": "Neuron7.ai",
+  "type": "lever",
+  "token": "neuron7",
+  "careers_url": "https://jobs.lever.co/neuron7",
+  "note": "20 jobs; Lead PM Bengaluru"
+ },
+ {
+  "name": "Nielsen / Gracenote",
+  "type": "smartrecruiters",
+  "id": "TheNielsenCompany",
+  "careers_url": "https://jobs.smartrecruiters.com/TheNielsenCompany",
+  "note": "Senior PM II Bengaluru job page live; SR API is robots-blocked for WebFetch only"
+ },
+ {
+  "name": "Nium",
+  "type": "lever",
+  "token": "nium",
+  "careers_url": "https://jobs.lever.co/nium",
+  "note": "40 jobs; India roles Mumbai/Bengaluru"
+ },
+ {
+  "name": "Observe.AI",
+  "type": "greenhouse",
+  "token": "observeai",
+  "careers_url": "https://job-boards.greenhouse.io/observeai",
+  "note": "9 jobs; no product titles today"
+ },
+ {
+  "name": "OneTrust",
+  "type": "greenhouse",
+  "token": "onetrust",
+  "careers_url": "https://job-boards.greenhouse.io/onetrust",
+  "note": "Bengaluru PM roles seen in search; none on first API page"
+ },
+ {
+  "name": "PayPal",
+  "type": "eightfold",
+  "host": "paypal.eightfold.ai",
+  "domain": "paypal.com",
+  "careers_url": "https://paypal.eightfold.ai/careers?domain=paypal.com&location=Bangalore"
+ },
+ {
+  "name": "Paytm (One97)",
+  "type": "lever",
+  "token": "paytm",
+  "careers_url": "https://jobs.lever.co/paytm"
+ },
+ {
+  "name": "PhonePe (Walmart)",
+  "type": "smartrecruiters",
+  "id": "PHONEPELIMITED",
+  "careers_url": "https://careers.smartrecruiters.com/PHONEPELIMITED"
+ },
+ {
+  "name": "Plivo",
+  "type": "lever",
+  "token": "plivo",
+  "careers_url": "https://jobs.lever.co/plivo",
+  "note": "12 jobs all Bangalore; no product roles today"
+ },
+ {
+  "name": "Plum",
+  "type": "kula",
+  "token": "plumhq",
+  "careers_url": "https://careers.kula.ai/plumhq",
+  "note": "24 jobs, all Bengaluru"
+ },
+ {
+  "name": "Postman",
+  "type": "workday",
+  "tenant": "postman",
+  "wd": 108,
+  "site": "careers",
+  "careers_url": "https://postman.wd108.myworkdayjobs.com/careers",
+  "note": "Moved from Greenhouse to Workday"
+ },
+ {
+  "name": "Prodigal",
+  "type": "greenhouse",
+  "token": "prodigal",
+  "careers_url": "https://job-boards.greenhouse.io/prodigal"
+ },
+ {
+  "name": "project44",
+  "type": "greenhouse",
+  "token": "project44",
+  "careers_url": "https://job-boards.greenhouse.io/project44",
+  "note": "27 jobs; Bengaluru product design intern"
+ },
+ {
+  "name": "Razorpay",
+  "type": "greenhouse",
+  "token": "razorpaysoftwareprivatelimited",
+  "careers_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
+  "note": "copied from job-radar companies.json"
+ },
+ {
+  "name": "Rubrik",
+  "type": "greenhouse",
+  "token": "rubrik",
+  "careers_url": "https://www.rubrik.com/company/careers/departments",
+  "note": "copied from job-radar companies.json"
+ },
+ {
+  "name": "Salesforce",
+  "type": "workday",
+  "tenant": "salesforce",
+  "wd": 12,
+  "site": "External_Career_Site",
+  "careers_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+ },
+ {
+  "name": "Sarvam AI",
+  "type": "ashby",
+  "token": "sarvam",
+  "careers_url": "https://jobs.ashbyhq.com/sarvam"
+ },
+ {
+  "name": "Simpplr",
+  "type": "greenhouse",
+  "token": "simpplr",
+  "careers_url": "https://job-boards.greenhouse.io/simpplr",
+  "note": "3 jobs; Senior PM Bengaluru/Gurugram"
+ },
+ {
+  "name": "slice",
+  "type": "kula",
+  "token": "slice",
+  "careers_url": "https://careers.kula.ai/slice"
+ },
+ {
+  "name": "SpotDraft",
+  "type": "ashby",
+  "token": "spotdraft",
+  "careers_url": "https://jobs.ashbyhq.com/spotdraft",
+  "note": "PM roles at Bengaluru HQ; APM posted before"
+ },
+ {
+  "name": "Sprinto",
+  "type": "lever",
+  "token": "Sprinto",
+  "careers_url": "https://jobs.lever.co/Sprinto"
+ },
+ {
+  "name": "Stable Money",
+  "type": "lever",
+  "token": "stable-money1",
+  "careers_url": "https://jobs.lever.co/stable-money1",
+  "note": "token from real job URLs; board unverified"
+ },
+ {
+  "name": "Stripe",
+  "type": "greenhouse",
+  "token": "stripe",
+  "careers_url": "https://stripe.com/jobs/search?office_locations=Asia+Pacific--Bengaluru"
+ },
+ {
+  "name": "Swiggy",
+  "type": "smartrecruiters",
+  "id": "SWIGGY",
+  "careers_url": "https://careers.swiggy.in/",
+  "note": "SmartRecruiters id unverified via API"
+ },
+ {
+  "name": "Target",
+  "type": "html",
+  "url": "https://indiajobs.target.com/search-jobs?p={page}",
+  "link_re": "/job/bengaluru/[^\"']+/34386/\\d+",
+  "base": "https://indiajobs.target.com",
+  "prefiltered": true,
+  "pages": 5,
+  "careers_url": "https://indiajobs.target.com/search-jobs",
+  "note": "copied from job-radar companies.json"
+ },
+ {
+  "name": "Tide",
+  "type": "greenhouse",
+  "token": "tide",
+  "careers_url": "https://job-boards.greenhouse.io/tide",
+  "note": "72 jobs; India product analysts in Bengaluru/Hyderabad/NCR"
+ },
+ {
+  "name": "Truckbook",
+  "type": "freshteam",
+  "token": "truckbook",
+  "careers_url": "https://truckbook.freshteam.com/jobs"
+ },
+ {
+  "name": "Truecaller",
+  "type": "greenhouse",
+  "token": "truecaller",
+  "careers_url": "https://job-boards.greenhouse.io/truecaller"
+ },
+ {
+  "name": "Turing",
+  "type": "greenhouse",
+  "token": "turing",
+  "careers_url": "https://job-boards.greenhouse.io/turing",
+  "note": "API OK (48 jobs); mostly US/remote"
+ },
+ {
+  "name": "Uber",
+  "type": "oracle_hcm",
+  "host": "iaziqy.fa.ocs.oraclecloud.com",
+  "site": "UberCareers",
+  "job_url": "https://jobs.uber.com/en/jobs/{id}/",
+  "careers_url": "https://jobs.uber.com/en/jobs/"
+ },
+ {
+  "name": "Uniphore",
+  "type": "lever",
+  "token": "uniphore",
+  "careers_url": "https://jobs.lever.co/uniphore",
+  "note": "job URL verified (Senior AI PM Bangalore); board page fetch errored"
+ },
+ {
+  "name": "Upstox",
+  "type": "lever",
+  "token": "upstox",
+  "careers_url": "https://jobs.lever.co/upstox",
+  "note": "Lever board OK (6 jobs, matches upstox.com/careers)"
+ },
+ {
+  "name": "Visa",
+  "type": "workday",
+  "tenant": "visa",
+  "wd": 5,
+  "site": "Visa",
+  "careers_url": "https://visa.wd5.myworkdayjobs.com/Visa"
+ },
+ {
+  "name": "Walmart Global Tech",
+  "type": "workday",
+  "tenant": "walmart",
+  "wd": 504,
+  "site": "WalmartExternal",
+  "careers_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal"
+ },
+ {
+  "name": "Warner Music Group",
+  "type": "lever",
+  "token": "wmg",
+  "careers_url": "https://jobs.lever.co/wmg",
+  "note": "job URL verified: Product Manager Bangalore"
+ },
+ {
+  "name": "Wing Assistant",
+  "type": "lever",
+  "token": "getwingapp",
+  "careers_url": "https://jobs.lever.co/getwingapp"
+ },
+ {
+  "name": "Zamp",
+  "type": "kula",
+  "token": "zamp-ai",
+  "careers_url": "https://careers.kula.ai/zamp-ai"
+ },
+ {
+  "name": "Zeta",
+  "type": "lever",
+  "token": "zeta",
+  "careers_url": "https://jobs.lever.co/zeta",
+  "note": "32 jobs; Product Manager II Bangalore"
+ },
+ {
+  "name": "Zolve",
+  "type": "freshteam",
+  "token": "zolve",
+  "careers_url": "https://zolve.freshteam.com/jobs",
+  "note": "18 jobs Bengaluru; PM Growth posted before"
+ },
+ {
+  "name": "Affle",
+  "type": "chrome",
+  "careers_url": "https://affle.com/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "Akamai",
+  "type": "chrome",
+  "careers_url": "https://jobs.akamai.com/en/sites/CX_1/jobs?keyword=product&location=India&locationLevel=country",
+  "note": "Oracle site, host unknown"
+ },
+ {
+  "name": "Alaan",
+  "type": "chrome",
+  "careers_url": "https://ats.rippling.com/alaan-careers/jobs",
+  "note": "Rippling (403 to scripts)"
+ },
+ {
+  "name": "Ather Energy",
+  "type": "chrome",
+  "careers_url": "https://careers.atherenergy.com/jobs",
+  "note": "own site; APM/PM software Bengaluru"
+ },
+ {
+  "name": "Awign",
+  "type": "chrome",
+  "careers_url": "https://awign.com/careers",
+  "note": "own site"
+ },
+ {
+  "name": "BestDoc",
+  "type": "chrome",
+  "careers_url": "https://jobs.accel.com/companies/bestdoc-2",
+  "note": "Accel board; APM Bangalore"
+ },
+ {
+  "name": "Binocs",
+  "type": "chrome",
+  "careers_url": "https://wellfound.com/company/binocs-1/jobs",
+  "note": "Wellfound only"
+ },
+ {
+  "name": "Birla Pivot (Aditya Birla)",
+  "type": "chrome",
+  "careers_url": "https://careers.adityabirla.com/job-search",
+  "note": "Aditya Birla portal"
+ },
+ {
+  "name": "BitScale",
+  "type": "chrome",
+  "careers_url": "https://bitscale-ai.notion.site/Bitscale-Open-Positions-18894448dee381519be8cfc298f5d5c8",
+  "note": "Notion page"
+ },
+ {
+  "name": "BlackBuck",
+  "type": "chrome",
+  "careers_url": "https://cutshort.io/company/https-blackbuckcom-SekW06FQ",
+  "note": "ATS not found (lever guess failed)"
+ },
+ {
+  "name": "Booking Holdings",
+  "careers_url": "https://jobs.booking.com/bookingholdings-coe/jobs?keywords=product%20manager&location=Bangalore",
+  "type": "chrome",
+  "note": "jobs.booking.com did not resolve from GitHub; check by hand; copied from job-radar companies.json"
+ },
+ {
+  "name": "BrightChamps",
+  "type": "chrome",
+  "careers_url": "https://brightchamps.com/en-eu/careers",
+  "note": "Own careers page; ATS unknown"
+ },
+ {
+  "name": "BusinessOnBot",
+  "type": "chrome",
+  "careers_url": "https://wellfound.com/company/businessonbot/jobs",
+  "note": "Wellfound/YC only"
+ },
+ {
+  "name": "CheQ",
+  "type": "chrome",
+  "careers_url": "https://wellfound.com/company/cheq-india/jobs",
+  "note": "Wellfound only"
+ },
+ {
+  "name": "Cradlewise",
+  "type": "chrome",
+  "careers_url": "https://cradlewise.com/en-IN/careers",
+  "note": "Listings load in browser; ATS unknown"
+ },
+ {
+  "name": "Cyble",
+  "type": "chrome",
+  "careers_url": "https://cyble.com/careers/",
+  "note": "own site + YC"
+ },
+ {
+  "name": "Digii (Collpoll)",
+  "type": "chrome",
+  "careers_url": "https://digiicampus.com/careers/",
+  "note": "Own careers page"
+ },
+ {
+  "name": "Eloelo",
+  "type": "chrome",
+  "careers_url": "https://jobs.weekday.works/product-manager-at-eloelo-4419875216",
+  "note": "ATS not found; seen on Weekday/NodeFlair"
+ },
+ {
+  "name": "Emeritus",
+  "type": "chrome",
+  "careers_url": "https://careers.emeritus.org/jobs/",
+  "note": "WordPress site; ATS not exposed"
+ },
+ {
+  "name": "Exotel",
+  "type": "chrome",
+  "careers_url": "https://exotel.com/careers/",
+  "note": "Trakstar ATS (exotel.hire.trakstar.com)"
+ },
+ {
+  "name": "Flipkart (Walmart)",
+  "type": "chrome",
+  "careers_url": "https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f",
+  "note": "TurboHire, JS-only"
+ },
+ {
+  "name": "Forbes Advisor",
+  "type": "chrome",
+  "careers_url": "https://ats.rippling.com/forbes-advisor/jobs",
+  "note": "Rippling (403 to scripts)"
+ },
+ {
+  "name": "FrontPage",
+  "type": "chrome",
+  "careers_url": "https://frontdotpage.notion.site/Careers-Frontpage-YC-21-479d6334a0a84382bf95934ae5b9c58a",
+  "note": "Notion + YC"
+ },
+ {
+  "name": "GoodScore",
+  "type": "chrome",
+  "careers_url": "https://www.goodscore.app/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "GoSats",
+  "type": "chrome",
+  "careers_url": "https://gosats.io/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "HDFC Bank",
+  "type": "chrome",
+  "careers_url": "https://hdfc.bank.in/careers",
+  "note": "Careers page lists no ATS links"
+ },
+ {
+  "name": "HealthEdge",
+  "type": "chrome",
+  "careers_url": "https://careers-healthedge.icims.com",
+  "note": "iCIMS; APM/PM roles seen"
+ },
+ {
+  "name": "Hector Beverages",
+  "type": "chrome",
+  "careers_url": "https://www.paperboat.com/careers",
+  "note": "Not researched in depth; careers_url unverified"
+ },
+ {
+  "name": "HungerBox",
+  "type": "chrome",
+  "careers_url": "https://www.hungerbox.com/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "HyperVerge",
+  "type": "chrome",
+  "careers_url": "https://hyperverge.co/careers",
+  "note": "jobs link to LinkedIn/Google Forms; APM Bengaluru seen"
+ },
+ {
+  "name": "Impact Guru",
+  "type": "chrome",
+  "careers_url": "https://wellfound.com/company/impact-guru/jobs",
+  "note": "Wellfound/Cutshort only"
+ },
+ {
+  "name": "InCred Financial Services",
+  "type": "chrome",
+  "careers_url": "https://incred.com/Career-Page/",
+  "note": "own careers page"
+ },
+ {
+  "name": "Infinity Learn",
+  "type": "chrome",
+  "careers_url": "https://infinitylearn.com/careers",
+  "note": "Not researched in depth; careers_url unverified"
+ },
+ {
+  "name": "Intuit",
+  "careers_url": "https://jobs.intuit.com/search-jobs/product%20manager/27595/1",
+  "type": "chrome",
+  "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
+ },
+ {
+  "name": "Joveo",
+  "type": "chrome",
+  "careers_url": "https://joveo.breezy.hr/",
+  "note": "Breezy HR (public JSON at /json could be added)"
+ },
+ {
+  "name": "Jupiter",
+  "type": "chrome",
+  "careers_url": "https://jupiter.keka.com/careers",
+  "note": "Keka; PM intern Bengaluru seen"
+ },
+ {
+  "name": "Juspay",
+  "type": "chrome",
+  "careers_url": "https://juspay.io/careers",
+  "note": "own site, no ATS"
+ },
+ {
+  "name": "Kapiva",
+  "type": "chrome",
+  "careers_url": "https://wellfound.com/company/kapiva-ayurveda",
+  "note": "ATS unknown"
+ },
+ {
+  "name": "Khatabook",
+  "type": "chrome",
+  "careers_url": "https://khatabook.com/te/hiring",
+  "note": "ATS unknown; Product Analyst intern Bengaluru seen"
+ },
+ {
+  "name": "Koch Business Solutions",
+  "type": "chrome",
+  "careers_url": "https://koch.avature.net/en_US/careers",
+  "note": "Avature"
+ },
+ {
+  "name": "Kuku FM",
+  "type": "chrome",
+  "careers_url": "https://kukufm.breezy.hr/",
+  "note": "Breezy HR; APM / PM intern Bengaluru"
+ },
+ {
+  "name": "Leadrat CRM",
+  "type": "chrome",
+  "careers_url": "https://leadrat.com/career/",
+  "note": "own site"
+ },
+ {
+  "name": "Lenskart",
+  "type": "chrome",
+  "careers_url": "https://lenskartcareers.recruitee.com",
+  "note": "Recruitee ATS; PM roles Bengaluru"
+ },
+ {
+  "name": "Licious",
+  "type": "chrome",
+  "careers_url": "https://www.licious.in/careers/jobs",
+  "note": "own site; APM Bengaluru seen on job boards"
+ },
+ {
+  "name": "Livspace",
+  "type": "chrome",
+  "careers_url": "https://careers.livspace.com/livspace/",
+  "note": "SenseHQ ATS; no supported API"
+ },
+ {
+  "name": "Loadshare Networks",
+  "type": "chrome",
+  "careers_url": "https://loadshare.net/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "Microsoft",
+  "type": "chrome",
+  "careers_url": "https://apply.careers.microsoft.com/careers?query=product%20manager&location=Bangalore",
+  "note": "Eightfold API refused unauthenticated calls"
+ },
+ {
+  "name": "MoEngage",
+  "type": "chrome",
+  "careers_url": "https://moengage.hire.trakstar.com/jobs",
+  "note": "Trakstar ATS; APM / Associate Product Analyst Bengaluru"
+ },
+ {
+  "name": "Moody's",
+  "type": "chrome",
+  "careers_url": "https://careers.moodys.com",
+  "note": "Radancy/TalentBrew site; no supported API"
+ },
+ {
+  "name": "MyGate",
+  "type": "chrome",
+  "careers_url": "https://cutshort.io/company/mygatein-PErl01br",
+  "note": "No ATS found; jobs on Cutshort/LinkedIn"
+ },
+ {
+  "name": "Narayana Health",
+  "type": "chrome",
+  "careers_url": "https://www.narayanahealth.org/careers",
+  "note": "Hospital chain; careers_url unverified; few product roles"
+ },
+ {
+  "name": "Navi",
+  "type": "chrome",
+  "careers_url": "https://navi.com/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "Newton School",
+  "type": "chrome",
+  "careers_url": "https://cutshort.io/company/newton-school-59-QhoMPfgN",
+  "note": "ATS not found (jobs.lever.co/newton is a different company)"
+ },
+ {
+  "name": "Ninjacart",
+  "type": "chrome",
+  "careers_url": "https://jobs.accel.com/companies/ninjacart-2",
+  "note": "Accel portfolio board; PM 1-3 yrs Bengaluru seen"
+ },
+ {
+  "name": "NoBroker",
+  "type": "chrome",
+  "careers_url": "https://nobroker.in/careers",
+  "note": "ATS unknown; Product Analyst Bengaluru seen"
+ },
+ {
+  "name": "Norstella",
+  "type": "chrome",
+  "careers_url": "https://careers.norstella.com/search/jobs",
+  "note": "TTC/TalentBrew-style portal; showed 0 jobs"
+ },
+ {
+  "name": "Nykaa",
+  "type": "chrome",
+  "careers_url": "https://careers.nykaa.com",
+  "note": "own site; PM roles Bengaluru/Gurugram"
+ },
+ {
+  "name": "Olyv (SmartCoin)",
+  "type": "chrome",
+  "careers_url": "https://smartcoin.keka.com/careers",
+  "note": "Keka"
+ },
+ {
+  "name": "Peakflo",
+  "type": "chrome",
+  "careers_url": "https://www.ycombinator.com/companies/peakflo/jobs",
+  "note": "YC jobs"
+ },
+ {
+  "name": "Peoplebox",
+  "type": "chrome",
+  "careers_url": "https://www.ycombinator.com/companies/peoplebox/jobs",
+  "note": "YC jobs; APM Bengaluru"
+ },
+ {
+  "name": "Pine Labs",
+  "type": "chrome",
+  "careers_url": "https://pinelabs.com/careers",
+  "note": "ATS unknown"
+ },
+ {
+  "name": "PlaySimple Games",
+  "type": "chrome",
+  "careers_url": "https://builtin.com/company/playsimple-games/jobs",
+  "note": "ATS unknown"
+ },
+ {
+  "name": "Pocket FM",
+  "type": "chrome",
+  "careers_url": "https://www.pocketfm.com/careers",
+  "note": "page lists no jobs; APMs posted on LinkedIn/Naukri"
+ },
+ {
+  "name": "Porter",
+  "type": "chrome",
+  "careers_url": "https://porter.in/careers",
+  "note": "ATS unknown; APM Bengaluru seen"
+ },
+ {
+  "name": "Practo",
+  "type": "chrome",
+  "careers_url": "https://careers.practo.com/practo",
+  "note": "redirect target from practo.com/company/careers; fetch failed"
+ },
+ {
+  "name": "Precision Development (PxD)",
+  "type": "chrome",
+  "careers_url": "https://precisiondev.bamboohr.com/careers",
+  "note": "BambooHR (precisiondev); no supported fetcher"
+ },
+ {
+  "name": "Prismforce",
+  "type": "chrome",
+  "careers_url": "https://prismforce.keka.com/careers",
+  "note": "Keka; APM role seen"
+ },
+ {
+  "name": "Recruit CRM",
+  "type": "chrome",
+  "careers_url": "https://careers.recruitcrm.io/",
+  "note": "own portal"
+ },
+ {
+  "name": "Recruiterflow",
+  "type": "chrome",
+  "careers_url": "https://recruiterflow.com/rfcareers/jobs",
+  "note": "Own ATS; listings load in browser"
+ },
+ {
+  "name": "redBus",
+  "type": "chrome",
+  "careers_url": "https://careers.makemytrip.com",
+  "note": "MakeMyTrip group; careers_url unverified"
+ },
+ {
+  "name": "Rippling",
+  "careers_url": "https://www.rippling.com/careers/open-roles",
+  "type": "chrome",
+  "note": "ATS returns 403 to scripts; check by hand"
+ },
+ {
+  "name": "RockED",
+  "type": "chrome",
+  "careers_url": "https://www.airtribe.live/jobs/companies/rocked-research-development-private-limited-ZSROOPDE0LO7",
+  "note": "ATS not found"
+ },
+ {
+  "name": "Rupeek",
+  "type": "chrome",
+  "careers_url": "https://jobs.accel.com/companies/rupeek-2",
+  "note": "Accel portfolio board; APM Bengaluru seen"
+ },
+ {
+  "name": "SAP Labs",
+  "careers_url": "https://jobs.sap.com/go/Developer-Jobs-in-Bangalore/896601/",
+  "type": "chrome",
+  "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand; copied from job-radar companies.json"
+ },
+ {
+  "name": "Scaler",
+  "type": "chrome",
+  "careers_url": "https://www.scaler.com/careers/",
+  "note": "own site"
+ },
+ {
+  "name": "Scapia",
+  "type": "chrome",
+  "careers_url": "https://scapia.cards/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "SecPod",
+  "type": "chrome",
+  "careers_url": "https://secpod.com/careers",
+  "note": "Keka (secpod.keka.com)"
+ },
+ {
+  "name": "SENSE",
+  "type": "chrome",
+  "careers_url": "https://sensehr.sensehq.com/careers",
+  "note": "SenseHQ portal"
+ },
+ {
+  "name": "Setu (Pine Labs)",
+  "type": "chrome",
+  "careers_url": "https://setu.co/careers/",
+  "note": "TurboHire pinelabsgroup.turbohire.co"
+ },
+ {
+  "name": "ShareChat / Moj",
+  "type": "chrome",
+  "careers_url": "https://sharechat.com/careers",
+  "note": "JS site, ATS unknown; APM Bengaluru common"
+ },
+ {
+  "name": "SISA",
+  "type": "chrome",
+  "careers_url": "https://www.sisainfosec.com/careers/",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "smallcase",
+  "type": "chrome",
+  "careers_url": "https://builtin.com/company/smallcase/jobs",
+  "note": "ATS unknown"
+ },
+ {
+  "name": "SmartQ",
+  "type": "chrome",
+  "careers_url": "https://careers.thesmartq.com/#!/",
+  "note": "own JS careers site"
+ },
+ {
+  "name": "Snapmint",
+  "type": "chrome",
+  "careers_url": "https://preemi.snapmint.com/careers",
+  "note": "no ATS"
+ },
+ {
+  "name": "STAN",
+  "type": "chrome",
+  "careers_url": "https://water-visitor-184.notion.site/Careers-at-STAN-624fa6beec1a4aa1bb56af7311275de0",
+  "note": "Notion page; also jobs.generalcatalyst.com/companies/stan"
+ },
+ {
+  "name": "Sugar.fit",
+  "type": "chrome",
+  "careers_url": "https://jobs.b.capital/companies/sugar-fit-2",
+  "note": "ATS not found; B Capital portfolio board"
+ },
+ {
+  "name": "SuperKalam",
+  "type": "chrome",
+  "careers_url": "https://www.ycombinator.com/companies/superkalam/jobs",
+  "note": "YC jobs only"
+ },
+ {
+  "name": "Tamasha.live",
+  "type": "chrome",
+  "careers_url": "https://cutshort.io/company/jobs-at-tamashalive-95-KBG9by7d",
+  "note": "No ATS found; jobs on Cutshort/Wellfound/Weekday"
+ },
+ {
+  "name": "Tesco Technology",
+  "careers_url": "https://jobs.smartrecruiters.com/TescoBengaluru",
+  "type": "chrome",
+  "note": "SmartRecruiters board TescoBengaluru no longer exists; check tesco-careers.com by hand"
+ },
+ {
+  "name": "tmrw house of brands",
+  "type": "chrome",
+  "careers_url": "https://cutshort.io/company/tmrw-house-of-brands-07-G5os8T7L",
+  "note": "ATS not found"
+ },
+ {
+  "name": "Ultrahuman",
+  "type": "chrome",
+  "careers_url": "https://jobs.blume.vc/companies/ultrahuman",
+  "note": "VC job board only; ATS unknown"
+ },
+ {
+  "name": "Unacademy",
+  "type": "chrome",
+  "careers_url": "https://unacademy.com/careers",
+  "note": "ATS not found; careers_url unverified"
+ },
+ {
+  "name": "Uni Cards",
+  "type": "chrome",
+  "careers_url": "https://cutshort.io/company/uni-cards-43-pfBpbFSG",
+  "note": "No ATS found; jobs on Cutshort, iimjobs, Accel/GC portfolio boards"
+ },
+ {
+  "name": "Urban Company",
+  "type": "chrome",
+  "careers_url": "https://www.urbancompany.com/careers",
+  "note": "ATS unknown; roles mostly Gurugram; copied from job-radar companies.json"
+ },
+ {
+  "name": "Vahan",
+  "type": "chrome",
+  "careers_url": "https://vahan.hire.trakstar.com",
+  "note": "Trakstar Hire (no supported API); also YC jobs page"
+ },
+ {
+  "name": "Weekday (YC)",
+  "type": "chrome",
+  "careers_url": "https://www.ycombinator.com/companies/weekday/jobs",
+  "note": "YC jobs page"
+ },
+ {
+  "name": "Wells Fargo",
+  "type": "chrome",
+  "careers_url": "https://www.wellsfargojobs.com/en/jobs/?country=India",
+  "note": "Own site; ATS tenant not exposed"
+ },
+ {
+  "name": "WeWork India",
+  "type": "chrome",
+  "careers_url": "https://weworkindia.hire.trakstar.com",
+  "note": "Trakstar Hire; no obvious API"
+ },
+ {
+  "name": "Whatfix",
+  "type": "chrome",
+  "careers_url": "https://whatfix.com/careers/",
+  "note": "Trakstar ATS (whatfix101.hire.trakstar.com); many BLR PM/APM + PM intern roles"
+ },
+ {
+  "name": "Wysa",
+  "type": "chrome",
+  "careers_url": "https://www.wysa.com/careers",
+  "note": "own page with PDF JDs"
+ },
+ {
+  "name": "Zepto",
+  "type": "chrome",
+  "careers_url": "https://www.zepto.com/s/careers",
+  "note": "own JS site"
+ },
+ {
+  "name": "Zerodha",
+  "type": "chrome",
+  "careers_url": "https://careers.zerodha.com",
+  "note": "own site; rare product roles"
+ },
+ {
+  "name": "Zluri",
+  "type": "chrome",
+  "careers_url": "https://careers.zluri.com/jobs",
+  "note": "Keka (zluri.keka.com)"
+ },
+ {
+  "name": "Zoca",
+  "type": "chrome",
+  "careers_url": "https://www.zoca.com/careers",
+  "note": "ATS not found (ashby guess failed); careers_url unverified"
+ },
+ {
+  "name": "Zycus",
+  "type": "chrome",
+  "careers_url": "https://zycus.sensehq.com/careers",
+  "note": "SenseHQ portal"
+ }
+]

@@ -1,24 +1,29 @@
 name: job-radar
 on:
   schedule:
-    - cron: "40 1 * * *"   # 07:10 IST, before the 08:43 IST Claude run
+    - cron: "40 1 * * *"    # 07:10 IST, before the 08:4x IST Claude runs
+    - cron: "40 11 * * *"   # 17:10 IST, before Muskan's 17:41 IST run
   workflow_dispatch: {}
 permissions:
   contents: write
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python radar.py --selftest && python radar.py
+      - run: python radar.py --selftest
+      - name: Aniket (software roles)
+        run: python radar.py
+      - name: Muskan (product roles)
+        run: python radar.py --profile muskan
       - name: Commit results
         run: |
           git config user.name "job-radar"
           git config user.email "job-radar@users.noreply.github.com"
-          git add jobs.json new_jobs.json status.json seen.json
-          git diff --cached --quiet || git commit -m "radar $(date -u +%F)"
+          git add jobs.json new_jobs.json status.json seen.json muskan/
+          git diff --cached --quiet || git commit -m "radar $(date -u +%F-%H%M)"
           git push

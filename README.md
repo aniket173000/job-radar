@@ -1,7 +1,11 @@
 # job-radar
 
-Checks ~80 companies' own careers sites every morning (07:10 IST) and lists
-Bengaluru / remote-India backend roles asking 2–4 years.
+Checks companies' own careers sites twice a day (07:10 and 17:10 IST) for two profiles:
+- Aniket (default): Bengaluru / remote-India backend roles asking 2–4 years. `companies.json` → repo root.
+- Muskan (`--profile muskan`): Bengaluru / remote-India product roles (APM, Product Analyst, Product Ops,
+  PM intern…) asking 0–2 years. `companies_muskan.json` → `muskan/`.
+
+`new_jobs.json` lists roles first seen today or yesterday.
 
 - `companies.json` – each company's careers site and job-board API (edit to add/remove companies).
 - `radar.py` – the scraper (Python stdlib only). `python radar.py --selftest` checks the filters.

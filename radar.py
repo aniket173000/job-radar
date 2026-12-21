@@ -1,7 +1,9 @@
 """Daily job radar: polls each company's own careers site / ATS for Bengaluru or
 remote-India backend roles and writes jobs.json, new_jobs.json, status.json, seen.json.
 
-Stdlib only. Run: python radar.py  (python radar.py --selftest runs the filter checks).
+Stdlib only. Run: python radar.py [--profile muskan]  (--selftest runs the filter checks).
+Profiles: "aniket" (software roles, 2-4 yrs; companies.json -> repo root) and
+"muskan" (product roles, 0-2 yrs; companies_muskan.json -> muskan/).
 """
 import datetime as dt
 import html
@@ -38,13 +40,25 @@ def min_years(text):
     return min(vals) if vals else None
 
 
+PROFILES = {
+    "aniket": {"companies": "companies.json", "out": ".", "query": "software engineer", "max_years": 4,
+               "ok": TITLE_OK, "bad": TITLE_BAD},
+    "muskan": {"companies": "companies_muskan.json", "out": "muskan", "query": "product", "max_years": 2,
+               "ok": re.compile(r"product|\bapm\b|\bpm\b", re.I),
+               "bad": re.compile(r"\b(senior|sr|lead|principal|director|head|vp|vice president|group|staff|chief|"
+                                 r"manager\s*(?:ii|iii|2|3)|engineer|engineering|developer|designer|design|"
+                                 r"security|support|sales|scientist|architect|counsel|legal)\b", re.I)},
+}
+P = PROFILES["aniket"]  # set from --profile in __main__
+
+
 def keep(title, location, years, prefiltered=False):
-    if not TITLE_OK.search(title or "") or TITLE_BAD.search(title or ""):
+    if not P["ok"].search(title or "") or P["bad"].search(title or ""):
         return False
     # Workday shows "2 Locations" for multi-city jobs; its search text already includes Bangalore.
     if not prefiltered and not LOC_OK.search(location or "") and not re.match(r"\d+ Locations", location or ""):
         return False
-    return years is None or years <= 4  # Aniket: minimum asked must be 2-4 years
+    return years is None or years <= P["max_years"]  # Aniket 2-4 yrs, Muskan 0-2 yrs
 
 
 def strip_tags(s):
@@ -132,7 +146,7 @@ def workday(c):
     base = f"https://{c['tenant']}.wd{c['wd']}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{c['tenant']}/{c['site']}/jobs"
     hdr = {"Origin": base, "Referer": f"{base}/{c['site']}", "Accept-Language": "en-US,en;q=0.9"}
-    q = c.get("search", "software engineer")
+    q = c.get("search", P["query"])
     time.sleep(6)  # Workday rate-limits GitHub's IPs across all tenants, so go slowly
     first = json.loads(req(api, {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": q}, hdr))
     facets = india_facets(first.get("facets"))
@@ -170,7 +184,7 @@ def smartrecruiters(c):
 def eightfold(c):
     out = []
     for start in range(0, 100, 10):
-        q = urllib.parse.urlencode({"domain": c["domain"], "query": "software engineer",
+        q = urllib.parse.urlencode({"domain": c["domain"], "query": c.get("search", P["query"]),
                                     "location": "Bangalore", "start": start})
         d = json.loads(req(f"https://{c['host']}/api/pcsx/search?{q}"))
         posts = (d.get("data") or d).get("positions", [])
@@ -186,7 +200,7 @@ def eightfold(c):
 
 
 def oracle_hcm(c):
-    finder = f"findReqs;siteNumber={c['site']},keyword=software engineer,location=India,limit=100"
+    finder = f"findReqs;siteNumber={c['site']},keyword={c.get('search', P['query'])},location=India,limit=100"
     url = (f"https://{c['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
            f"&expand=requisitionList.secondaryLocations&finder={urllib.parse.quote(finder, safe='')}")
     d = json.loads(req(url))
@@ -202,7 +216,7 @@ def oracle_hcm(c):
 def amazon(c):
     out = []
     for off in range(0, 500, 100):
-        q = urllib.parse.urlencode({"base_query": "software development engineer",
+        q = urllib.parse.urlencode({"base_query": "software development engineer" if P["query"] == "software engineer" else P["query"],
                                     "normalized_country_code[]": "IND", "result_limit": 100, "offset": off})
         d = json.loads(req(f"https://www.amazon.jobs/en/search.json?{q}"))
         for j in d.get("jobs", []):
@@ -217,7 +231,7 @@ def amazon(c):
 def jibe(c):
     out = []
     for page in range(1, 4):
-        q = urllib.parse.urlencode({"keywords": "software engineer", "location": "Bangalore", "page": page})
+        q = urllib.parse.urlencode({"keywords": c.get("search", P["query"]), "location": "Bangalore", "page": page})
         d = json.loads(req(f"https://{c['host']}/api/jobs?{q}"))
         for j in d.get("jobs", []):
             j = j.get("data", j)
@@ -291,10 +305,30 @@ def html_list(c):
     return dedupe(out)
 
 
+def workable(c):
+    d = json.loads(req(f"https://apply.workable.com/api/v1/widget/accounts/{c['token']}"))
+    return [job(c, j.get("title"), f"{j.get('city', '')}, {j.get('country', '')}" + (" remote" if j.get("telecommuting") else ""),
+                j.get("url") or f"https://apply.workable.com/{c['token']}/j/{j.get('shortcode')}/",
+                j.get("published_on") or j.get("created_at"))
+            for j in d.get("jobs", [])]
+
+
+# Small ATSs with server-rendered boards: read as html lists (location from the card text).
+BOARD = {"kula": ("https://careers.kula.ai/{t}", "https://careers.kula.ai", r"/{t}/\d+[^\"'?#]*"),
+         "applytojob": ("https://{t}.applytojob.com/apply", "https://{t}.applytojob.com", r"/apply/[A-Za-z0-9]+/[^\"'?#]+"),
+         "freshteam": ("https://{t}.freshteam.com/jobs", "https://{t}.freshteam.com", r"/jobs/[A-Za-z0-9_-]+/[^\"'?#]+")}
+
+
+def board(c):
+    url, base, link = (x.replace("{t}", c["token"]) for x in BOARD[c["type"]])
+    return html_list({**c, "url": url, "base": base, "link_re": link, "loc_from_context": True, "pages": 1})
+
+
 FETCH = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday,
          "smartrecruiters": smartrecruiters, "eightfold": eightfold, "oracle_hcm": oracle_hcm,
          "amazon": amazon, "jibe": jibe, "atlassian": atlassian, "rippling": rippling,
-         "google_html": google_html, "html": html_list}
+         "google_html": google_html, "html": html_list, "workable": workable,
+         "kula": board, "applytojob": board, "freshteam": board}
 
 
 def dedupe(jobs):
@@ -320,9 +354,13 @@ def run_company(c):
 
 
 def main():
-    companies = json.load(open("companies.json"))
+    import os
+    out = P["out"]
+    os.makedirs(out, exist_ok=True)
+    path = lambda name: os.path.join(out, name)
+    companies = json.load(open(P["companies"]))
     try:
-        seen = json.load(open("seen.json"))
+        seen = json.load(open(path("seen.json")))
     except FileNotFoundError:
         seen = {}
     jobs, status = [], {}
@@ -336,21 +374,22 @@ def main():
         status[c["name"]] = st
         jobs.extend(kept)
     jobs = dedupe(jobs)
-    new = [j for j in jobs if j["url"] not in seen]
     for j in jobs:
         seen.setdefault(j["url"], TODAY)
-    for j in jobs:
         j["first_seen"] = seen[j["url"]]
+    # "New" = first seen today or yesterday, so a reader that runs once a day never misses a run.
+    since = (dt.date.today() - dt.timedelta(days=1)).isoformat()
+    new = [j for j in jobs if j["first_seen"] >= since]
     jobs.sort(key=lambda j: (j["first_seen"], j["company"]), reverse=True)
     summary = {"run_date": TODAY, "companies": len(companies), "jobs": len(jobs), "new": len(new),
                "ok": sum(s["status"] == "ok" for s in status.values()),
                "errors": sorted(k for k, s in status.items() if s["status"] == "error"),
                "empty": sorted(k for k, s in status.items() if s["status"] == "empty"),
                "manual_chrome": sorted(k for k, s in status.items() if s["status"] == "manual")}
-    json.dump(jobs, open("jobs.json", "w"), indent=1, ensure_ascii=False)
-    json.dump({"summary": summary, "new": new}, open("new_jobs.json", "w"), indent=1, ensure_ascii=False)
-    json.dump({"summary": summary, "companies": status}, open("status.json", "w"), indent=1, ensure_ascii=False)
-    json.dump(seen, open("seen.json", "w"), indent=0, sort_keys=True)
+    json.dump(jobs, open(path("jobs.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump({"summary": summary, "new": new}, open(path("new_jobs.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump({"summary": summary, "companies": status}, open(path("status.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(seen, open(path("seen.json"), "w"), indent=0, sort_keys=True)
     print(json.dumps(summary, indent=1))
 
 
@@ -364,8 +403,19 @@ def selftest():
     assert not keep("Software Engineer III", "Seattle, WA", 3)            # wrong city
     assert not keep("Sales Engineer", "Bengaluru", 2)                     # not eng
     assert keep("Member of Technical Staff 3", "Bangalore", 4)           # MTS is fine
+    global P
+    P = PROFILES["muskan"]
+    assert keep("Associate Product Manager", "Bengaluru", None)
+    assert keep("Product Analyst", "Remote - India", 1) and keep("Product Management Intern", "Bangalore", None)
+    assert not keep("Senior Product Manager", "Bengaluru", None)
+    assert not keep("Product Manager", "Bengaluru", 4)                     # 4+ ask
+    assert not keep("Product Engineer", "Bengaluru", 2) and not keep("Product Designer", "Bengaluru", 1)
+    assert not keep("Software Engineer II", "Bengaluru", 2)                # not a product role
+    P = PROFILES["aniket"]
     print("selftest ok")
 
 
 if __name__ == "__main__":
+    if "--profile" in sys.argv:
+        P = PROFILES[sys.argv[sys.argv.index("--profile") + 1]]
     selftest() if "--selftest" in sys.argv else main()
