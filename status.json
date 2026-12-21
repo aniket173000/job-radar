@@ -2,23 +2,14 @@
  "summary": {
   "run_date": "2026-12-21",
   "companies": 100,
-  "jobs": 437,
-  "new": 57,
-  "ok": 62,
+  "jobs": 536,
+  "new": 80,
+  "ok": 68,
   "errors": [
-   "Adobe",
-   "Cadence",
-   "Guidewire",
-   "Nasdaq Inc",
-   "Q2 Holdings"
+   "Guidewire"
   ],
   "empty": [
    "Atlassian",
-   "Autodesk",
-   "Intuit",
-   "SAP Labs",
-   "ServiceNow",
-   "Workday",
    "Zoom"
   ],
   "manual_chrome": [
@@ -33,6 +24,7 @@
    "DocuSign",
    "Eternal (Zomato / Blinkit)",
    "Flipkart (Walmart)",
+   "Intuit",
    "LinkedIn (Microsoft)",
    "Lowe's India",
    "Mastercard",
@@ -42,6 +34,8 @@
    "Pine Labs",
    "Qualcomm",
    "Rippling",
+   "SAP Labs",
+   "ServiceNow",
    "Splunk (Cisco)",
    "Tesco Technology",
    "Thomson Reuters",
@@ -77,9 +71,8 @@
    "note": "Eightfold API refused unauthenticated calls"
   },
   "ServiceNow": {
-   "status": "empty",
-   "fetched": 0,
-   "kept": 0
+   "status": "manual",
+   "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
   },
   "MongoDB": {
    "status": "ok",
@@ -97,9 +90,8 @@
    "kept": 0
   },
   "Intuit": {
-   "status": "empty",
-   "fetched": 0,
-   "kept": 0
+   "status": "manual",
+   "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
   },
   "Twilio": {
    "status": "ok",
@@ -112,7 +104,7 @@
   },
   "Pure Storage": {
    "status": "ok",
-   "fetched": 470,
+   "fetched": 469,
    "kept": 23
   },
   "Okta": {
@@ -177,7 +169,7 @@
   "Oracle (OCI)": {
    "status": "ok",
    "fetched": 99,
-   "kept": 54
+   "kept": 55
   },
   "PhonePe (Walmart)": {
    "status": "ok",
@@ -200,7 +192,7 @@
   },
   "Zscaler": {
    "status": "ok",
-   "fetched": 339,
+   "fetched": 338,
    "kept": 6
   },
   "SentinelOne": {
@@ -210,7 +202,7 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 137,
+   "fetched": 138,
    "kept": 0
   },
   "PayPal": {
@@ -245,7 +237,7 @@
   "Synopsys": {
    "status": "ok",
    "fetched": 18,
-   "kept": 4
+   "kept": 2
   },
   "Groww": {
    "status": "ok",
@@ -282,12 +274,12 @@
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 218,
-   "kept": 105
+   "fetched": 217,
+   "kept": 104
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 238,
+   "fetched": 239,
    "kept": 3
   },
   "Goldman Sachs": {
@@ -341,13 +333,12 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 188,
+   "fetched": 187,
    "kept": 1
   },
   "SAP Labs": {
-   "status": "empty",
-   "fetched": 0,
-   "kept": 0
+   "status": "manual",
+   "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
   },
   "Delhivery": {
    "status": "manual",
@@ -419,7 +410,7 @@
   },
   "Cashfree Payments": {
    "status": "ok",
-   "fetched": 45,
+   "fetched": 44,
    "kept": 0
   },
   "Sarvam AI": {
@@ -429,42 +420,43 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 16,
+   "fetched": 24,
    "kept": 1
   },
   "Adobe": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "fetched": 28,
+   "kept": 2
   },
   "Walmart Global Tech": {
    "status": "ok",
    "fetched": 100,
-   "kept": 13
+   "kept": 12
   },
   "Workday": {
-   "status": "empty",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 2,
    "kept": 0
   },
   "Nvidia": {
    "status": "ok",
-   "fetched": 11,
-   "kept": 8
+   "fetched": 100,
+   "kept": 44
   },
   "CrowdStrike": {
    "status": "ok",
-   "fetched": 2,
-   "kept": 2
+   "fetched": 10,
+   "kept": 3
   },
   "eBay": {
    "status": "ok",
-   "fetched": 8,
-   "kept": 7
+   "fetched": 54,
+   "kept": 37
   },
   "Visa": {
    "status": "ok",
-   "fetched": 3,
-   "kept": 1
+   "fetched": 46,
+   "kept": 23
   },
   "Zoom": {
    "status": "empty",
@@ -472,30 +464,33 @@
    "kept": 0
   },
   "Autodesk": {
-   "status": "empty",
-   "fetched": 0,
-   "kept": 0
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1
   },
   "Broadcom (VMware)": {
    "status": "ok",
-   "fetched": 4,
-   "kept": 0
+   "fetched": 13,
+   "kept": 1
   },
   "Cadence": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "fetched": 100,
+   "kept": 2
   },
   "Nasdaq Inc": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1
   },
   "Q2 Holdings": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "fetched": 7,
+   "kept": 1
   },
   "Informatica": {
    "status": "ok",
-   "fetched": 1,
+   "fetched": 3,
    "kept": 0
   },
   "Intel": {
@@ -505,17 +500,17 @@
   },
   "Equinix": {
    "status": "ok",
-   "fetched": 12,
+   "fetched": 13,
    "kept": 1
   },
   "LSEG": {
    "status": "ok",
-   "fetched": 19,
-   "kept": 5
+   "fetched": 97,
+   "kept": 10
   },
   "Postman": {
    "status": "ok",
-   "fetched": 28,
+   "fetched": 8,
    "kept": 1
   }
  }
