@@ -1,0 +1,1085 @@
+{
+ "summary": {
+  "run_date": "2026-12-21",
+  "companies": 213,
+  "jobs": 42,
+  "new": 42,
+  "ok": 96,
+  "errors": [
+   "AiDash",
+   "Atomicwork",
+   "CleverTap",
+   "Innovaccer",
+   "Interview Kickstart",
+   "Myntra",
+   "Plivo",
+   "Uniphore",
+   "Upstox"
+  ],
+  "empty": [
+   "Aspora",
+   "Atlassian",
+   "Epifi / Fi Money"
+  ],
+  "manual_chrome": [
+   "Affle",
+   "Akamai",
+   "Alaan",
+   "Ather Energy",
+   "Awign",
+   "BestDoc",
+   "Binocs",
+   "Birla Pivot (Aditya Birla)",
+   "BitScale",
+   "BlackBuck",
+   "Booking Holdings",
+   "BrightChamps",
+   "BusinessOnBot",
+   "CheQ",
+   "Cradlewise",
+   "Cyble",
+   "Digii (Collpoll)",
+   "Eloelo",
+   "Emeritus",
+   "Exotel",
+   "Flipkart (Walmart)",
+   "Forbes Advisor",
+   "FrontPage",
+   "GoSats",
+   "GoodScore",
+   "HDFC Bank",
+   "HealthEdge",
+   "Hector Beverages",
+   "HungerBox",
+   "HyperVerge",
+   "Impact Guru",
+   "InCred Financial Services",
+   "Infinity Learn",
+   "Intuit",
+   "Joveo",
+   "Jupiter",
+   "Juspay",
+   "Kapiva",
+   "Khatabook",
+   "Koch Business Solutions",
+   "Kuku FM",
+   "Leadrat CRM",
+   "Lenskart",
+   "Licious",
+   "Livspace",
+   "Loadshare Networks",
+   "Microsoft",
+   "MoEngage",
+   "Moody's",
+   "MyGate",
+   "Narayana Health",
+   "Navi",
+   "Newton School",
+   "Ninjacart",
+   "NoBroker",
+   "Norstella",
+   "Nykaa",
+   "Olyv (SmartCoin)",
+   "Peakflo",
+   "Peoplebox",
+   "Pine Labs",
+   "PlaySimple Games",
+   "Pocket FM",
+   "Porter",
+   "Practo",
+   "Precision Development (PxD)",
+   "Prismforce",
+   "Recruit CRM",
+   "Recruiterflow",
+   "Rippling",
+   "RockED",
+   "Rupeek",
+   "SAP Labs",
+   "SENSE",
+   "SISA",
+   "STAN",
+   "Scaler",
+   "Scapia",
+   "SecPod",
+   "Setu (Pine Labs)",
+   "ShareChat / Moj",
+   "SmartQ",
+   "Snapmint",
+   "Sugar.fit",
+   "SuperKalam",
+   "Tamasha.live",
+   "Tesco Technology",
+   "Ultrahuman",
+   "Unacademy",
+   "Uni Cards",
+   "Urban Company",
+   "Vahan",
+   "WeWork India",
+   "Weekday (YC)",
+   "Wells Fargo",
+   "Whatfix",
+   "Wysa",
+   "Zepto",
+   "Zerodha",
+   "Zluri",
+   "Zoca",
+   "Zycus",
+   "redBus",
+   "smallcase",
+   "tmrw house of brands"
+  ]
+ },
+ "companies": {
+  "100ms": {
+   "status": "ok",
+   "fetched": 11,
+   "kept": 0
+  },
+  "Acceldata": {
+   "status": "ok",
+   "fetched": 41,
+   "kept": 0
+  },
+  "ACKO": {
+   "status": "ok",
+   "fetched": 22,
+   "kept": 0
+  },
+  "AiDash": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "AiPrise": {
+   "status": "ok",
+   "fetched": 16,
+   "kept": 0
+  },
+  "apna": {
+   "status": "ok",
+   "fetched": 77,
+   "kept": 1
+  },
+  "AppsForBharat": {
+   "status": "ok",
+   "fetched": 32,
+   "kept": 0
+  },
+  "Aspora": {
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Atlan": {
+   "status": "ok",
+   "fetched": 9,
+   "kept": 0
+  },
+  "Atlassian": {
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Atomicwork": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Bluevine India": {
+   "status": "ok",
+   "fetched": 11,
+   "kept": 0
+  },
+  "Bolna AI": {
+   "status": "ok",
+   "fetched": 11,
+   "kept": 0
+  },
+  "Branch International": {
+   "status": "ok",
+   "fetched": 12,
+   "kept": 0
+  },
+  "Canonical": {
+   "status": "ok",
+   "fetched": 319,
+   "kept": 0
+  },
+  "Cashfree Payments": {
+   "status": "ok",
+   "fetched": 44,
+   "kept": 0
+  },
+  "CleverTap": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "CloudSEK": {
+   "status": "ok",
+   "fetched": 17,
+   "kept": 1
+  },
+  "CommerceIQ": {
+   "status": "ok",
+   "fetched": 14,
+   "kept": 0
+  },
+  "Couchbase": {
+   "status": "ok",
+   "fetched": 20,
+   "kept": 0
+  },
+  "CRED": {
+   "status": "ok",
+   "fetched": 15,
+   "kept": 0
+  },
+  "Databricks": {
+   "status": "ok",
+   "fetched": 742,
+   "kept": 0
+  },
+  "DevRev": {
+   "status": "ok",
+   "fetched": 2,
+   "kept": 0
+  },
+  "Diligent": {
+   "status": "ok",
+   "fetched": 12,
+   "kept": 0
+  },
+  "Dozee": {
+   "status": "ok",
+   "fetched": 33,
+   "kept": 0
+  },
+  "Drivetrain": {
+   "status": "ok",
+   "fetched": 37,
+   "kept": 3
+  },
+  "Ema": {
+   "status": "ok",
+   "fetched": 40,
+   "kept": 0
+  },
+  "Emergent": {
+   "status": "ok",
+   "fetched": 22,
+   "kept": 0
+  },
+  "Enterpret": {
+   "status": "ok",
+   "fetched": 16,
+   "kept": 0
+  },
+  "Epifi / Fi Money": {
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Ethos Life": {
+   "status": "ok",
+   "fetched": 73,
+   "kept": 0
+  },
+  "FamPay": {
+   "status": "ok",
+   "fetched": 9,
+   "kept": 1
+  },
+  "Freshworks": {
+   "status": "ok",
+   "fetched": 25,
+   "kept": 0
+  },
+  "Glance (InMobi)": {
+   "status": "ok",
+   "fetched": 25,
+   "kept": 0
+  },
+  "Glean": {
+   "status": "ok",
+   "fetched": 113,
+   "kept": 0
+  },
+  "Glomopay": {
+   "status": "ok",
+   "fetched": 12,
+   "kept": 1
+  },
+  "Goodera": {
+   "status": "ok",
+   "fetched": 41,
+   "kept": 0
+  },
+  "Google": {
+   "status": "ok",
+   "fetched": 65,
+   "kept": 2
+  },
+  "Grab": {
+   "status": "ok",
+   "fetched": 10,
+   "kept": 0
+  },
+  "Groww": {
+   "status": "ok",
+   "fetched": 16,
+   "kept": 1
+  },
+  "Gushwork": {
+   "status": "ok",
+   "fetched": 10,
+   "kept": 1
+  },
+  "H1": {
+   "status": "ok",
+   "fetched": 18,
+   "kept": 0
+  },
+  "HackerRank": {
+   "status": "ok",
+   "fetched": 29,
+   "kept": 0
+  },
+  "Headout": {
+   "status": "ok",
+   "fetched": 15,
+   "kept": 0
+  },
+  "Hevo Data": {
+   "status": "ok",
+   "fetched": 39,
+   "kept": 0
+  },
+  "HighLevel": {
+   "status": "ok",
+   "fetched": 79,
+   "kept": 0
+  },
+  "Infineon": {
+   "status": "ok",
+   "fetched": 99,
+   "kept": 2
+  },
+  "InMobi": {
+   "status": "ok",
+   "fetched": 54,
+   "kept": 0
+  },
+  "Innovaccer": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Instawork": {
+   "status": "ok",
+   "fetched": 51,
+   "kept": 0
+  },
+  "Interview Kickstart": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Jar": {
+   "status": "ok",
+   "fetched": 10,
+   "kept": 0
+  },
+  "Josys": {
+   "status": "ok",
+   "fetched": 18,
+   "kept": 0
+  },
+  "JoVE": {
+   "status": "ok",
+   "fetched": 129,
+   "kept": 4
+  },
+  "JPMorgan Chase": {
+   "status": "ok",
+   "fetched": 100,
+   "kept": 2
+  },
+  "Karya": {
+   "status": "ok",
+   "fetched": 35,
+   "kept": 2
+  },
+  "Kenko AI": {
+   "status": "ok",
+   "fetched": 5,
+   "kept": 0
+  },
+  "Kotak Mahindra Bank": {
+   "status": "ok",
+   "fetched": 100,
+   "kept": 0
+  },
+  "LetsTransport": {
+   "status": "ok",
+   "fetched": 3,
+   "kept": 0
+  },
+  "Lokal": {
+   "status": "ok",
+   "fetched": 67,
+   "kept": 2
+  },
+  "Meesho": {
+   "status": "ok",
+   "fetched": 63,
+   "kept": 0
+  },
+  "Mindtickle": {
+   "status": "ok",
+   "fetched": 18,
+   "kept": 0
+  },
+  "MiQ": {
+   "status": "ok",
+   "fetched": 45,
+   "kept": 0
+  },
+  "MiQ Digital": {
+   "status": "ok",
+   "fetched": 45,
+   "kept": 0
+  },
+  "Multiplier": {
+   "status": "ok",
+   "fetched": 99,
+   "kept": 0
+  },
+  "Myntra": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Neuron7.ai": {
+   "status": "ok",
+   "fetched": 20,
+   "kept": 0
+  },
+  "Nielsen / Gracenote": {
+   "status": "ok",
+   "fetched": 63,
+   "kept": 0
+  },
+  "Nium": {
+   "status": "ok",
+   "fetched": 39,
+   "kept": 0
+  },
+  "Observe.AI": {
+   "status": "ok",
+   "fetched": 7,
+   "kept": 0
+  },
+  "OneTrust": {
+   "status": "ok",
+   "fetched": 106,
+   "kept": 0
+  },
+  "PayPal": {
+   "status": "ok",
+   "fetched": 32,
+   "kept": 0
+  },
+  "Paytm (One97)": {
+   "status": "ok",
+   "fetched": 187,
+   "kept": 1
+  },
+  "PhonePe (Walmart)": {
+   "status": "ok",
+   "fetched": 190,
+   "kept": 1
+  },
+  "Plivo": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Plum": {
+   "status": "ok",
+   "fetched": 29,
+   "kept": 0
+  },
+  "Prodigal": {
+   "status": "ok",
+   "fetched": 7,
+   "kept": 0
+  },
+  "project44": {
+   "status": "ok",
+   "fetched": 8,
+   "kept": 0
+  },
+  "Razorpay": {
+   "status": "ok",
+   "fetched": 24,
+   "kept": 0
+  },
+  "Rubrik": {
+   "status": "ok",
+   "fetched": 239,
+   "kept": 1
+  },
+  "Sarvam AI": {
+   "status": "ok",
+   "fetched": 46,
+   "kept": 1
+  },
+  "Simpplr": {
+   "status": "ok",
+   "fetched": 3,
+   "kept": 0
+  },
+  "slice": {
+   "status": "ok",
+   "fetched": 43,
+   "kept": 0
+  },
+  "SpotDraft": {
+   "status": "ok",
+   "fetched": 10,
+   "kept": 0
+  },
+  "Sprinto": {
+   "status": "ok",
+   "fetched": 29,
+   "kept": 0
+  },
+  "Stable Money": {
+   "status": "ok",
+   "fetched": 16,
+   "kept": 4
+  },
+  "Stripe": {
+   "status": "ok",
+   "fetched": 735,
+   "kept": 0
+  },
+  "Swiggy": {
+   "status": "ok",
+   "fetched": 138,
+   "kept": 0
+  },
+  "Target": {
+   "status": "ok",
+   "fetched": 62,
+   "kept": 1
+  },
+  "Tide": {
+   "status": "ok",
+   "fetched": 88,
+   "kept": 0
+  },
+  "Truckbook": {
+   "status": "ok",
+   "fetched": 14,
+   "kept": 1
+  },
+  "Truecaller": {
+   "status": "ok",
+   "fetched": 39,
+   "kept": 0
+  },
+  "Turing": {
+   "status": "ok",
+   "fetched": 27,
+   "kept": 0
+  },
+  "Uber": {
+   "status": "ok",
+   "fetched": 34,
+   "kept": 1
+  },
+  "Uniphore": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Upstox": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Warner Music Group": {
+   "status": "ok",
+   "fetched": 34,
+   "kept": 0
+  },
+  "Wing Assistant": {
+   "status": "ok",
+   "fetched": 431,
+   "kept": 2
+  },
+  "Zamp": {
+   "status": "ok",
+   "fetched": 20,
+   "kept": 0
+  },
+  "Zeta": {
+   "status": "ok",
+   "fetched": 30,
+   "kept": 0
+  },
+  "Zolve": {
+   "status": "ok",
+   "fetched": 19,
+   "kept": 2
+  },
+  "Affle": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "Akamai": {
+   "status": "manual",
+   "note": "Oracle site, host unknown"
+  },
+  "Alaan": {
+   "status": "manual",
+   "note": "Rippling (403 to scripts)"
+  },
+  "Ather Energy": {
+   "status": "manual",
+   "note": "own site; APM/PM software Bengaluru"
+  },
+  "Awign": {
+   "status": "manual",
+   "note": "own site"
+  },
+  "BestDoc": {
+   "status": "manual",
+   "note": "Accel board; APM Bangalore"
+  },
+  "Binocs": {
+   "status": "manual",
+   "note": "Wellfound only"
+  },
+  "Birla Pivot (Aditya Birla)": {
+   "status": "manual",
+   "note": "Aditya Birla portal"
+  },
+  "BitScale": {
+   "status": "manual",
+   "note": "Notion page"
+  },
+  "BlackBuck": {
+   "status": "manual",
+   "note": "ATS not found (lever guess failed)"
+  },
+  "Booking Holdings": {
+   "status": "manual",
+   "note": "jobs.booking.com did not resolve from GitHub; check by hand; copied from job-radar companies.json"
+  },
+  "BrightChamps": {
+   "status": "manual",
+   "note": "Own careers page; ATS unknown"
+  },
+  "BusinessOnBot": {
+   "status": "manual",
+   "note": "Wellfound/YC only"
+  },
+  "CheQ": {
+   "status": "manual",
+   "note": "Wellfound only"
+  },
+  "Cradlewise": {
+   "status": "manual",
+   "note": "Listings load in browser; ATS unknown"
+  },
+  "Cyble": {
+   "status": "manual",
+   "note": "own site + YC"
+  },
+  "Digii (Collpoll)": {
+   "status": "manual",
+   "note": "Own careers page"
+  },
+  "Eloelo": {
+   "status": "manual",
+   "note": "ATS not found; seen on Weekday/NodeFlair"
+  },
+  "Emeritus": {
+   "status": "manual",
+   "note": "WordPress site; ATS not exposed"
+  },
+  "Exotel": {
+   "status": "manual",
+   "note": "Trakstar ATS (exotel.hire.trakstar.com)"
+  },
+  "Flipkart (Walmart)": {
+   "status": "manual",
+   "note": "TurboHire, JS-only"
+  },
+  "Forbes Advisor": {
+   "status": "manual",
+   "note": "Rippling (403 to scripts)"
+  },
+  "FrontPage": {
+   "status": "manual",
+   "note": "Notion + YC"
+  },
+  "GoodScore": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "GoSats": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "HDFC Bank": {
+   "status": "manual",
+   "note": "Careers page lists no ATS links"
+  },
+  "HealthEdge": {
+   "status": "manual",
+   "note": "iCIMS; APM/PM roles seen"
+  },
+  "Hector Beverages": {
+   "status": "manual",
+   "note": "Not researched in depth; careers_url unverified"
+  },
+  "HungerBox": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "HyperVerge": {
+   "status": "manual",
+   "note": "jobs link to LinkedIn/Google Forms; APM Bengaluru seen"
+  },
+  "Impact Guru": {
+   "status": "manual",
+   "note": "Wellfound/Cutshort only"
+  },
+  "InCred Financial Services": {
+   "status": "manual",
+   "note": "own careers page"
+  },
+  "Infinity Learn": {
+   "status": "manual",
+   "note": "Not researched in depth; careers_url unverified"
+  },
+  "Intuit": {
+   "status": "manual",
+   "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand"
+  },
+  "Joveo": {
+   "status": "manual",
+   "note": "Breezy HR (public JSON at /json could be added)"
+  },
+  "Jupiter": {
+   "status": "manual",
+   "note": "Keka; PM intern Bengaluru seen"
+  },
+  "Juspay": {
+   "status": "manual",
+   "note": "own site, no ATS"
+  },
+  "Kapiva": {
+   "status": "manual",
+   "note": "ATS unknown"
+  },
+  "Khatabook": {
+   "status": "manual",
+   "note": "ATS unknown; Product Analyst intern Bengaluru seen"
+  },
+  "Koch Business Solutions": {
+   "status": "manual",
+   "note": "Avature"
+  },
+  "Kuku FM": {
+   "status": "manual",
+   "note": "Breezy HR; APM / PM intern Bengaluru"
+  },
+  "Leadrat CRM": {
+   "status": "manual",
+   "note": "own site"
+  },
+  "Lenskart": {
+   "status": "manual",
+   "note": "Recruitee ATS; PM roles Bengaluru"
+  },
+  "Licious": {
+   "status": "manual",
+   "note": "own site; APM Bengaluru seen on job boards"
+  },
+  "Livspace": {
+   "status": "manual",
+   "note": "SenseHQ ATS; no supported API"
+  },
+  "Loadshare Networks": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "Microsoft": {
+   "status": "manual",
+   "note": "Eightfold API refused unauthenticated calls"
+  },
+  "MoEngage": {
+   "status": "manual",
+   "note": "Trakstar ATS; APM / Associate Product Analyst Bengaluru"
+  },
+  "Moody's": {
+   "status": "manual",
+   "note": "Radancy/TalentBrew site; no supported API"
+  },
+  "MyGate": {
+   "status": "manual",
+   "note": "No ATS found; jobs on Cutshort/LinkedIn"
+  },
+  "Narayana Health": {
+   "status": "manual",
+   "note": "Hospital chain; careers_url unverified; few product roles"
+  },
+  "Navi": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "Newton School": {
+   "status": "manual",
+   "note": "ATS not found (jobs.lever.co/newton is a different company)"
+  },
+  "Ninjacart": {
+   "status": "manual",
+   "note": "Accel portfolio board; PM 1-3 yrs Bengaluru seen"
+  },
+  "NoBroker": {
+   "status": "manual",
+   "note": "ATS unknown; Product Analyst Bengaluru seen"
+  },
+  "Norstella": {
+   "status": "manual",
+   "note": "TTC/TalentBrew-style portal; showed 0 jobs"
+  },
+  "Nykaa": {
+   "status": "manual",
+   "note": "own site; PM roles Bengaluru/Gurugram"
+  },
+  "Olyv (SmartCoin)": {
+   "status": "manual",
+   "note": "Keka"
+  },
+  "Peakflo": {
+   "status": "manual",
+   "note": "YC jobs"
+  },
+  "Peoplebox": {
+   "status": "manual",
+   "note": "YC jobs; APM Bengaluru"
+  },
+  "Pine Labs": {
+   "status": "manual",
+   "note": "ATS unknown"
+  },
+  "PlaySimple Games": {
+   "status": "manual",
+   "note": "ATS unknown"
+  },
+  "Pocket FM": {
+   "status": "manual",
+   "note": "page lists no jobs; APMs posted on LinkedIn/Naukri"
+  },
+  "Porter": {
+   "status": "manual",
+   "note": "ATS unknown; APM Bengaluru seen"
+  },
+  "Practo": {
+   "status": "manual",
+   "note": "redirect target from practo.com/company/careers; fetch failed"
+  },
+  "Precision Development (PxD)": {
+   "status": "manual",
+   "note": "BambooHR (precisiondev); no supported fetcher"
+  },
+  "Prismforce": {
+   "status": "manual",
+   "note": "Keka; APM role seen"
+  },
+  "Recruit CRM": {
+   "status": "manual",
+   "note": "own portal"
+  },
+  "Recruiterflow": {
+   "status": "manual",
+   "note": "Own ATS; listings load in browser"
+  },
+  "redBus": {
+   "status": "manual",
+   "note": "MakeMyTrip group; careers_url unverified"
+  },
+  "Rippling": {
+   "status": "manual",
+   "note": "ATS returns 403 to scripts; check by hand"
+  },
+  "RockED": {
+   "status": "manual",
+   "note": "ATS not found"
+  },
+  "Rupeek": {
+   "status": "manual",
+   "note": "Accel portfolio board; APM Bengaluru seen"
+  },
+  "SAP Labs": {
+   "status": "manual",
+   "note": "Careers page shows no jobs to scripts (built in the browser or bot check); check by hand; copied from job-radar companies.json"
+  },
+  "Scaler": {
+   "status": "manual",
+   "note": "own site"
+  },
+  "Scapia": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "SecPod": {
+   "status": "manual",
+   "note": "Keka (secpod.keka.com)"
+  },
+  "SENSE": {
+   "status": "manual",
+   "note": "SenseHQ portal"
+  },
+  "Setu (Pine Labs)": {
+   "status": "manual",
+   "note": "TurboHire pinelabsgroup.turbohire.co"
+  },
+  "ShareChat / Moj": {
+   "status": "manual",
+   "note": "JS site, ATS unknown; APM Bengaluru common"
+  },
+  "SISA": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "smallcase": {
+   "status": "manual",
+   "note": "ATS unknown"
+  },
+  "SmartQ": {
+   "status": "manual",
+   "note": "own JS careers site"
+  },
+  "Snapmint": {
+   "status": "manual",
+   "note": "no ATS"
+  },
+  "STAN": {
+   "status": "manual",
+   "note": "Notion page; also jobs.generalcatalyst.com/companies/stan"
+  },
+  "Sugar.fit": {
+   "status": "manual",
+   "note": "ATS not found; B Capital portfolio board"
+  },
+  "SuperKalam": {
+   "status": "manual",
+   "note": "YC jobs only"
+  },
+  "Tamasha.live": {
+   "status": "manual",
+   "note": "No ATS found; jobs on Cutshort/Wellfound/Weekday"
+  },
+  "Tesco Technology": {
+   "status": "manual",
+   "note": "SmartRecruiters board TescoBengaluru no longer exists; check tesco-careers.com by hand"
+  },
+  "tmrw house of brands": {
+   "status": "manual",
+   "note": "ATS not found"
+  },
+  "Ultrahuman": {
+   "status": "manual",
+   "note": "VC job board only; ATS unknown"
+  },
+  "Unacademy": {
+   "status": "manual",
+   "note": "ATS not found; careers_url unverified"
+  },
+  "Uni Cards": {
+   "status": "manual",
+   "note": "No ATS found; jobs on Cutshort, iimjobs, Accel/GC portfolio boards"
+  },
+  "Urban Company": {
+   "status": "manual",
+   "note": "ATS unknown; roles mostly Gurugram; copied from job-radar companies.json"
+  },
+  "Vahan": {
+   "status": "manual",
+   "note": "Trakstar Hire (no supported API); also YC jobs page"
+  },
+  "Weekday (YC)": {
+   "status": "manual",
+   "note": "YC jobs page"
+  },
+  "Wells Fargo": {
+   "status": "manual",
+   "note": "Own site; ATS tenant not exposed"
+  },
+  "WeWork India": {
+   "status": "manual",
+   "note": "Trakstar Hire; no obvious API"
+  },
+  "Whatfix": {
+   "status": "manual",
+   "note": "Trakstar ATS (whatfix101.hire.trakstar.com); many BLR PM/APM + PM intern roles"
+  },
+  "Wysa": {
+   "status": "manual",
+   "note": "own page with PDF JDs"
+  },
+  "Zepto": {
+   "status": "manual",
+   "note": "own JS site"
+  },
+  "Zerodha": {
+   "status": "manual",
+   "note": "own site; rare product roles"
+  },
+  "Zluri": {
+   "status": "manual",
+   "note": "Keka (zluri.keka.com)"
+  },
+  "Zoca": {
+   "status": "manual",
+   "note": "ATS not found (ashby guess failed); careers_url unverified"
+  },
+  "Zycus": {
+   "status": "manual",
+   "note": "SenseHQ portal"
+  },
+  "Adobe": {
+   "status": "ok",
+   "fetched": 57,
+   "kept": 0
+  },
+  "Amadeus": {
+   "status": "ok",
+   "fetched": 14,
+   "kept": 3
+  },
+  "Autodesk": {
+   "status": "ok",
+   "fetched": 1,
+   "kept": 0
+  },
+  "Postman": {
+   "status": "ok",
+   "fetched": 18,
+   "kept": 0
+  },
+  "Salesforce": {
+   "status": "ok",
+   "fetched": 65,
+   "kept": 0
+  },
+  "Visa": {
+   "status": "ok",
+   "fetched": 86,
+   "kept": 2
+  },
+  "Walmart Global Tech": {
+   "status": "ok",
+   "fetched": 100,
+   "kept": 0
+  }
+ }
+}

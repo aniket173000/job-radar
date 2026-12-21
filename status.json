@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-21",
   "companies": 100,
-  "jobs": 536,
-  "new": 80,
+  "jobs": 539,
+  "new": 539,
   "ok": 68,
   "errors": [
    "Guidewire"
@@ -76,7 +76,7 @@
   },
   "MongoDB": {
    "status": "ok",
-   "fetched": 453,
+   "fetched": 454,
    "kept": 2
   },
   "Elastic": {
@@ -109,8 +109,8 @@
   },
   "Okta": {
    "status": "ok",
-   "fetched": 335,
-   "kept": 10
+   "fetched": 336,
+   "kept": 11
   },
   "Booking Holdings": {
    "status": "manual",
@@ -173,7 +173,7 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 191,
+   "fetched": 190,
    "kept": 26
   },
   "Flipkart (Walmart)": {
@@ -207,8 +207,8 @@
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 29,
-   "kept": 13
+   "fetched": 30,
+   "kept": 14
   },
   "Capital One": {
    "status": "ok",
@@ -274,7 +274,7 @@
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 217,
+   "fetched": 216,
    "kept": 104
   },
   "Rubrik": {
@@ -293,8 +293,8 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 93,
-   "kept": 9
+   "fetched": 94,
+   "kept": 10
   },
   "Guidewire": {
    "status": "error",
@@ -381,7 +381,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 734,
+   "fetched": 735,
    "kept": 0
   },
   "Databricks": {
@@ -395,7 +395,7 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 723,
+   "fetched": 722,
    "kept": 0
   },
   "Glean": {
@@ -445,7 +445,7 @@
   },
   "CrowdStrike": {
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "kept": 3
   },
   "eBay": {
@@ -455,7 +455,7 @@
   },
   "Visa": {
    "status": "ok",
-   "fetched": 46,
+   "fetched": 47,
    "kept": 23
   },
   "Zoom": {
