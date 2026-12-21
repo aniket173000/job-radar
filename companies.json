@@ -1,102 +1,726 @@
 [
- {"name": "Google", "type": "google_html", "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Bengaluru%20India&q=software%20engineer"},
- {"name": "Airbnb", "type": "greenhouse", "token": "airbnb", "careers_url": "https://careers.airbnb.com/positions/"},
- {"name": "Atlassian", "type": "atlassian", "careers_url": "https://www.atlassian.com/company/careers/all-jobs", "note": "iCIMS outage since 2026-12-17 paused applications"},
- {"name": "LinkedIn (Microsoft)", "type": "chrome", "careers_url": "https://www.linkedin.com/jobs/search/?f_C=1337&geoId=90009633&keywords=software%20engineer", "note": "LinkedIn blocks scripts"},
- {"name": "Confluent", "type": "chrome", "careers_url": "https://www.ibm.com/careers/search?q=confluent", "note": "Acquired by IBM; careers redirect to IBM"},
- {"name": "Microsoft", "type": "chrome", "careers_url": "https://apply.careers.microsoft.com/careers?query=software%20engineer&location=Bangalore", "note": "Eightfold API refused unauthenticated calls"},
- {"name": "ServiceNow", "type": "html", "url": "https://careers.servicenow.com/jobs/?page={page}&search=software%20engineer&country=India", "link_re": "/jobs/\\d{6,}/[^\"'#?]+", "base": "https://careers.servicenow.com", "prefiltered": false, "pages": 3, "careers_url": "https://careers.servicenow.com/jobs/?search=software%20engineer&country=India"},
- {"name": "MongoDB", "type": "greenhouse", "token": "mongodb", "careers_url": "https://www.mongodb.com/careers", "note": "India eng roles mostly Gurugram"},
- {"name": "Elastic", "type": "greenhouse", "token": "elastic", "careers_url": "https://jobs.elastic.co"},
- {"name": "Cloudflare", "type": "greenhouse", "token": "cloudflare", "careers_url": "https://www.cloudflare.com/careers/jobs/?location=Bengaluru%2C+India"},
- {"name": "Salesforce", "type": "workday", "tenant": "salesforce", "wd": 12, "site": "External_Career_Site", "careers_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"},
- {"name": "Intuit", "type": "html", "url": "https://jobs.intuit.com/search-jobs/software%20engineer/27595/1?p={page}", "link_re": "/job/bengaluru/[^\"']+/27595/\\d+", "base": "https://jobs.intuit.com", "prefiltered": true, "pages": 3, "careers_url": "https://jobs.intuit.com/search-jobs/software%20engineer/27595/1"},
- {"name": "Twilio", "type": "greenhouse", "token": "twilio", "careers_url": "https://www.twilio.com/en-us/company/jobs", "note": "India roles are Remote - India"},
- {"name": "Splunk (Cisco)", "type": "chrome", "careers_url": "https://careers.cisco.com/global/en/search-results?keywords=splunk&location=Bangalore", "note": "Cisco Phenom site, JS-only"},
- {"name": "Pure Storage", "type": "greenhouse", "token": "purestorage", "careers_url": "https://job-boards.greenhouse.io/purestorage", "note": "Now Everpure"},
- {"name": "Okta", "type": "greenhouse", "token": "okta", "careers_url": "https://www.okta.com/company/careers/"},
- {"name": "Booking Holdings", "type": "jibe", "host": "jobs.booking.com", "careers_url": "https://jobs.booking.com/bookingholdings-coe/jobs?keywords=software%20engineer&location=Bangalore"},
- {"name": "Adobe", "type": "workday", "tenant": "adobe", "wd": 5, "site": "external_experienced", "careers_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"},
- {"name": "Walmart Global Tech", "type": "workday", "tenant": "walmart", "wd": 504, "site": "WalmartExternal", "careers_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal"},
- {"name": "DocuSign", "type": "jibe", "host": "careers.docusign.com", "careers_url": "https://careers.docusign.com", "note": "Endpoint unverified"},
- {"name": "Workday", "type": "workday", "tenant": "workday", "wd": 5, "site": "Workday", "careers_url": "https://workday.wd5.myworkdayjobs.com/Workday", "note": "Tenant/site unverified; India roles mostly Pune/Chennai"},
- {"name": "JFrog", "type": "greenhouse", "token": "jfrog", "careers_url": "https://join.jfrog.com/positions?gh_office=44918"},
- {"name": "AMD", "type": "jibe", "host": "careers.amd.com", "careers_url": "https://careers.amd.com/careers-home/jobs?keywords=software%20engineer&location=Bangalore", "note": "Endpoint unverified"},
- {"name": "Qualcomm", "type": "chrome", "careers_url": "https://careers.qualcomm.com/careers?query=software%20engineer&location=Bangalore", "note": "Eightfold API refused unauthenticated calls"},
- {"name": "Arm", "type": "html", "url": "https://careers.arm.com/search-jobs/software/33099/1?p={page}", "link_re": "/job/bengaluru/[^\"']+/33099/\\d+", "base": "https://careers.arm.com", "prefiltered": true, "pages": 2, "careers_url": "https://careers.arm.com/search-jobs", "note": "iCIMS outage paused applications"},
- {"name": "Meta", "type": "chrome", "careers_url": "https://www.metacareers.com/jobsearch/", "note": "JS-only (GraphQL)"},
- {"name": "Apple", "type": "html", "url": "https://jobs.apple.com/en-in/search?location=india-INDC&search=software%20engineer&page={page}", "link_re": "/en-in/details/[^\"']+", "base": "https://jobs.apple.com", "prefiltered": false, "loc_from_context": true, "pages": 3, "careers_url": "https://jobs.apple.com/en-in/search?location=india-INDC&search=software"},
- {"name": "Snowflake", "type": "ashby", "token": "snowflake", "careers_url": "https://jobs.ashbyhq.com/snowflake"},
- {"name": "Nvidia", "type": "workday", "tenant": "nvidia", "wd": 5, "site": "NVIDIAExternalCareerSite", "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"},
- {"name": "Uber", "type": "oracle_hcm", "host": "iaziqy.fa.ocs.oraclecloud.com", "site": "UberCareers", "job_url": "https://jobs.uber.com/en/jobs/{id}/", "careers_url": "https://jobs.uber.com/en/jobs/?team=Engineer"},
- {"name": "Arista Networks", "type": "smartrecruiters", "id": "AristaNetworks", "careers_url": "https://careers.smartrecruiters.com/AristaNetworks"},
- {"name": "Palo Alto Networks", "type": "skip", "careers_url": "https://jobs.paloaltonetworks.com/en/search-jobs/Bengaluru%2C%20Karnataka%2C%20India/47263/4/1269750-1267701-1277333/12x97194/77x59369/50/2", "note": "Skipped: he already holds a PANW offer"},
- {"name": "CrowdStrike", "type": "workday", "tenant": "crowdstrike", "wd": 5, "site": "crowdstrikecareers", "careers_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"},
- {"name": "Oracle (OCI)", "type": "oracle_hcm", "host": "eeho.fa.us2.oraclecloud.com", "site": "CX_45001", "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/{id}", "careers_url": "https://careers.oracle.com/en/sites/jobsearch/jobs?location=Bengaluru%2C%20Karnataka%2C%20India&locationLevel=city"},
- {"name": "PhonePe (Walmart)", "type": "smartrecruiters", "id": "PHONEPELIMITED", "careers_url": "https://careers.smartrecruiters.com/PHONEPELIMITED"},
- {"name": "Flipkart (Walmart)", "type": "chrome", "careers_url": "https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f", "note": "TurboHire, JS-only"},
- {"name": "Grab", "type": "smartrecruiters", "id": "Grab", "careers_url": "https://grab.careers/jobs/"},
- {"name": "Nutanix", "type": "html", "url": "https://jobs.jobvite.com/nutanix/jobs?c=Engineering", "link_re": "/nutanix/job/[A-Za-z0-9]+", "base": "https://jobs.jobvite.com", "prefiltered": false, "loc_from_context": true, "pages": 1, "careers_url": "https://jobs.jobvite.com/nutanix/jobs"},
- {"name": "Zscaler", "type": "greenhouse", "token": "zscaler", "careers_url": "https://job-boards.greenhouse.io/zscaler"},
- {"name": "SentinelOne", "type": "greenhouse", "token": "sentinellabs", "careers_url": "https://job-boards.greenhouse.io/sentinellabs"},
- {"name": "Swiggy", "type": "smartrecruiters", "id": "SWIGGY", "careers_url": "https://careers.swiggy.in/", "note": "SmartRecruiters id unverified via API"},
- {"name": "eBay", "type": "workday", "tenant": "ebay", "wd": 5, "site": "apply", "careers_url": "https://ebay.wd5.myworkdayjobs.com/apply"},
- {"name": "PayPal", "type": "eightfold", "host": "paypal.eightfold.ai", "domain": "paypal.com", "careers_url": "https://paypal.eightfold.ai/careers?domain=paypal.com&location=Bangalore"},
- {"name": "Visa", "type": "workday", "tenant": "visa", "wd": 5, "site": "Visa", "careers_url": "https://visa.wd5.myworkdayjobs.com/Visa"},
- {"name": "Capital One", "type": "html", "url": "https://www.capitalonecareers.com/location/bengaluru-jobs/1732/1269750-1267701-1277333/4?p={page}", "link_re": "/job/[^\"']+/1732/\\d+", "base": "https://www.capitalonecareers.com", "prefiltered": true, "pages": 2, "careers_url": "https://www.capitalonecareers.com/location/bengaluru-jobs/1732/1269750-1267701-1277333/4"},
- {"name": "Zoom", "type": "workday", "tenant": "zoom", "wd": 5, "site": "Zoom", "careers_url": "https://zoom.wd5.myworkdayjobs.com/Zoom"},
- {"name": "Autodesk", "type": "workday", "tenant": "autodesk", "wd": 1, "site": "Ext", "careers_url": "https://autodesk.wd1.myworkdayjobs.com/Ext"},
- {"name": "Couchbase", "type": "greenhouse", "token": "couchbaseinc", "careers_url": "https://job-boards.greenhouse.io/couchbaseinc", "note": "Went private (Haveli) in 2025"},
- {"name": "DigitalOcean", "type": "greenhouse", "token": "digitalocean98", "careers_url": "https://job-boards.greenhouse.io/digitalocean98"},
- {"name": "UiPath", "type": "ashby", "token": "uipath", "careers_url": "https://jobs.ashbyhq.com/uipath"},
- {"name": "Cisco", "type": "chrome", "careers_url": "https://careers.cisco.com/global/en/search-results?keywords=software%20engineer&location=Bangalore", "note": "Phenom, JS-only"},
- {"name": "Broadcom (VMware)", "type": "workday", "tenant": "broadcom", "wd": 1, "site": "External_Career", "careers_url": "https://broadcom.wd1.myworkdayjobs.com/External_Career"},
- {"name": "Synopsys", "type": "html", "url": "https://careers.synopsys.com/location/bengaluru-jobs/44408/1269750-1267701-1277333/4?p={page}", "link_re": "/job/[^\"']+/44408/\\d+", "base": "https://careers.synopsys.com", "prefiltered": true, "pages": 4, "careers_url": "https://careers.synopsys.com/location/bengaluru-jobs/44408/1269750-1267701-1277333/4"},
- {"name": "Cadence", "type": "workday", "tenant": "cadence", "wd": 1, "site": "External_Careers", "careers_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers"},
- {"name": "Groww", "type": "greenhouse", "token": "groww", "region": "eu", "careers_url": "https://job-boards.eu.greenhouse.io/groww", "extra_tokens": ["growwreferrals"]},
- {"name": "NetApp", "type": "html", "url": "https://careers.netapp.com/location/bengaluru-jobs/27600/1269750-1267701-1277333/4?p={page}", "link_re": "/job/[^\"']+/27600/\\d+", "base": "https://careers.netapp.com", "prefiltered": true, "pages": 4, "careers_url": "https://careers.netapp.com/location/bengaluru-jobs/27600/1269750-1267701-1277333/4"},
- {"name": "Akamai", "type": "chrome", "careers_url": "https://jobs.akamai.com/en/sites/CX_1/jobs?keyword=software&location=India&locationLevel=country", "note": "Oracle HCM host behind jobs.akamai.com not found"},
- {"name": "Morgan Stanley", "type": "eightfold", "host": "morganstanley.eightfold.ai", "domain": "morganstanley.com", "careers_url": "https://morganstanley.eightfold.ai/careers?domain=morganstanley.com&location=Bengaluru"},
- {"name": "Mastercard", "type": "chrome", "careers_url": "https://careers.mastercard.com/us/en/search-results?keywords=software%20engineer", "note": "Phenom, JS-only; India roles mostly Pune"},
- {"name": "Fortinet", "type": "oracle_hcm", "host": "edel.fa.us2.oraclecloud.com", "site": "CX_2001", "careers_url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001"},
- {"name": "Coinbase", "type": "greenhouse", "token": "coinbase", "careers_url": "https://www.coinbase.com/careers/positions"},
- {"name": "Amazon", "type": "amazon", "careers_url": "https://www.amazon.jobs/en/search?base_query=software+engineer&country=IND"},
- {"name": "Rubrik", "type": "greenhouse", "token": "rubrik", "careers_url": "https://www.rubrik.com/company/careers/departments"},
- {"name": "Goldman Sachs", "type": "oracle_hcm", "host": "hdpc.fa.us2.oraclecloud.com", "site": "LateralHiring", "job_url": "https://higher.gs.com/roles/{id}", "careers_url": "https://higher.gs.com/results?LOCATION=Bengaluru", "note": "Endpoint unverified; fall back to Chrome"},
- {"name": "Eternal (Zomato / Blinkit)", "type": "chrome", "careers_url": "https://www.eternal.com/careers/", "note": "JS-only, ATS unknown"},
- {"name": "JPMorgan Chase", "type": "oracle_hcm", "host": "jpmc.fa.oraclecloud.com", "site": "CX_1001", "careers_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?location=India"},
- {"name": "Nasdaq Inc", "type": "workday", "tenant": "nasdaq", "wd": 1, "site": "Global_External_Site", "careers_url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site"},
- {"name": "Q2 Holdings", "type": "workday", "tenant": "q2ebanking", "wd": 5, "site": "Q2", "careers_url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2"},
- {"name": "Guidewire", "type": "html", "url": "https://www.guidewire.com/about/careers/jobs.md", "link_re": "/about/careers/jobs/[^\\s)\"']+", "base": "https://www.guidewire.com", "prefiltered": false, "loc_from_context": true, "pages": 1, "careers_url": "https://www.guidewire.com/about/careers/jobs"},
- {"name": "Informatica", "type": "workday", "tenant": "salesforce", "wd": 12, "site": "External_Career_Site", "search": "Informatica", "careers_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site", "note": "Now part of Salesforce"},
- {"name": "Pegasystems", "type": "html", "url": "https://www.pega.com/about/careers/search?f%5B0%5D=location%3A25951&page={page0}", "link_re": "/about/careers/\\d+/[^\"']+", "base": "https://www.pega.com", "prefiltered": true, "pages": 2, "careers_url": "https://www.pega.com/about/careers/search?f%5B0%5D=location%3A25951"},
- {"name": "Intel", "type": "workday", "tenant": "intel", "wd": 1, "site": "External", "careers_url": "https://intel.wd1.myworkdayjobs.com/External"},
- {"name": "Take-Two (Zynga)", "type": "greenhouse", "token": "zyngacareers", "careers_url": "https://job-boards.greenhouse.io/zyngacareers"},
- {"name": "Electronic Arts", "type": "skip", "careers_url": "https://jobs.ea.com/en_US/careers/SearchJobs", "note": "India roles are Hyderabad only (not Bengaluru)"},
- {"name": "American Express", "type": "chrome", "careers_url": "https://careers.americanexpress.com/en/sites/CX_1/jobs?location=Bangalore%2C+KA%2C+India&locationId=300000032710695&locationLevel=city", "note": "Oracle HCM host not found"},
- {"name": "Freshworks", "type": "smartrecruiters", "id": "Freshworks", "careers_url": "https://careers.smartrecruiters.com/Freshworks"},
- {"name": "Commvault", "type": "greenhouse", "token": "commvault", "careers_url": "https://job-boards.greenhouse.io/commvault"},
- {"name": "Check Point", "type": "chrome", "careers_url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search", "note": "Custom portal, JS-loaded"},
- {"name": "Paytm (One97)", "type": "lever", "token": "paytm", "careers_url": "https://jobs.lever.co/paytm"},
- {"name": "SAP Labs", "type": "html", "url": "https://jobs.sap.com/search/?q=developer&locationsearch=Bangalore&startrow={row}", "link_re": "/job/[^\"']+/\\d+/?", "base": "https://jobs.sap.com", "prefiltered": true, "pages": 3, "careers_url": "https://jobs.sap.com/go/Developer-Jobs-in-Bangalore/896601/"},
- {"name": "Delhivery", "type": "chrome", "careers_url": "https://www.delhivery.com/careers", "note": "JS-only, ATS unknown"},
- {"name": "Equinix", "type": "workday", "tenant": "equinix", "wd": 1, "site": "External", "careers_url": "https://careers.equinix.com/jobs?keywords=software&location=Bengaluru"},
- {"name": "Thomson Reuters", "type": "chrome", "careers_url": "https://careers.thomsonreuters.com/us/en/search-results?keywords=software%20engineer&location=Bangalore", "note": "Phenom, JS-only"},
- {"name": "LSEG", "type": "workday", "tenant": "lseg", "wd": 3, "site": "Careers", "careers_url": "https://lseg.wd3.myworkdayjobs.com/Careers"},
- {"name": "Lowe's India", "type": "chrome", "careers_url": "https://talent.lowes.com/in/search-results?keywords=software%20engineer", "note": "Phenom, JS-only"},
- {"name": "Tesco Technology", "type": "smartrecruiters", "id": "TescoBengaluru", "careers_url": "https://jobs.smartrecruiters.com/TescoBengaluru"},
- {"name": "Target", "type": "html", "url": "https://indiajobs.target.com/search-jobs?p={page}", "link_re": "/job/bengaluru/[^\"']+/34386/\\d+", "base": "https://indiajobs.target.com", "prefiltered": true, "pages": 5, "careers_url": "https://indiajobs.target.com/search-jobs"},
- {"name": "Meesho", "type": "lever", "token": "meesho", "careers_url": "https://jobs.lever.co/meesho"},
- {"name": "Pine Labs", "type": "chrome", "careers_url": "https://pinelabs.com/careers", "note": "ATS unknown"},
- {"name": "Urban Company", "type": "chrome", "careers_url": "https://www.urbancompany.com/careers", "note": "ATS unknown; roles mostly Gurugram"},
- {"name": "Adyen", "type": "greenhouse", "token": "adyen", "careers_url": "https://job-boards.greenhouse.io/adyen", "note": "No Bengaluru eng roles seen"},
- {"name": "Stripe", "type": "greenhouse", "token": "stripe", "careers_url": "https://stripe.com/jobs/search?office_locations=Asia+Pacific--Bengaluru"},
- {"name": "Databricks", "type": "greenhouse", "token": "databricks", "careers_url": "https://www.databricks.com/company/careers/open-positions"},
- {"name": "Rippling", "type": "rippling", "token": "rippling", "careers_url": "https://www.rippling.com/careers/open-roles", "note": "API returned errors to the fetcher; may need Chrome"},
- {"name": "Postman", "type": "workday", "tenant": "postman", "wd": 108, "site": "careers", "careers_url": "https://postman.wd108.myworkdayjobs.com/careers", "note": "Moved from Greenhouse to Workday"},
- {"name": "Anthropic", "type": "greenhouse", "token": "anthropic", "careers_url": "https://job-boards.greenhouse.io/anthropic"},
- {"name": "Glean", "type": "greenhouse", "token": "gleanwork", "careers_url": "https://job-boards.greenhouse.io/gleanwork"},
- {"name": "Razorpay", "type": "greenhouse", "token": "razorpaysoftwareprivatelimited", "careers_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited"},
- {"name": "Cashfree Payments", "type": "html", "url": "https://careers.kula.ai/cashfree", "link_re": "/cashfree/\\d+-[^\"'?]+", "base": "https://careers.kula.ai", "prefiltered": false, "loc_from_context": true, "pages": 1, "careers_url": "https://careers.kula.ai/cashfree", "extra": true},
- {"name": "Sarvam AI", "type": "html", "url": "https://www.sarvam.ai/careers", "link_re": "/careers/jobs/[0-9a-f-]{36}", "base": "https://www.sarvam.ai", "prefiltered": true, "pages": 1, "careers_url": "https://www.sarvam.ai/careers", "extra": true}
+ {
+  "name": "Google",
+  "type": "google_html",
+  "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Bengaluru%20India&q=software%20engineer"
+ },
+ {
+  "name": "Airbnb",
+  "type": "greenhouse",
+  "token": "airbnb",
+  "careers_url": "https://careers.airbnb.com/positions/"
+ },
+ {
+  "name": "Atlassian",
+  "type": "atlassian",
+  "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
+  "note": "iCIMS outage since 2026-12-17 paused applications"
+ },
+ {
+  "name": "LinkedIn (Microsoft)",
+  "type": "chrome",
+  "careers_url": "https://www.linkedin.com/jobs/search/?f_C=1337&geoId=90009633&keywords=software%20engineer",
+  "note": "LinkedIn blocks scripts"
+ },
+ {
+  "name": "Confluent",
+  "type": "chrome",
+  "careers_url": "https://www.ibm.com/careers/search?q=confluent",
+  "note": "Acquired by IBM; careers redirect to IBM"
+ },
+ {
+  "name": "Microsoft",
+  "type": "chrome",
+  "careers_url": "https://apply.careers.microsoft.com/careers?query=software%20engineer&location=Bangalore",
+  "note": "Eightfold API refused unauthenticated calls"
+ },
+ {
+  "name": "ServiceNow",
+  "type": "html",
+  "url": "https://careers.servicenow.com/jobs/?page={page}&search=software%20engineer&country=India",
+  "link_re": "/jobs/\\d{6,}/[^\"'#?]+",
+  "base": "https://careers.servicenow.com",
+  "prefiltered": false,
+  "pages": 3,
+  "careers_url": "https://careers.servicenow.com/jobs/?search=software%20engineer&country=India"
+ },
+ {
+  "name": "MongoDB",
+  "type": "greenhouse",
+  "token": "mongodb",
+  "careers_url": "https://www.mongodb.com/careers",
+  "note": "India eng roles mostly Gurugram"
+ },
+ {
+  "name": "Elastic",
+  "type": "greenhouse",
+  "token": "elastic",
+  "careers_url": "https://jobs.elastic.co"
+ },
+ {
+  "name": "Cloudflare",
+  "type": "greenhouse",
+  "token": "cloudflare",
+  "careers_url": "https://www.cloudflare.com/careers/jobs/?location=Bengaluru%2C+India"
+ },
+ {
+  "name": "Salesforce",
+  "type": "workday",
+  "tenant": "salesforce",
+  "wd": 12,
+  "site": "External_Career_Site",
+  "careers_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+ },
+ {
+  "name": "Intuit",
+  "type": "html",
+  "url": "https://jobs.intuit.com/search-jobs/software%20engineer/27595/1?p={page}",
+  "link_re": "/job/bengaluru/[^\"']+/27595/\\d+",
+  "base": "https://jobs.intuit.com",
+  "prefiltered": true,
+  "pages": 3,
+  "careers_url": "https://jobs.intuit.com/search-jobs/software%20engineer/27595/1"
+ },
+ {
+  "name": "Twilio",
+  "type": "greenhouse",
+  "token": "twilio",
+  "careers_url": "https://www.twilio.com/en-us/company/jobs",
+  "note": "India roles are Remote - India"
+ },
+ {
+  "name": "Splunk (Cisco)",
+  "type": "chrome",
+  "careers_url": "https://careers.cisco.com/global/en/search-results?keywords=splunk&location=Bangalore",
+  "note": "Cisco Phenom site, JS-only"
+ },
+ {
+  "name": "Pure Storage",
+  "type": "greenhouse",
+  "token": "purestorage",
+  "careers_url": "https://job-boards.greenhouse.io/purestorage",
+  "note": "Now Everpure"
+ },
+ {
+  "name": "Okta",
+  "type": "greenhouse",
+  "token": "okta",
+  "careers_url": "https://www.okta.com/company/careers/"
+ },
+ {
+  "name": "Booking Holdings",
+  "careers_url": "https://jobs.booking.com/bookingholdings-coe/jobs?keywords=software%20engineer&location=Bangalore",
+  "type": "chrome",
+  "note": "jobs.booking.com did not resolve from GitHub; check by hand"
+ },
+ {
+  "name": "Adobe",
+  "type": "workday",
+  "tenant": "adobe",
+  "wd": 5,
+  "site": "external_experienced",
+  "careers_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+ },
+ {
+  "name": "Walmart Global Tech",
+  "type": "workday",
+  "tenant": "walmart",
+  "wd": 504,
+  "site": "WalmartExternal",
+  "careers_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal"
+ },
+ {
+  "name": "DocuSign",
+  "careers_url": "https://careers.docusign.com",
+  "type": "chrome",
+  "note": "Job API timed out from GitHub; check by hand"
+ },
+ {
+  "name": "Workday",
+  "type": "workday",
+  "tenant": "workday",
+  "wd": 5,
+  "site": "Workday",
+  "careers_url": "https://workday.wd5.myworkdayjobs.com/Workday",
+  "note": "Tenant/site unverified; India roles mostly Pune/Chennai"
+ },
+ {
+  "name": "JFrog",
+  "type": "greenhouse",
+  "token": "jfrog",
+  "careers_url": "https://join.jfrog.com/positions?gh_office=44918"
+ },
+ {
+  "name": "AMD",
+  "careers_url": "https://careers.amd.com/careers-home/jobs?keywords=software%20engineer&location=Bangalore",
+  "type": "chrome",
+  "note": "Job API timed out from GitHub; check by hand"
+ },
+ {
+  "name": "Qualcomm",
+  "type": "chrome",
+  "careers_url": "https://careers.qualcomm.com/careers?query=software%20engineer&location=Bangalore",
+  "note": "Eightfold API refused unauthenticated calls"
+ },
+ {
+  "name": "Arm",
+  "type": "html",
+  "url": "https://careers.arm.com/search-jobs/software/33099/1?p={page}",
+  "link_re": "/job/bengaluru/[^\"']+/33099/\\d+",
+  "base": "https://careers.arm.com",
+  "prefiltered": true,
+  "pages": 2,
+  "careers_url": "https://careers.arm.com/search-jobs",
+  "note": "iCIMS outage paused applications"
+ },
+ {
+  "name": "Meta",
+  "type": "chrome",
+  "careers_url": "https://www.metacareers.com/jobsearch/",
+  "note": "JS-only (GraphQL)"
+ },
+ {
+  "name": "Apple",
+  "type": "html",
+  "url": "https://jobs.apple.com/en-in/search?location=india-INDC&search=software%20engineer&page={page}",
+  "link_re": "/en-in/details/[^\"']+",
+  "base": "https://jobs.apple.com",
+  "prefiltered": false,
+  "loc_from_context": true,
+  "pages": 3,
+  "careers_url": "https://jobs.apple.com/en-in/search?location=india-INDC&search=software"
+ },
+ {
+  "name": "Snowflake",
+  "type": "ashby",
+  "token": "snowflake",
+  "careers_url": "https://jobs.ashbyhq.com/snowflake"
+ },
+ {
+  "name": "Nvidia",
+  "type": "workday",
+  "tenant": "nvidia",
+  "wd": 5,
+  "site": "NVIDIAExternalCareerSite",
+  "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+ },
+ {
+  "name": "Uber",
+  "type": "oracle_hcm",
+  "host": "iaziqy.fa.ocs.oraclecloud.com",
+  "site": "UberCareers",
+  "job_url": "https://jobs.uber.com/en/jobs/{id}/",
+  "careers_url": "https://jobs.uber.com/en/jobs/?team=Engineer"
+ },
+ {
+  "name": "Arista Networks",
+  "type": "smartrecruiters",
+  "id": "AristaNetworks",
+  "careers_url": "https://careers.smartrecruiters.com/AristaNetworks"
+ },
+ {
+  "name": "Palo Alto Networks",
+  "type": "skip",
+  "careers_url": "https://jobs.paloaltonetworks.com/en/search-jobs/Bengaluru%2C%20Karnataka%2C%20India/47263/4/1269750-1267701-1277333/12x97194/77x59369/50/2",
+  "note": "Skipped: he already holds a PANW offer"
+ },
+ {
+  "name": "CrowdStrike",
+  "type": "workday",
+  "tenant": "crowdstrike",
+  "wd": 5,
+  "site": "crowdstrikecareers",
+  "careers_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
+ },
+ {
+  "name": "Oracle (OCI)",
+  "type": "oracle_hcm",
+  "host": "eeho.fa.us2.oraclecloud.com",
+  "site": "CX_45001",
+  "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/{id}",
+  "careers_url": "https://careers.oracle.com/en/sites/jobsearch/jobs?location=Bengaluru%2C%20Karnataka%2C%20India&locationLevel=city"
+ },
+ {
+  "name": "PhonePe (Walmart)",
+  "type": "smartrecruiters",
+  "id": "PHONEPELIMITED",
+  "careers_url": "https://careers.smartrecruiters.com/PHONEPELIMITED"
+ },
+ {
+  "name": "Flipkart (Walmart)",
+  "type": "chrome",
+  "careers_url": "https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f",
+  "note": "TurboHire, JS-only"
+ },
+ {
+  "name": "Grab",
+  "type": "smartrecruiters",
+  "id": "Grab",
+  "careers_url": "https://grab.careers/jobs/"
+ },
+ {
+  "name": "Nutanix",
+  "type": "html",
+  "url": "https://jobs.jobvite.com/nutanix/jobs?c=Engineering",
+  "link_re": "/nutanix/job/[A-Za-z0-9]+",
+  "base": "https://jobs.jobvite.com",
+  "prefiltered": false,
+  "loc_from_context": true,
+  "pages": 1,
+  "careers_url": "https://jobs.jobvite.com/nutanix/jobs"
+ },
+ {
+  "name": "Zscaler",
+  "type": "greenhouse",
+  "token": "zscaler",
+  "careers_url": "https://job-boards.greenhouse.io/zscaler"
+ },
+ {
+  "name": "SentinelOne",
+  "type": "greenhouse",
+  "token": "sentinellabs",
+  "careers_url": "https://job-boards.greenhouse.io/sentinellabs"
+ },
+ {
+  "name": "Swiggy",
+  "type": "smartrecruiters",
+  "id": "SWIGGY",
+  "careers_url": "https://careers.swiggy.in/",
+  "note": "SmartRecruiters id unverified via API"
+ },
+ {
+  "name": "eBay",
+  "type": "workday",
+  "tenant": "ebay",
+  "wd": 5,
+  "site": "apply",
+  "careers_url": "https://ebay.wd5.myworkdayjobs.com/apply"
+ },
+ {
+  "name": "PayPal",
+  "type": "eightfold",
+  "host": "paypal.eightfold.ai",
+  "domain": "paypal.com",
+  "careers_url": "https://paypal.eightfold.ai/careers?domain=paypal.com&location=Bangalore"
+ },
+ {
+  "name": "Visa",
+  "type": "workday",
+  "tenant": "visa",
+  "wd": 5,
+  "site": "Visa",
+  "careers_url": "https://visa.wd5.myworkdayjobs.com/Visa"
+ },
+ {
+  "name": "Capital One",
+  "type": "html",
+  "url": "https://www.capitalonecareers.com/location/bengaluru-jobs/1732/1269750-1267701-1277333/4?p={page}",
+  "link_re": "/job/[^\"']+/1732/\\d+",
+  "base": "https://www.capitalonecareers.com",
+  "prefiltered": true,
+  "pages": 2,
+  "careers_url": "https://www.capitalonecareers.com/location/bengaluru-jobs/1732/1269750-1267701-1277333/4"
+ },
+ {
+  "name": "Zoom",
+  "type": "workday",
+  "tenant": "zoom",
+  "wd": 5,
+  "site": "Zoom",
+  "careers_url": "https://zoom.wd5.myworkdayjobs.com/Zoom"
+ },
+ {
+  "name": "Autodesk",
+  "type": "workday",
+  "tenant": "autodesk",
+  "wd": 1,
+  "site": "Ext",
+  "careers_url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
+ },
+ {
+  "name": "Couchbase",
+  "type": "greenhouse",
+  "token": "couchbaseinc",
+  "careers_url": "https://job-boards.greenhouse.io/couchbaseinc",
+  "note": "Went private (Haveli) in 2025"
+ },
+ {
+  "name": "DigitalOcean",
+  "type": "greenhouse",
+  "token": "digitalocean98",
+  "careers_url": "https://job-boards.greenhouse.io/digitalocean98"
+ },
+ {
+  "name": "UiPath",
+  "type": "ashby",
+  "token": "uipath",
+  "careers_url": "https://jobs.ashbyhq.com/uipath"
+ },
+ {
+  "name": "Cisco",
+  "type": "chrome",
+  "careers_url": "https://careers.cisco.com/global/en/search-results?keywords=software%20engineer&location=Bangalore",
+  "note": "Phenom, JS-only"
+ },
+ {
+  "name": "Broadcom (VMware)",
+  "type": "workday",
+  "tenant": "broadcom",
+  "wd": 1,
+  "site": "External_Career",
+  "careers_url": "https://broadcom.wd1.myworkdayjobs.com/External_Career"
+ },
+ {
+  "name": "Synopsys",
+  "type": "html",
+  "url": "https://careers.synopsys.com/location/bengaluru-jobs/44408/1269750-1267701-1277333/4?p={page}",
+  "link_re": "/job/[^\"']+/44408/\\d+",
+  "base": "https://careers.synopsys.com",
+  "prefiltered": true,
+  "pages": 4,
+  "careers_url": "https://careers.synopsys.com/location/bengaluru-jobs/44408/1269750-1267701-1277333/4"
+ },
+ {
+  "name": "Cadence",
+  "type": "workday",
+  "tenant": "cadence",
+  "wd": 1,
+  "site": "External_Careers",
+  "careers_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers"
+ },
+ {
+  "name": "Groww",
+  "type": "html",
+  "careers_url": "https://job-boards.eu.greenhouse.io/groww",
+  "urls": [
+   "https://job-boards.eu.greenhouse.io/groww",
+   "https://job-boards.eu.greenhouse.io/growwreferrals"
+  ],
+  "link_re": "/(?:groww|growwreferrals)/jobs/\\d+",
+  "base": "https://job-boards.eu.greenhouse.io",
+  "prefiltered": true,
+  "pages": 1,
+  "note": "EU Greenhouse board pages (the EU API host does not exist)"
+ },
+ {
+  "name": "NetApp",
+  "type": "html",
+  "url": "https://careers.netapp.com/location/bengaluru-jobs/27600/1269750-1267701-1277333/4?p={page}",
+  "link_re": "/job/[^\"']+/27600/\\d+",
+  "base": "https://careers.netapp.com",
+  "prefiltered": true,
+  "pages": 4,
+  "careers_url": "https://careers.netapp.com/location/bengaluru-jobs/27600/1269750-1267701-1277333/4"
+ },
+ {
+  "name": "Akamai",
+  "type": "chrome",
+  "careers_url": "https://jobs.akamai.com/en/sites/CX_1/jobs?keyword=software&location=India&locationLevel=country",
+  "note": "Oracle HCM host behind jobs.akamai.com not found"
+ },
+ {
+  "name": "Morgan Stanley",
+  "type": "eightfold",
+  "host": "morganstanley.eightfold.ai",
+  "domain": "morganstanley.com",
+  "careers_url": "https://morganstanley.eightfold.ai/careers?domain=morganstanley.com&location=Bengaluru"
+ },
+ {
+  "name": "Mastercard",
+  "type": "chrome",
+  "careers_url": "https://careers.mastercard.com/us/en/search-results?keywords=software%20engineer",
+  "note": "Phenom, JS-only; India roles mostly Pune"
+ },
+ {
+  "name": "Fortinet",
+  "type": "oracle_hcm",
+  "host": "edel.fa.us2.oraclecloud.com",
+  "site": "CX_2001",
+  "careers_url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001"
+ },
+ {
+  "name": "Coinbase",
+  "type": "greenhouse",
+  "token": "coinbase",
+  "careers_url": "https://www.coinbase.com/careers/positions"
+ },
+ {
+  "name": "Amazon",
+  "type": "amazon",
+  "careers_url": "https://www.amazon.jobs/en/search?base_query=software+engineer&country=IND"
+ },
+ {
+  "name": "Rubrik",
+  "type": "greenhouse",
+  "token": "rubrik",
+  "careers_url": "https://www.rubrik.com/company/careers/departments"
+ },
+ {
+  "name": "Goldman Sachs",
+  "type": "oracle_hcm",
+  "host": "hdpc.fa.us2.oraclecloud.com",
+  "site": "LateralHiring",
+  "job_url": "https://higher.gs.com/roles/{id}",
+  "careers_url": "https://higher.gs.com/results?LOCATION=Bengaluru",
+  "note": "Endpoint unverified; fall back to Chrome"
+ },
+ {
+  "name": "Eternal (Zomato / Blinkit)",
+  "type": "chrome",
+  "careers_url": "https://www.eternal.com/careers/",
+  "note": "JS-only, ATS unknown"
+ },
+ {
+  "name": "JPMorgan Chase",
+  "type": "oracle_hcm",
+  "host": "jpmc.fa.oraclecloud.com",
+  "site": "CX_1001",
+  "careers_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?location=India"
+ },
+ {
+  "name": "Nasdaq Inc",
+  "type": "workday",
+  "tenant": "nasdaq",
+  "wd": 1,
+  "site": "Global_External_Site",
+  "careers_url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site"
+ },
+ {
+  "name": "Q2 Holdings",
+  "type": "workday",
+  "tenant": "q2ebanking",
+  "wd": 5,
+  "site": "Q2",
+  "careers_url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2"
+ },
+ {
+  "name": "Guidewire",
+  "type": "html",
+  "url": "https://www.guidewire.com/about/careers/jobs.md",
+  "link_re": "/about/careers/jobs/[^\\s)\"']+",
+  "base": "https://www.guidewire.com",
+  "prefiltered": false,
+  "loc_from_context": true,
+  "pages": 1,
+  "careers_url": "https://www.guidewire.com/about/careers/jobs"
+ },
+ {
+  "name": "Informatica",
+  "type": "workday",
+  "tenant": "salesforce",
+  "wd": 12,
+  "site": "External_Career_Site",
+  "search": "Informatica",
+  "careers_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+  "note": "Now part of Salesforce"
+ },
+ {
+  "name": "Pegasystems",
+  "careers_url": "https://www.pega.com/about/careers/search?f%5B0%5D=location%3A25951",
+  "type": "chrome",
+  "note": "Site returns 403 to scripts; check by hand"
+ },
+ {
+  "name": "Intel",
+  "type": "workday",
+  "tenant": "intel",
+  "wd": 1,
+  "site": "External",
+  "careers_url": "https://intel.wd1.myworkdayjobs.com/External"
+ },
+ {
+  "name": "Take-Two (Zynga)",
+  "type": "greenhouse",
+  "token": "zyngacareers",
+  "careers_url": "https://job-boards.greenhouse.io/zyngacareers"
+ },
+ {
+  "name": "Electronic Arts",
+  "type": "skip",
+  "careers_url": "https://jobs.ea.com/en_US/careers/SearchJobs",
+  "note": "India roles are Hyderabad only (not Bengaluru)"
+ },
+ {
+  "name": "American Express",
+  "type": "chrome",
+  "careers_url": "https://careers.americanexpress.com/en/sites/CX_1/jobs?location=Bangalore%2C+KA%2C+India&locationId=300000032710695&locationLevel=city",
+  "note": "Oracle HCM host not found"
+ },
+ {
+  "name": "Freshworks",
+  "type": "smartrecruiters",
+  "id": "Freshworks",
+  "careers_url": "https://careers.smartrecruiters.com/Freshworks"
+ },
+ {
+  "name": "Commvault",
+  "type": "greenhouse",
+  "token": "commvault",
+  "careers_url": "https://job-boards.greenhouse.io/commvault"
+ },
+ {
+  "name": "Check Point",
+  "type": "chrome",
+  "careers_url": "https://careers.checkpoint.com/index.php?m=cpcareers&a=search",
+  "note": "Custom portal, JS-loaded"
+ },
+ {
+  "name": "Paytm (One97)",
+  "type": "lever",
+  "token": "paytm",
+  "careers_url": "https://jobs.lever.co/paytm"
+ },
+ {
+  "name": "SAP Labs",
+  "type": "html",
+  "url": "https://jobs.sap.com/search/?q=developer&locationsearch=Bangalore&startrow={row}",
+  "link_re": "/job/[^\"']+/\\d+/?",
+  "base": "https://jobs.sap.com",
+  "prefiltered": true,
+  "pages": 3,
+  "careers_url": "https://jobs.sap.com/go/Developer-Jobs-in-Bangalore/896601/"
+ },
+ {
+  "name": "Delhivery",
+  "type": "chrome",
+  "careers_url": "https://www.delhivery.com/careers",
+  "note": "JS-only, ATS unknown"
+ },
+ {
+  "name": "Equinix",
+  "type": "workday",
+  "tenant": "equinix",
+  "wd": 1,
+  "site": "External",
+  "careers_url": "https://careers.equinix.com/jobs?keywords=software&location=Bengaluru"
+ },
+ {
+  "name": "Thomson Reuters",
+  "type": "chrome",
+  "careers_url": "https://careers.thomsonreuters.com/us/en/search-results?keywords=software%20engineer&location=Bangalore",
+  "note": "Phenom, JS-only"
+ },
+ {
+  "name": "LSEG",
+  "type": "workday",
+  "tenant": "lseg",
+  "wd": 3,
+  "site": "Careers",
+  "careers_url": "https://lseg.wd3.myworkdayjobs.com/Careers"
+ },
+ {
+  "name": "Lowe's India",
+  "type": "chrome",
+  "careers_url": "https://talent.lowes.com/in/search-results?keywords=software%20engineer",
+  "note": "Phenom, JS-only"
+ },
+ {
+  "name": "Tesco Technology",
+  "careers_url": "https://jobs.smartrecruiters.com/TescoBengaluru",
+  "type": "chrome",
+  "note": "SmartRecruiters board TescoBengaluru no longer exists; check tesco-careers.com by hand"
+ },
+ {
+  "name": "Target",
+  "type": "html",
+  "url": "https://indiajobs.target.com/search-jobs?p={page}",
+  "link_re": "/job/bengaluru/[^\"']+/34386/\\d+",
+  "base": "https://indiajobs.target.com",
+  "prefiltered": true,
+  "pages": 5,
+  "careers_url": "https://indiajobs.target.com/search-jobs"
+ },
+ {
+  "name": "Meesho",
+  "type": "lever",
+  "token": "meesho",
+  "careers_url": "https://jobs.lever.co/meesho"
+ },
+ {
+  "name": "Pine Labs",
+  "type": "chrome",
+  "careers_url": "https://pinelabs.com/careers",
+  "note": "ATS unknown"
+ },
+ {
+  "name": "Urban Company",
+  "type": "chrome",
+  "careers_url": "https://www.urbancompany.com/careers",
+  "note": "ATS unknown; roles mostly Gurugram"
+ },
+ {
+  "name": "Adyen",
+  "type": "greenhouse",
+  "token": "adyen",
+  "careers_url": "https://job-boards.greenhouse.io/adyen",
+  "note": "No Bengaluru eng roles seen"
+ },
+ {
+  "name": "Stripe",
+  "type": "greenhouse",
+  "token": "stripe",
+  "careers_url": "https://stripe.com/jobs/search?office_locations=Asia+Pacific--Bengaluru"
+ },
+ {
+  "name": "Databricks",
+  "type": "greenhouse",
+  "token": "databricks",
+  "careers_url": "https://www.databricks.com/company/careers/open-positions"
+ },
+ {
+  "name": "Rippling",
+  "careers_url": "https://www.rippling.com/careers/open-roles",
+  "type": "chrome",
+  "note": "ATS returns 403 to scripts; check by hand"
+ },
+ {
+  "name": "Postman",
+  "type": "workday",
+  "tenant": "postman",
+  "wd": 108,
+  "site": "careers",
+  "careers_url": "https://postman.wd108.myworkdayjobs.com/careers",
+  "note": "Moved from Greenhouse to Workday"
+ },
+ {
+  "name": "Anthropic",
+  "type": "greenhouse",
+  "token": "anthropic",
+  "careers_url": "https://job-boards.greenhouse.io/anthropic"
+ },
+ {
+  "name": "Glean",
+  "type": "greenhouse",
+  "token": "gleanwork",
+  "careers_url": "https://job-boards.greenhouse.io/gleanwork"
+ },
+ {
+  "name": "Razorpay",
+  "type": "greenhouse",
+  "token": "razorpaysoftwareprivatelimited",
+  "careers_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited"
+ },
+ {
+  "name": "Cashfree Payments",
+  "type": "html",
+  "url": "https://careers.kula.ai/cashfree",
+  "link_re": "/cashfree/\\d+-[^\"'?]+",
+  "base": "https://careers.kula.ai",
+  "prefiltered": false,
+  "loc_from_context": true,
+  "pages": 1,
+  "careers_url": "https://careers.kula.ai/cashfree",
+  "extra": true
+ },
+ {
+  "name": "Sarvam AI",
+  "type": "html",
+  "url": "https://www.sarvam.ai/careers",
+  "link_re": "/careers/jobs/[0-9a-f-]{36}",
+  "base": "https://www.sarvam.ai",
+  "prefiltered": true,
+  "pages": 1,
+  "careers_url": "https://www.sarvam.ai/careers",
+  "extra": true
+ }
 ]

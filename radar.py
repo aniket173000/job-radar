@@ -41,7 +41,8 @@ def min_years(text):
 def keep(title, location, years, prefiltered=False):
     if not TITLE_OK.search(title or "") or TITLE_BAD.search(title or ""):
         return False
-    if not prefiltered and not LOC_OK.search(location or ""):
+    # Workday shows "2 Locations" for multi-city jobs; its search text already includes Bangalore.
+    if not prefiltered and not LOC_OK.search(location or "") and not re.match(r"\d+ Locations", location or ""):
         return False
     return years is None or years <= 4  # Aniket: minimum asked must be 2-4 years
 
@@ -50,7 +51,7 @@ def strip_tags(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 
-def req(url, data=None, headers=None, tries=3):
+def req(url, data=None, headers=None, tries=4):
     h = {"User-Agent": UA, "Accept": "application/json, text/html;q=0.9, */*;q=0.8"}
     h.update(headers or {})
     body = json.dumps(data).encode() if data is not None else None
@@ -60,10 +61,15 @@ def req(url, data=None, headers=None, tries=3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, body, h), timeout=40) as r:
                 return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if i == tries - 1 or e.code not in (429, 500, 502, 503, 504):
+                raise
+            wait = e.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 60) if wait.isdigit() else 15 * (i + 1))  # back off on rate limits
         except Exception:
             if i == tries - 1:
                 raise
-            time.sleep(3 * (i + 1))
+            time.sleep(5 * (i + 1))
 
 
 def job(c, title, location, url, posted=None, text=None, years=None):
@@ -110,8 +116,9 @@ def workday(c):
     base = f"https://{c['tenant']}.wd{c['wd']}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{c['tenant']}/{c['site']}/jobs"
     out = []
-    for q in [c.get("search", "software engineer") + " Bangalore", c.get("search", "software engineer") + " India"]:
+    for q in [c.get("search", "software engineer") + " Bangalore"]:
         for off in range(0, 100, 20):
+            time.sleep(2)  # Workday rate-limits by source IP across all tenants
             d = json.loads(req(api, {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}))
             posts = d.get("jobPostings", [])
             for j in posts:
@@ -241,20 +248,23 @@ def google_html(c):
 def html_list(c):
     """Generic server-rendered careers page: job links matched by link_re, title from anchor text."""
     out = []
-    for p in range(1, c.get("pages", 1) + 1):
-        url = c["url"].format(page=p, page0=p - 1, row=(p - 1) * 25)
-        s = req(url)
-        hits = 0
-        for m in re.finditer(r'href="([^"]*?' + c["link_re"] + r')"[^>]*>([\s\S]{0,400}?)</a>', s):
-            href, text = m.group(1), strip_tags(m.group(2))
-            if not text:
-                text = href.rstrip("/").split("/")[-1].replace("-", " ")
-            ctx = strip_tags(s[m.end(): m.end() + 600]) if c.get("loc_from_context") else ""
-            out.append(job(c, text, ctx or "Bengaluru (from page filter)",
-                           urllib.parse.urljoin(c["base"], href), text=text))
-            hits += 1
-        if hits == 0 or "{" not in c["url"]:
-            break
+    for base_url in c.get("urls", [c.get("url")]):
+        for p in range(1, c.get("pages", 1) + 1):
+            s = req(base_url.format(page=p, page0=p - 1, row=(p - 1) * 25))
+            hits = 0
+            # Match the href alone: job cards often wrap long markup, so the anchor body can be large.
+            for m in re.finditer(r'href="([^"]*?' + c["link_re"] + r')"[^>]*>', s):
+                href = m.group(1)
+                end = s.find("</a>", m.end(), m.end() + 4000)
+                text = strip_tags(s[m.end(): end]) if end != -1 else ""
+                slug = href.rstrip("/").split("/")[-1].replace("-", " ")
+                title = text if 3 < len(text) <= 150 else slug
+                ctx = text + " " + strip_tags(s[m.end(): m.end() + 1500]) if c.get("loc_from_context") else ""
+                out.append(job(c, title, ctx or "Bengaluru (from page filter)",
+                               urllib.parse.urljoin(c["base"], href), text=text))
+                hits += 1
+            if hits == 0 or "{" not in base_url:
+                break
     return dedupe(out)
 
 
@@ -280,7 +290,8 @@ def run_company(c):
         raw = FETCH[c["type"]](c)
         pre = c.get("prefiltered", c["type"] in ("google_html",))
         kept = [j for j in raw if keep(j["title"], j["location"], j["min_years"], pre)]
-        return c, kept, {"status": "ok", "fetched": len(raw), "kept": len(kept)}
+        # 0 jobs read usually means the page layout changed or the site served a bot page
+        return c, kept, {"status": "ok" if raw else "empty", "fetched": len(raw), "kept": len(kept)}
     except Exception as e:  # one broken site must not stop the run
         return c, [], {"status": "error", "error": f"{type(e).__name__}: {str(e)[:200]}"}
 
@@ -292,10 +303,15 @@ def main():
     except FileNotFoundError:
         seen = {}
     jobs, status = [], {}
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        for c, kept, st in ex.map(run_company, companies):
-            status[c["name"]] = st
-            jobs.extend(kept)
+    wd = [c for c in companies if c["type"] == "workday"]
+    rest = [c for c in companies if c["type"] != "workday"]
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        # Workday tenants share one rate limit, so they run one at a time beside the others.
+        wd_results = ex.submit(lambda: [run_company(c) for c in wd])
+        results = list(ex.map(run_company, rest)) + wd_results.result()
+    for c, kept, st in results:
+        status[c["name"]] = st
+        jobs.extend(kept)
     jobs = dedupe(jobs)
     new = [j for j in jobs if j["url"] not in seen]
     for j in jobs:
@@ -306,6 +322,7 @@ def main():
     summary = {"run_date": TODAY, "companies": len(companies), "jobs": len(jobs), "new": len(new),
                "ok": sum(s["status"] == "ok" for s in status.values()),
                "errors": sorted(k for k, s in status.items() if s["status"] == "error"),
+               "empty": sorted(k for k, s in status.items() if s["status"] == "empty"),
                "manual_chrome": sorted(k for k, s in status.items() if s["status"] == "manual")}
     json.dump(jobs, open("jobs.json", "w"), indent=1, ensure_ascii=False)
     json.dump({"summary": summary, "new": new}, open("new_jobs.json", "w"), indent=1, ensure_ascii=False)
