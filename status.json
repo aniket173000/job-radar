@@ -1,0 +1,513 @@
+{
+ "summary": {
+  "run_date": "2026-12-21",
+  "companies": 100,
+  "jobs": 404,
+  "new": 404,
+  "ok": 65,
+  "errors": [
+   "AMD",
+   "Booking Holdings",
+   "Cadence",
+   "DocuSign",
+   "Equinix",
+   "Groww",
+   "Guidewire",
+   "Intel",
+   "Nasdaq Inc",
+   "Pegasystems",
+   "Q2 Holdings",
+   "Rippling",
+   "Visa",
+   "Zoom",
+   "eBay"
+  ],
+  "manual_chrome": [
+   "Akamai",
+   "American Express",
+   "Check Point",
+   "Cisco",
+   "Confluent",
+   "Delhivery",
+   "Eternal (Zomato / Blinkit)",
+   "Flipkart (Walmart)",
+   "LinkedIn (Microsoft)",
+   "Lowe's India",
+   "Mastercard",
+   "Meta",
+   "Microsoft",
+   "Pine Labs",
+   "Qualcomm",
+   "Splunk (Cisco)",
+   "Thomson Reuters",
+   "Urban Company"
+  ]
+ },
+ "companies": {
+  "Google": {
+   "status": "ok",
+   "fetched": 100,
+   "kept": 38
+  },
+  "Airbnb": {
+   "status": "ok",
+   "fetched": 187,
+   "kept": 0
+  },
+  "Atlassian": {
+   "status": "ok",
+   "fetched": 0,
+   "kept": 0
+  },
+  "LinkedIn (Microsoft)": {
+   "status": "manual",
+   "note": "LinkedIn blocks scripts"
+  },
+  "Confluent": {
+   "status": "manual",
+   "note": "Acquired by IBM; careers redirect to IBM"
+  },
+  "Microsoft": {
+   "status": "manual",
+   "note": "Eightfold API refused unauthenticated calls"
+  },
+  "ServiceNow": {
+   "status": "ok",
+   "fetched": 0,
+   "kept": 0
+  },
+  "MongoDB": {
+   "status": "ok",
+   "fetched": 453,
+   "kept": 2
+  },
+  "Elastic": {
+   "status": "ok",
+   "fetched": 322,
+   "kept": 0
+  },
+  "Cloudflare": {
+   "status": "ok",
+   "fetched": 561,
+   "kept": 0
+  },
+  "Salesforce": {
+   "status": "ok",
+   "fetched": 70,
+   "kept": 0
+  },
+  "Intuit": {
+   "status": "ok",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Twilio": {
+   "status": "ok",
+   "fetched": 102,
+   "kept": 0
+  },
+  "Splunk (Cisco)": {
+   "status": "manual",
+   "note": "Cisco Phenom site, JS-only"
+  },
+  "Pure Storage": {
+   "status": "ok",
+   "fetched": 470,
+   "kept": 23
+  },
+  "Okta": {
+   "status": "ok",
+   "fetched": 335,
+   "kept": 10
+  },
+  "Booking Holdings": {
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  "Adobe": {
+   "status": "ok",
+   "fetched": 29,
+   "kept": 2
+  },
+  "Walmart Global Tech": {
+   "status": "ok",
+   "fetched": 118,
+   "kept": 13
+  },
+  "DocuSign": {
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  "Workday": {
+   "status": "ok",
+   "fetched": 5,
+   "kept": 0
+  },
+  "JFrog": {
+   "status": "ok",
+   "fetched": 83,
+   "kept": 2
+  },
+  "AMD": {
+   "status": "error",
+   "error": "URLError: <urlopen error timed out>"
+  },
+  "Qualcomm": {
+   "status": "manual",
+   "note": "Eightfold API refused unauthenticated calls"
+  },
+  "Arm": {
+   "status": "ok",
+   "fetched": 9,
+   "kept": 3
+  },
+  "Meta": {
+   "status": "manual",
+   "note": "JS-only (GraphQL)"
+  },
+  "Apple": {
+   "status": "ok",
+   "fetched": 62,
+   "kept": 12
+  },
+  "Snowflake": {
+   "status": "ok",
+   "fetched": 402,
+   "kept": 1
+  },
+  "Nvidia": {
+   "status": "ok",
+   "fetched": 103,
+   "kept": 25
+  },
+  "Uber": {
+   "status": "ok",
+   "fetched": 12,
+   "kept": 1
+  },
+  "Arista Networks": {
+   "status": "ok",
+   "fetched": 25,
+   "kept": 9
+  },
+  "Palo Alto Networks": {
+   "status": "skipped",
+   "note": "Skipped: he already holds a PANW offer"
+  },
+  "CrowdStrike": {
+   "status": "ok",
+   "fetched": 10,
+   "kept": 3
+  },
+  "Oracle (OCI)": {
+   "status": "ok",
+   "fetched": 99,
+   "kept": 55
+  },
+  "PhonePe (Walmart)": {
+   "status": "ok",
+   "fetched": 191,
+   "kept": 26
+  },
+  "Flipkart (Walmart)": {
+   "status": "manual",
+   "note": "TurboHire, JS-only"
+  },
+  "Grab": {
+   "status": "ok",
+   "fetched": 10,
+   "kept": 1
+  },
+  "Nutanix": {
+   "status": "ok",
+   "fetched": 24,
+   "kept": 1
+  },
+  "Zscaler": {
+   "status": "ok",
+   "fetched": 339,
+   "kept": 6
+  },
+  "SentinelOne": {
+   "status": "ok",
+   "fetched": 166,
+   "kept": 1
+  },
+  "Swiggy": {
+   "status": "ok",
+   "fetched": 137,
+   "kept": 0
+  },
+  "eBay": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "PayPal": {
+   "status": "ok",
+   "fetched": 29,
+   "kept": 13
+  },
+  "Visa": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Capital One": {
+   "status": "ok",
+   "fetched": 8,
+   "kept": 0
+  },
+  "Zoom": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Autodesk": {
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1
+  },
+  "Couchbase": {
+   "status": "ok",
+   "fetched": 20,
+   "kept": 1
+  },
+  "DigitalOcean": {
+   "status": "ok",
+   "fetched": 115,
+   "kept": 1
+  },
+  "UiPath": {
+   "status": "ok",
+   "fetched": 106,
+   "kept": 1
+  },
+  "Cisco": {
+   "status": "manual",
+   "note": "Phenom, JS-only"
+  },
+  "Broadcom (VMware)": {
+   "status": "ok",
+   "fetched": 8,
+   "kept": 0
+  },
+  "Synopsys": {
+   "status": "ok",
+   "fetched": 4,
+   "kept": 1
+  },
+  "Cadence": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Groww": {
+   "status": "error",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  "NetApp": {
+   "status": "ok",
+   "fetched": 18,
+   "kept": 4
+  },
+  "Akamai": {
+   "status": "manual",
+   "note": "Oracle HCM host behind jobs.akamai.com not found"
+  },
+  "Morgan Stanley": {
+   "status": "ok",
+   "fetched": 7,
+   "kept": 0
+  },
+  "Mastercard": {
+   "status": "manual",
+   "note": "Phenom, JS-only; India roles mostly Pune"
+  },
+  "Fortinet": {
+   "status": "ok",
+   "fetched": 7,
+   "kept": 1
+  },
+  "Coinbase": {
+   "status": "ok",
+   "fetched": 221,
+   "kept": 1
+  },
+  "Amazon": {
+   "status": "ok",
+   "fetched": 218,
+   "kept": 105
+  },
+  "Rubrik": {
+   "status": "ok",
+   "fetched": 238,
+   "kept": 3
+  },
+  "Goldman Sachs": {
+   "status": "ok",
+   "fetched": 43,
+   "kept": 12
+  },
+  "Eternal (Zomato / Blinkit)": {
+   "status": "manual",
+   "note": "JS-only, ATS unknown"
+  },
+  "JPMorgan Chase": {
+   "status": "ok",
+   "fetched": 93,
+   "kept": 9
+  },
+  "Nasdaq Inc": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Q2 Holdings": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Guidewire": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Informatica": {
+   "status": "ok",
+   "fetched": 9,
+   "kept": 0
+  },
+  "Pegasystems": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Intel": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Take-Two (Zynga)": {
+   "status": "ok",
+   "fetched": 32,
+   "kept": 0
+  },
+  "Electronic Arts": {
+   "status": "skipped",
+   "note": "India roles are Hyderabad only (not Bengaluru)"
+  },
+  "American Express": {
+   "status": "manual",
+   "note": "Oracle HCM host not found"
+  },
+  "Freshworks": {
+   "status": "ok",
+   "fetched": 25,
+   "kept": 0
+  },
+  "Commvault": {
+   "status": "ok",
+   "fetched": 55,
+   "kept": 2
+  },
+  "Check Point": {
+   "status": "manual",
+   "note": "Custom portal, JS-loaded"
+  },
+  "Paytm (One97)": {
+   "status": "ok",
+   "fetched": 188,
+   "kept": 1
+  },
+  "SAP Labs": {
+   "status": "ok",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Delhivery": {
+   "status": "manual",
+   "note": "JS-only, ATS unknown"
+  },
+  "Equinix": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Thomson Reuters": {
+   "status": "manual",
+   "note": "Phenom, JS-only"
+  },
+  "LSEG": {
+   "status": "ok",
+   "fetched": 99,
+   "kept": 3
+  },
+  "Lowe's India": {
+   "status": "manual",
+   "note": "Phenom, JS-only"
+  },
+  "Tesco Technology": {
+   "status": "ok",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Target": {
+   "status": "ok",
+   "fetched": 21,
+   "kept": 4
+  },
+  "Meesho": {
+   "status": "ok",
+   "fetched": 63,
+   "kept": 2
+  },
+  "Pine Labs": {
+   "status": "manual",
+   "note": "ATS unknown"
+  },
+  "Urban Company": {
+   "status": "manual",
+   "note": "ATS unknown; roles mostly Gurugram"
+  },
+  "Adyen": {
+   "status": "ok",
+   "fetched": 201,
+   "kept": 0
+  },
+  "Stripe": {
+   "status": "ok",
+   "fetched": 734,
+   "kept": 0
+  },
+  "Databricks": {
+   "status": "ok",
+   "fetched": 742,
+   "kept": 4
+  },
+  "Rippling": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Postman": {
+   "status": "ok",
+   "fetched": 28,
+   "kept": 1
+  },
+  "Anthropic": {
+   "status": "ok",
+   "fetched": 723,
+   "kept": 0
+  },
+  "Glean": {
+   "status": "ok",
+   "fetched": 113,
+   "kept": 0
+  },
+  "Razorpay": {
+   "status": "ok",
+   "fetched": 24,
+   "kept": 0
+  },
+  "Cashfree Payments": {
+   "status": "ok",
+   "fetched": 45,
+   "kept": 0
+  },
+  "Sarvam AI": {
+   "status": "ok",
+   "fetched": 0,
+   "kept": 0
+  }
+ }
+}

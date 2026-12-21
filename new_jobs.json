@@ -1,0 +1,4088 @@
+{
+ "summary": {
+  "run_date": "2026-12-21",
+  "companies": 100,
+  "jobs": 404,
+  "new": 404,
+  "ok": 65,
+  "errors": [
+   "AMD",
+   "Booking Holdings",
+   "Cadence",
+   "DocuSign",
+   "Equinix",
+   "Groww",
+   "Guidewire",
+   "Intel",
+   "Nasdaq Inc",
+   "Pegasystems",
+   "Q2 Holdings",
+   "Rippling",
+   "Visa",
+   "Zoom",
+   "eBay"
+  ],
+  "manual_chrome": [
+   "Akamai",
+   "American Express",
+   "Check Point",
+   "Cisco",
+   "Confluent",
+   "Delhivery",
+   "Eternal (Zomato / Blinkit)",
+   "Flipkart (Walmart)",
+   "LinkedIn (Microsoft)",
+   "Lowe's India",
+   "Mastercard",
+   "Meta",
+   "Microsoft",
+   "Pine Labs",
+   "Qualcomm",
+   "Splunk (Cisco)",
+   "Thomson Reuters",
+   "Urban Company"
+  ]
+ },
+ "new": [
+  {
+   "company": "Google",
+   "title": "Software Engineer Phd Google Cloud Platform",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/88871666280473286-software-engineer-phd-google-cloud-platform",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Persistent Disk Phd Early Career 2026",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/95785531123606214-software-engineer-persistent-disk-phd-early-career-2026",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Ai Foundry Core Bulk Inference",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/134407434880852678-senior-software-engineer-ai-foundry-core-bulk-inference",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Web Data Indexing",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/78780838455452358-senior-software-engineer-web-data-indexing",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Ml Infrastructure Phd Early Career 2027",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230-software-engineer-ml-infrastructure-phd-early-career-2027",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Phd Early Career 2027",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/123199446065259206-software-engineer-phd-early-career-2027",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Phd Early Career Networking 2026 Start",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/126485952255140550-software-engineer-phd-early-career-networking-2026-start",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Phd Early Career 2026",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer-phd-early-career-2026",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Geo",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/114142816031908550-senior-software-engineer-geo",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Phd Early Career 2026",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/120415858164933318-software-engineer-phd-early-career-2026",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Knowledge Catalog Data Products",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/75184274717713094-software-engineer-knowledge-catalog-data-products",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Windows Systems Google Cloud M2Vm",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/117632300866249414-senior-software-engineer-windows-systems-google-cloud-m2vm",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Fleet Analytics Phd Early Career 2026",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/141496697866855110-software-engineer-fleet-analytics-phd-early-career-2026",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Iii Full Stack Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/101212497425375942-software-engineer-iii-full-stack-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Iii Aiml Core",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/78839696687276742-software-engineer-iii-aiml-core",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Full Stack Core",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/129511213234037446-senior-software-engineer-full-stack-core",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Google Enterprise Network",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/134562225502200518-senior-software-engineer-google-enterprise-network",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Youtube Commerce Platform",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/107048938808189638-senior-software-engineer-youtube-commerce-platform",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Google Cloud Business Platform",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/105015843024184006-senior-software-engineer-google-cloud-business-platform",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Search Ai Infra",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/102559582366114502-senior-software-engineer-search-ai-infra",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Iii Datacenter Networking Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/139822508172812998-software-engineer-iii-datacenter-networking-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Google Cloud Applied Ai Commerce Ai",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/73626538397835974-senior-software-engineer-google-cloud-applied-ai-commerce-ai",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Spanner Data Protection Infra Spanner",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/77458101271175878-software-engineer-spanner-data-protection-infra-spanner",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Iii Networking Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/127964514711675590-software-engineer-iii-networking-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/141387972648805062-senior-software-engineer-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Full Stack Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/118302093231432390-senior-software-engineer-full-stack-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Cloud Applied Ai Commerce Ai",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/82708332644573894-senior-software-engineer-cloud-applied-ai-commerce-ai",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Cloud Web Application Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Software Engineer Ml Compiler Frameworks And Performance",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/141397531467621062-senior-software-engineer-ml-compiler-frameworks-and-performance",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Tv Partner Engineer Youtube",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/101020698805183174-tv-partner-engineer-youtube",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Network Automation Engineer Network Delivery Implementation",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/140214646203130566-network-automation-engineer-network-delivery-implementation",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Silicon Dft Engineer Phd Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/126075643661034182-silicon-dft-engineer-phd-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Forward Deployed Engineer Genai Youtube",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/112620530372092614-forward-deployed-engineer-genai-youtube",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Forward Deployed Engineer Genai Youtube",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/108820618186498758-senior-forward-deployed-engineer-genai-youtube",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior System Development Engineer Silicon Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/133859443224781510-senior-system-development-engineer-silicon-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Data Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/113095953186988742-data-engineer",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Data Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Google",
+   "title": "Senior Silicon Product Engineer Google Cloud",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/73001191159538374-senior-silicon-product-engineer-google-cloud",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "MongoDB",
+   "title": "Application engineer",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8333589",
+   "posted": "2026-12-10",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "MongoDB",
+   "title": "Technical Services Engineer (Weekend working)",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8205430",
+   "posted": "2026-12-08",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Devops Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8476128",
+   "posted": "2026-12-17",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "GTM Integration Developer - Boomi",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8108426",
+   "posted": "2026-11-01",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical staff, Backend (Product Security)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8382538",
+   "posted": "2026-11-20",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Backend (Product Security)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8273641",
+   "posted": "2026-11-20",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, DFS",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210205",
+   "posted": "2026-11-01",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, FA/FB",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8382294",
+   "posted": "2026-11-27",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - FlashArray",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8226163",
+   "posted": "2026-11-01",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - Flash Array (Files)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8395019",
+   "posted": "2026-12-17",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - Flash Array (Files)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8392207",
+   "posted": "2026-12-16",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Flash Blade (File Data Services)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8438517",
+   "posted": "2026-12-04",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Flash Blade (File Protocols)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8437587",
+   "posted": "2026-12-17",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Flash Blade (File Protocols)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8437264",
+   "posted": "2026-12-04",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - Hyperscaler",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8394951",
+   "posted": "2026-11-18",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Kernel",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8207176",
+   "posted": "2026-11-01",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Kernel",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8207255",
+   "posted": "2026-11-01",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Kernel",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210151",
+   "posted": "2026-11-01",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - MLOP's",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8336344",
+   "posted": "2026-12-09",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - Portworx",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8401675",
+   "posted": "2026-12-07",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - Site Reliability Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8324417",
+   "posted": "2026-12-04",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "MTS - Performance Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8169046",
+   "posted": "2026-11-01",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Salesforce Developer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210473",
+   "posted": "2026-11-01",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Senior AI Engineer, Agentic AI for Finance",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330273",
+   "posted": "2026-12-03",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Senior Analytics Platform Engineer (React)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8440467",
+   "posted": "2026-12-18",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Site Reliability Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Site Reliability Engineer - Kubernetes & AWS",
+   "location": "Bengaluru",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8255907",
+   "posted": "2026-12-15",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior software engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
+   "posted": "2026-12-19",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
+   "posted": "2026-12-11",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Software Engineer - Authentication",
+   "location": "Bengaluru",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443723",
+   "posted": "2026-12-17",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Software Engineer - Fullstack",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203481",
+   "posted": "2026-12-11",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Software Engineer - Full Stack",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317731",
+   "posted": "2026-12-14",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Software Engineer - Java Developer",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7529446",
+   "posted": "2026-12-14",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Software Engineer, Security",
+   "location": "Bengaluru",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505863",
+   "posted": "2026-12-21",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Okta",
+   "title": "Senior Software Engineer – Tooling & Platform (Terraform)",
+   "location": "Bengaluru",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7765038",
+   "posted": "2026-12-11",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Adobe",
+   "title": "Full Stack Engineer",
+   "location": "Bangalore",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197",
+   "posted": "Posted 5 D",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Adobe",
+   "title": "Forward Deployed Engineer",
+   "location": "Bangalore",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2663393-1",
+   "posted": "Posted 4 D",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2694949",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2697285",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2719554",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "Senior Software Engineer",
+   "location": "IN KA BANGALORE Home Office PW II",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/Senior-Software-Engineer---Java_R-1642453",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "Software Engineer III",
+   "location": "IN KA BANGALORE Home Office PW II",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/Software-Engineer---III---Java_R-1671744",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "Software Engineer III",
+   "location": "IN KA BANGALORE Home Office Building 11",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III_R-2653928-1",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR--SOFTWARE-ENGINEER_R-2699042",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "SOFTWARE ENGINEER III",
+   "location": "IN KA BANGALORE Home Office Building 11",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/SOFTWARE-ENGINEER-III_R-2692575",
+   "posted": "Posted 10 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office Building 10",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior--Software-Engineer_R-2731665",
+   "posted": "Posted 3 D",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "(IND) Software Engineer II",
+   "location": "IN KA BANGALORE Home Office Building 10",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Software-Engineer-II_R-2533616",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "Software Engineer III (BigData)",
+   "location": "IN KA BANGALORE Home Office Building 11",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III--BigData-_R-2639895",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "(IND) SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2636013",
+   "posted": "Posted 25 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JFrog",
+   "title": "DevOps Engineer",
+   "location": "Bengaluru",
+   "url": "https://join.jfrog.com/job/?job=8420240&gh_jid=8420240",
+   "posted": "2026-12-15",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JFrog",
+   "title": "Full Stack Engineer",
+   "location": "Bangalore",
+   "url": "https://join.jfrog.com/job/?job=8420234&gh_jid=8420234",
+   "posted": "2026-12-15",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arm",
+   "title": "Senior Engineer- Modelling",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.arm.com/job/bengaluru/senior-engineer-modelling/33099/100747323856",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arm",
+   "title": "Senior Engineer- memory compiler flow development",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.arm.com/job/bengaluru/senior-engineer-memory-compiler-flow-development/33099/100795904976",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arm",
+   "title": "Associate Software Engineer - Flow Development",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.arm.com/job/bengaluru/associate-software-engineer-flow-development/33099/103993764976",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Advanced Manufacturing Engineer - Product Operations",
+   "location": "Operations and Supply Chain 16 Dec 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt",
+   "url": "https://jobs.apple.com/en-in/details/200700076-0321/advanced-manufacturing-engineer-product-operations?team=OPMFG",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "ML System Software Engineer",
+   "location": "Operations and Supply Chain 15 Dec 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt",
+   "url": "https://jobs.apple.com/en-in/details/200699728-0321/ml-system-software-engineer?team=OPMFG",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Data Engineer - Global Sourcing & Supply Management (GSSM) Solutions",
+   "location": "Operations and Supply Chain 15 Dec 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt",
+   "url": "https://jobs.apple.com/en-in/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Data Engineer - Finance Data and Technology (FDT)",
+   "location": "Corporate Functions 07 Dec 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-label=\"",
+   "url": "https://jobs.apple.com/en-in/details/200698105-0321/data-engineer-finance-data-and-technology-fdt?team=CORSV",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Software Engineer - Finance Data and Technology (FDT)",
+   "location": "Corporate Functions 07 Dec 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-label=\"",
+   "url": "https://jobs.apple.com/en-in/details/200698102-0321/software-engineer-finance-data-and-technology-fdt?team=CORSV",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Machine Learning Engineer - Finance Data and Technology (FDT)",
+   "location": "Corporate Functions 07 Dec 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-label=\"",
+   "url": "https://jobs.apple.com/en-in/details/200698104-0321/machine-learning-engineer-finance-data-and-technology-fdt?team=CORSV",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Security Operations (SecOps) Engineer",
+   "location": "Software and Services 02 Dec 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-lab",
+   "url": "https://jobs.apple.com/en-in/details/200696589-0321/security-operations-secops-engineer?team=SFTWR",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Site Reliability Engineer - Data Platforms, Apple Services Engineering",
+   "location": "Software and Services 27 Nov 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-lab",
+   "url": "https://jobs.apple.com/en-in/details/200696916-0321/site-reliability-engineer-data-platforms-apple-services-engineering?team=SFTWR",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Audio Software Development Engineer — Apple Products",
+   "location": "Software and Services 22 Nov 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-lab",
+   "url": "https://jobs.apple.com/en-in/details/200696416-0321/audio-software-development-engineer-apple-products?team=SFTWR",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Senior Machine Learning Engineer - Apple Store Online",
+   "location": "Corporate Functions 05 Nov 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-label=\"",
+   "url": "https://jobs.apple.com/en-in/details/200692905-0321/senior-machine-learning-engineer-apple-store-online?team=CORSV",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Applied AI Engineer",
+   "location": "Software and Services 30 Oct 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-lab",
+   "url": "https://jobs.apple.com/en-in/details/200692393-0321/applied-ai-engineer?team=SFTWR",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Apple",
+   "title": "Senior Applied AI Engineer - AiDP",
+   "location": "Software and Services 29 Oct 2026 Location Bengaluru Actions <button class=\"fav-label t-label pt-5\" aria-lab",
+   "url": "https://jobs.apple.com/en-in/details/200692391-0321/senior-applied-ai-engineer-aidp?team=SFTWR",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Snowflake",
+   "title": "Forward Deployed Engineer, Frontier Engineering",
+   "location": "IN-Bangalore-MSO / IN-Mumbai-MSO / Remote IN-Bangalore-MSO IN-Mumbai-MSO",
+   "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
+   "posted": "2026-12-03",
+   "min_years": 3,
+   "source": "ashby",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Software Engineer - Autonomous Vehicles",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer----Autonomous-Vehicles_JR2029767",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Software Engineer, DriveAV - Autonomous Vehicles",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2016077",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Platform-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2030110",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Platform-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2029769",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Platform-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2029980",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Site Reliability Engineer – Backup and Data Protection",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Site-Reliability-Engineer---Backup-and-Data-Protection_JR2031312",
+   "posted": "Posted 10 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Software Engineer - NVEX",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer---NVEX_JR2025965",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer_JR2028433",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer_JR2011238-1",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Compute System Software Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Compute-System-Software-Engineer_JR2025832-1",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Compute System Software Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Compute-System-Software-Engineer_JR2025828",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Engineer - Display",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---Display_JR2026345",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior GPU System Software Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-System-Software-Engineer_JR2031309",
+   "posted": "Posted 11 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Engineer, CUDA - Tegra",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--CUDA---Tegra_JR2015568",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "System Software Engineer, GPU Development Tools",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer--GPU-Development-Tools_JR2022682",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Engineer - Tegra MODS",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---Tegra-MODS_JR2028565",
+   "posted": "Posted 4 D",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Engineer, Deep Learning Accelerator",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--Deep-Learning-Accelerator-_JR2014631",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Engineer, DRIVE OS - Linux and QNX",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--DRIVE-OS---Linux-and-QNX_JR2011677",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Software Safety Engineer - Halos Core and Robotics Platform",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Safety-Engineer----Halos-Core-and-Robotics-Platform_JR2023363-1",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "CAD Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1",
+   "posted": "Posted 7 D",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior DevOps Engineer",
+   "location": "India, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Remote/Senior-DevOps-Engineer_JR2027109",
+   "posted": "Posted 28 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior DevOps Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-DevOps-Engineer_JR2026776",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior System Performance Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Performance-Engineer_JR2027734",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Compiler Optimization Engineer - MLIR",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Compiler-Optimization-Engineer---MLIR_JR2031379-1",
+   "posted": "Posted 11 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Senior Silicon Product Definition Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Silicon-Product-Definition-Engineer_JR2026056",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Uber",
+   "title": "Sr ML Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jobs.uber.com/en/jobs/305376/",
+   "posted": "2026-12-07",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "FPGA Design Engineer",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000167379869",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "ECAD Engineer",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000167377969",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "Software Developer(SRE) - CloudVision as a Service (CVaaS)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000158051849",
+   "posted": "2026-10-27",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "Software Engineer (Platform/EOS/Networking)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000157964409",
+   "posted": "2026-10-27",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "Software Engineer-Kernel/Driver",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000150058443",
+   "posted": "2026-09-17",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "Site Reliability Engineer - SRE (Platform Software Team)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000146960659",
+   "posted": "2026-09-02",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "Diagnostics Software Engineer",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000143091750",
+   "posted": "2026-08-12",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "Software Engineer- SONiC",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000103096425",
+   "posted": "2026-01-12",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Arista Networks",
+   "title": "Software Engineer (Routing Protocols)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000101547755",
+   "posted": "2026-01-05",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Full Stack Engineer III",
+   "location": "India - Bangalore",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Full-Stack-Engineer-III--Remote-_R30167",
+   "posted": "Posted 12 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Sr. Software Developer - Observability Tracing (Hybrid)",
+   "location": "India - Bangalore",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Sr-Engineer---Observability-Tracing--Hybrid-_R29204",
+   "posted": "Posted 13 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Sr. Software Engineer - Rust (Remote, IND)",
+   "location": "India - Remote, KA",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Remote-KA/Sr-Software-Engineer---C-----Remote-_R23714",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Software Developer 4",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/337472",
+   "posted": "2026-11-10",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354902",
+   "posted": "2026-12-21",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354351",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354352",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353133",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Platform Software Engineer 2",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/341695",
+   "posted": "2026-12-08",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Software Developer – Cloud Platform Engineering (OCI / Kubernetes / Java)",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/341529",
+   "posted": "2026-10-25",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Software Developer Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352946",
+   "posted": "2026-12-05",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348282",
+   "posted": "2026-11-12",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348498",
+   "posted": "2026-11-19",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/349606",
+   "posted": "2026-11-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348292",
+   "posted": "2026-12-03",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/344441",
+   "posted": "2026-11-13",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Platform Software Engineer 2",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353305",
+   "posted": "2026-12-15",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/340738",
+   "posted": "2026-11-23",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Systems Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348891",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/349608",
+   "posted": "2026-11-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/340250",
+   "posted": "2026-10-28",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Data Systems Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/350293",
+   "posted": "2026-11-20",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352738",
+   "posted": "2026-12-03",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352737",
+   "posted": "2026-12-03",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353099",
+   "posted": "2026-12-05",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352222",
+   "posted": "2026-12-01",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352740",
+   "posted": "2026-12-07",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354002",
+   "posted": "2026-12-15",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353253",
+   "posted": "2026-12-07",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354461",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354523",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354524",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Software Engineer, Platform",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352964",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Consulting Software Developer (Cerner Command Language)",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351866",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Data Systems Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351364",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354014",
+   "posted": "2026-12-15",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Software Engineer, Platform",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353000",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352224",
+   "posted": "2026-12-01",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Data Systems Software Engineer 2",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351420",
+   "posted": "2026-11-25",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/337237",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348233",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348243",
+   "posted": "2026-12-08",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353128",
+   "posted": "2026-12-07",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353545",
+   "posted": "2026-12-10",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353654",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353655",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353657",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer (C/C++ Language)",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353983",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/342724",
+   "posted": "2026-11-27",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/342725",
+   "posted": "2026-10-26",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/346653",
+   "posted": "2026-10-27",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/346911",
+   "posted": "2026-10-26",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348197",
+   "posted": "2026-10-21",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348222",
+   "posted": "2026-12-04",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348229",
+   "posted": "2026-11-25",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348277",
+   "posted": "2026-11-17",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348396",
+   "posted": "2026-12-02",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Platform Software Engineer 2",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348618",
+   "posted": "2026-12-03",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer (1-4years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008916",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer, Backend (3-5 years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008763",
+   "posted": "2026-12-16",
+   "min_years": 3,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144",
+   "posted": "2026-12-08",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008138",
+   "posted": "2026-12-08",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer (2 to 4 Years) - SRE Tools",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008132",
+   "posted": "2026-12-08",
+   "min_years": 2,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - 4 to 8 years",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008126",
+   "posted": "2026-12-08",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008047",
+   "posted": "2026-12-07",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008041",
+   "posted": "2026-12-07",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer (3 to 5 Years) - SRE Tools",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007130",
+   "posted": "2026-12-01",
+   "min_years": 3,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer, Backend (3-5 years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007003",
+   "posted": "2026-11-27",
+   "min_years": 3,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer (3-5)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006871",
+   "posted": "2026-11-26",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer (Data Platform, 3-5 years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006778",
+   "posted": "2026-11-25",
+   "min_years": 3,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Platform Engineer 1",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006623",
+   "posted": "2026-11-23",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Platform Engineer 2",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006617",
+   "posted": "2026-11-23",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer (4 to 8 Years) Core Infrastructure Team",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006009",
+   "posted": "2026-11-12",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer (3-5 years), Symphony",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005239",
+   "posted": "2026-10-30",
+   "min_years": 3,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Business Intelligence Engineer (2-4 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004599",
+   "posted": "2026-10-22",
+   "min_years": 2,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - OracleDB (4 to 8 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004581",
+   "posted": "2026-10-22",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - On-Prem (4 to 8 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004498",
+   "posted": "2026-10-21",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - On-Prem (1 to 4 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487",
+   "posted": "2026-10-21",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - On-Prem (1 to 4 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003063",
+   "posted": "2026-09-25",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Software Engineer - React Native",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001903",
+   "posted": "2026-09-09",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - AWS (4 to 8 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001812",
+   "posted": "2026-09-07",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - On-Prem (4 to 8 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001770",
+   "posted": "2026-09-04",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - On-Prem (4 to 12 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001753",
+   "posted": "2026-09-04",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PhonePe (Walmart)",
+   "title": "Site Reliability Engineer - Big Data (4 to 12 Years)",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001523",
+   "posted": "2026-09-04",
+   "min_years": 4,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Grab",
+   "title": "Senior Infrastructure Engineer",
+   "location": "Bangalore, in",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000149229199",
+   "posted": "2026-09-14",
+   "min_years": null,
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Nutanix",
+   "title": "DevOps Engineer - AI Gateway",
+   "location": "Vancouver, British Columbia Engineering Manager - Development [10 - 13 years exp, Distributed System] Bangalore, India <a hre",
+   "url": "https://jobs.jobvite.com/nutanix/job/oG54Afw9",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Production Engineer (SRE/Dev - Python)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271559007",
+   "posted": "2026-12-14",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Senior Software Development Engineer",
+   "location": "Bangalore, IND; Mohali, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
+   "posted": "2026-12-14",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Senior Software Development Engineer",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278559007",
+   "posted": "2026-12-14",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Sr Production Engineer (SRE / Dev-Python)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271549007",
+   "posted": "2026-12-14",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Sr. Software Development Engineer (Backend Dev - C)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
+   "posted": "2026-12-14",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Sr. Software Development Engineer - Java/ Agentic AI/ Big Data",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
+   "posted": "2026-12-14",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "SentinelOne",
+   "title": "Senior Windows Detection Engineer",
+   "location": "India",
+   "url": "https://www.sentinelone.com/jobs/?gh_jid=8035358003",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Senior Software Engineer - Backend (Java))",
+   "location": "Chennai, Tamil Nadu, India / Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274922260677?domain=paypal.com",
+   "posted": "2026-12-02",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Senior Software Engineer - Fullstack",
+   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923513953?domain=paypal.com",
+   "posted": "2026-11-19",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923921769?domain=paypal.com",
+   "posted": "2026-12-17",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Senior Software Engineer - Python",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923760161?domain=paypal.com",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Senior Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923513434?domain=paypal.com",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Software Engineer, Back End",
+   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274924051583?domain=paypal.com",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923257618?domain=paypal.com",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Software Engineer, Python",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923760158?domain=paypal.com",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923809066?domain=paypal.com",
+   "posted": "2026-12-15",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923982879?domain=paypal.com",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923957864?domain=paypal.com",
+   "posted": "2026-12-21",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
+   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923516746?domain=paypal.com",
+   "posted": "2026-11-20",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Machine Learning Engineer, Fraud (Crypto & Debit Card)",
+   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923516885?domain=paypal.com",
+   "posted": "2026-11-23",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Autodesk",
+   "title": "Software Engineer - Intelligent Experiences",
+   "location": "Bengaluru, IND",
+   "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Software-Engineer---Intelligent-Experiences_26WD102347-2",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Couchbase",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4729241006",
+   "posted": "2026-12-18",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "DigitalOcean",
+   "title": "Senior Software Engineer II - Billing Engineering",
+   "location": "Bengaluru",
+   "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=7986946",
+   "posted": "2026-12-01",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "UiPath",
+   "title": "Senior Software Engineer",
+   "location": "Bangalore",
+   "url": "https://jobs.ashbyhq.com/uipath/d92b3650-7d2b-44f2-927e-e288499ae95b",
+   "posted": "2026-12-03",
+   "min_years": 2,
+   "source": "ashby",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Synopsys",
+   "title": "Senior R&D Engineer",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.synopsys.com/job/zhubei/senior-r-and-d-engineer/44408/104874473552",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "NetApp",
+   "title": "Software Engineer Bengaluru, Karnataka, India",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.netapp.com/job/bengaluru/software-engineer/27600/104754824160",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "NetApp",
+   "title": "IT Infrastructure / Hosting engineer Bengaluru, Karnataka, India",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.netapp.com/job/bengaluru/it-infrastructure-hosting-engineer/27600/104678985232",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "NetApp",
+   "title": "Professional Services Engineer Bengaluru, Karnataka, India",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.netapp.com/job/bengaluru/professional-services-engineer/27600/104629169232",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "NetApp",
+   "title": "Enterprise App Programmer Bengaluru, Karnataka, India",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.netapp.com/job/bengaluru/enterprise-app-programmer/27600/104467150272",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Fortinet",
+   "title": "IT Helpdesk Engineer",
+   "location": "Bangalore East, Karnataka, India",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23783",
+   "posted": "2026-08-19",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Software Engineer, Security Platform",
+   "location": "Remote - India",
+   "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+   "posted": "2026-12-01",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10571793/software-development-engineer",
+   "posted": "October  7",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10571791/software-development-engineer",
+   "posted": "October  7",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10571786/software-development-engineer",
+   "posted": "October  7",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10530754/software-development-engineer",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/3187761/software-development-engineer",
+   "posted": "February 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10628058/software-development-engineer-ii",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon",
+   "posted": "October  7",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, ASA",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10555786/software-development-engineer-ii",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10560180/software-development-engineer-ii",
+   "posted": "September ",
+   "min_years": 3,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, FBA",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10486982/software-development-engineer-fba",
+   "posted": "July 29, 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10553121/software-development-engineer-ii",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10613545/software-development-engineer-ii",
+   "posted": "November 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, GroceryX",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630987/software-development-engineer-ii-groceryx",
+   "posted": "December 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, GroceryX",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630984/software-development-engineer-ii-groceryx",
+   "posted": "December 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Vendor Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, WWGST",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630985/software-development-engineer-ii-wwgst",
+   "posted": "December 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon Flex",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10568413/software-development-engineer-amazon-flex",
+   "posted": "October  2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/3172711/software-development-engineer-ii-amazon",
+   "posted": "February  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer , PaySec, StoreSec",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec",
+   "posted": "November 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Sidewalk Cloud",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10543432/software-development-engineer-sidewalk-cloud",
+   "posted": "September ",
+   "min_years": 4,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon Photos",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10587759/software-development-engineer-amazon-photos",
+   "posted": "October 23",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Benefits",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits",
+   "posted": "December 2",
+   "min_years": 3,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon Business India",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, AFT External Fulfillment",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10589197/software-development-engineer-aft-external-fulfillment",
+   "posted": "October 26",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Buyer Safety Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10375504/software-development-engineer-buyer-safety-experience",
+   "posted": "March 25, ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Tax Engine Services",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, India HealthCare",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10544324/software-development-engineer-ii-india-healthcare",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon Fulfilment Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech",
+   "posted": "August 12,",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Benefits",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10615107/software-development-engineer-ii-prime-benefits",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Buyer Fraud Prevention",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Just Walk Out",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, IN Pharmacy",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10517918/software-development-engineer-ii-in-pharmacy",
+   "posted": "August 28,",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, AFT External Fulfillment",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10589205/software-development-engineer-aft-external-fulfillment",
+   "posted": "October 26",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Last Mile",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10598377/software-development-engineer-ii-last-mile",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, FBA Defect Prevention",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10575325/software-development-engineer-fba-defect-prevention",
+   "posted": "October 10",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, SW-Device OS",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10578193/software-development-engineer-sw-device-os",
+   "posted": "October 14",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Benefits",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10585995/software-development-engineer-ii-prime-benefits",
+   "posted": "October 22",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, AI Trust & Innovation",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10578602/software-development-engineer-ai-trust-innovation",
+   "posted": "October 14",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Benefits",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Edge Intelli",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607819/software-development-engineer-ii-edge-intelli",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, SW-Device OS",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Now",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10538206/software-development-engineer-ii-amazon-now",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II , Amazon Pay",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10594189/software-development-engineer-ii-amazon-pay",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Direct Fulfilment",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/3156875/software-development-engineer-ii-direct-fulfilment",
+   "posted": "January 12",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, IN Amazon Business",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, AFT External Fulfillment",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10589217/software-development-engineer-aft-external-fulfillment",
+   "posted": "October 26",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Benefits",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10615106/software-development-engineer-ii-prime-benefits",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Buyer Safety Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10381000/software-development-engineer-buyer-safety-experience",
+   "posted": "April  1, ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Builder Foundations GRID",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10594154/software-development-engineer-ii-builder-foundations-grid",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Finance Technology, FinTech TAX",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax",
+   "posted": "November 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Alexa Connectivity Devices",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10596462/software-development-engineer-ii-alexa-connectivity-devices",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, FTV Frameworks and Performance",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10435882/software-development-engineer-ftv-frameworks-and-performance",
+   "posted": "June  1, 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Inbound & Inventory Management Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10423408/software-development-engineer-inbound-inventory-management-tech",
+   "posted": "May 19, 20",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Prime Video - Linear Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Alexa Connectivity Devices",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer - Connectivity, Emerging Device Software",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software",
+   "posted": "October 27",
+   "min_years": 3,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Account Compliance Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10608163/software-development-engineer-ii-account-compliance-tech",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Sidewalk Cloud, Sidewalk Cloud",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10375342/software-development-engineer-sidewalk-cloud-sidewalk-cloud",
+   "posted": "March 25, ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Fulfillment by Amazon, FBA",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10479653/software-development-engineer-fulfillment-by-amazon-fba",
+   "posted": "July 21, 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Alexa Connectivity Devices",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, EU INTech PGX",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Account Compliance Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10623197/software-development-engineer-ii-account-compliance-tech",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Now (Tez)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603987/software-development-engineer-ii-amazon-now-tez",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Featured Merchant Algorithm",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10617926/software-development-engineer-ii-featured-merchant-algorithm",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, AZai, Smart Commerce",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634074/software-development-engineer-ii-azai-smart-commerce",
+   "posted": "December 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Video Sports",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607560/software-development-engineer-ii-prime-video-sports",
+   "posted": "November 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Seller Fulfilment Tech (SFT)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10622945/software-development-engineer-ii-seller-fulfilment-tech-sft",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Music International Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603674/software-development-engineer-ii-amazon-music-international-tech",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, AFT Sortation, AFT Mansort",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10592289/software-development-engineer-ii-aft-sortation-aft-mansort",
+   "posted": "October 29",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Last Mile Platform Services, SDE",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Product and Offers Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience",
+   "posted": "December 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Senior Software Development Engineer, Prime Video Offers Expansion",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10628367/senior-software-development-engineer-prime-video-offers-expansion",
+   "posted": "December 1",
+   "min_years": 3,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Seller Partner Services Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10558934/software-development-engineer-ii-seller-partner-services-tech",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10620122/software-development-engineer-ii-aft-flow-aft-ob-flow",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10594535/software-development-engineer-ii-aft-flow-aft-ob-flow",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon OpenSearch Service - Plugins and Security",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10497207/software-development-engineer-amazon-opensearch-service-plugins-and-security",
+   "posted": "August 10,",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, EU INTech - Prime and Marketing Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10473120/software-development-engineer-ii-eu-intech-prime-and-marketing-tech",
+   "posted": "July 13, 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Alexa 3P Experiences, Alexa 3P Experiences",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603415/software-development-engineer-ii-alexa-3p-experiences-alexa-3p-experiences",
+   "posted": "November 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, FBA Capacity and Inventory Health Management",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10558791/software-development-engineer-ii-fba-capacity-and-inventory-health-management",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech",
+   "posted": "October 28",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Video Resilience, Prime Video App Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10564348/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10554616/software-development-engineer-ai-business-automation-ai-business-automation-prime-video",
+   "posted": "September ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Infrastructure Supply Chain Automation, Infrastructure Supply Chain Automation",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10567650/software-development-engineer-ii-infrastructure-supply-chain-automation-infrastructure-supply-chain-automation",
+   "posted": "October  2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "SDE II - Backend, Cross Border Shopping Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/3198115/sde-ii-backend-cross-border-shopping-experience",
+   "posted": "March  6, ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Dev Engineer II, Alexa AI - Personalization and Delivery Experiences",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10598131/software-dev-engineer-ii-alexa-ai-personalization-and-delivery-experiences",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Dev Engineer II, Minerva",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10593557/software-dev-engineer-ii-minerva",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Dev Engineer II, Minerva",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10594146/software-dev-engineer-ii-minerva",
+   "posted": "November  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Dev Engineer II - Advertising",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607231/software-dev-engineer-ii-advertising",
+   "posted": "November 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "SDE II, Seller Fulfillment Technology (International FBA Team)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10612729/sde-ii-seller-fulfillment-technology-international-fba-team",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "SDE II, Seller Fulfillment Technology (International FBA Team)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10612719/sde-ii-seller-fulfillment-technology-international-fba-team",
+   "posted": "December  ",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Dev Engineer II, Paragon",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10528516/software-dev-engineer-ii-paragon",
+   "posted": "September ",
+   "min_years": null,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Dev Engineer II, Alexa AI",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603086/software-dev-engineer-ii-alexa-ai",
+   "posted": "November 2",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software dev engineer, WWGST Workforce management",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10502034/software-dev-engineer-wwgst-workforce-management",
+   "posted": "August 14,",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Machine Learning Engineer II, Enki",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "SDE II, Global Trade Foundations, Global Trade",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10631614/sde-ii-global-trade-foundations-global-trade",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Dev Engg 2, DynamoDB",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10628486/software-dev-engg-2-dynamodb",
+   "posted": "December 1",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Rubrik",
+   "title": "Database Reliability Engineer",
+   "location": "Bengaluru",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018",
+   "posted": "2026-12-14",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Rubrik",
+   "title": "Software Engineer",
+   "location": "bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
+   "posted": "2026-12-14",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Rubrik",
+   "title": "Software Engineer - Enterprise Apps",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+   "posted": "2026-12-14",
+   "min_years": 2,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "The Core Engineering - Associate-Software Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/179357",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Engineering-L2-Bengaluru-Associate-Software Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/185238",
+   "posted": "2026-12-15",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "GBM - Public Dept-Bengaluru-Analyst-Software Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/191100",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/189478",
+   "posted": "2026-12-08",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Asset & Wealth Management-AM Mosaic Technology-Bengaluru-Associate-Software Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/186504",
+   "posted": "2026-10-30",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/169324",
+   "posted": "2026-11-02",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/185273",
+   "posted": "2026-12-03",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "GBM - Public Dept-Bengaluru-Analyst-Quantitative Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/190413",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "The Core Engineering - NFR & Controls Data Eng - Associate - Bengaluru",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/171543",
+   "posted": "2026-11-05",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/185889",
+   "posted": "2026-12-09",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "GBM - Systematic Credit - Quantitative Engineering - Associate - Bengaluru",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/176009",
+   "posted": "2026-11-04",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "GBM-Bengaluru-Associate-Quantitative Engineering",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://higher.gs.com/roles/188989",
+   "posted": "2026-11-25",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III-Data Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806679",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III Java Springboot AWS",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800940",
+   "posted": "2026-12-17",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III - Java Full Stack",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811681",
+   "posted": "2026-12-15",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813496",
+   "posted": "2026-12-18",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III - Java Full Stack",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809559",
+   "posted": "2026-12-03",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III - Java Full Stack",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802486",
+   "posted": "2026-11-10",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Associate - Digital Learning Developer II - Excellerate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803733",
+   "posted": "2026-12-08",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Infrastructure Engineer III- Storage & Automation",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808679",
+   "posted": "2026-12-21",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Infrastructure Engineer III - Proxy, Firewall and Load balancer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812756",
+   "posted": "2026-12-14",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Commvault",
+   "title": "Backend - Senior Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/commvault/jobs/5376612008",
+   "posted": "2026-12-14",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Commvault",
+   "title": "Gainsight Engineer",
+   "location": "Bangalore, India; Hyderbad, India",
+   "url": "https://job-boards.greenhouse.io/commvault/jobs/5391562008",
+   "posted": "2026-12-11",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Paytm (One97)",
+   "title": "Forward Deployed Engineer",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/paytm/7e33e30e-af1e-4f21-ae0c-b91881731bb7",
+   "posted": "2026-10-23",
+   "min_years": 3,
+   "source": "lever",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "LSEG",
+   "title": "Senior Data Engineer",
+   "location": "IND-Bangalore-TowerE,RMZ Infin",
+   "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-TowerERMZ-Infin/Senior-Data-Engineer_R0123366",
+   "posted": "Posted 13 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "LSEG",
+   "title": "Data Platform Administrator",
+   "location": "IND-Bangalore-TowerE,RMZ Infin",
+   "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-TowerERMZ-Infin/Data-Platform-Administrator_R0112072-1",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "LSEG",
+   "title": "Senior Reliability and Operations Engineer",
+   "location": "IND-Bangalore-A, RMZ Infinity",
+   "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-A-RMZ-Infinity/Senior-Reliability-and-Operations-Engineer_R0111366-1",
+   "posted": "Posted 30+",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Target",
+   "title": "Industrial Engineer job id: R0000483719 job family: Process Engineering",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://indiajobs.target.com/job/bengaluru/industrial-engineer/34386/104691245808",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Target",
+   "title": "Sr Engineer job id: R0000477032 job family: Technology Engineering",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://indiajobs.target.com/job/bengaluru/sr-engineer/34386/101958690864",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Target",
+   "title": "Sr Engineer - Ad Tech job id: R0000443600 job family: Technology Engineering",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://indiajobs.target.com/job/bengaluru/sr-engineer-ad-tech/34386/103526579520",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Target",
+   "title": "Sr AI Engineer- Item Science job id: R0000450918 job family: Data Science",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://indiajobs.target.com/job/bengaluru/sr-ai-engineer-item-science/34386/100496949056",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Meesho",
+   "title": "Software Development Engineer III Data",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
+   "posted": "2025-08-04",
+   "min_years": 2,
+   "source": "lever",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Meesho",
+   "title": "Software Development Engineer III DevOps",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
+   "posted": "2026-06-08",
+   "min_years": 4,
+   "source": "lever",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Databricks",
+   "title": "AI Engineer, AI FDE",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+   "posted": "2026-12-14",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer (FDE)",
+   "location": "Remote - India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "posted": "2026-12-11",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Databricks",
+   "title": "Software Engineer (Infrastructure)",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+   "posted": "2026-12-21",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Databricks",
+   "title": "Sr. Recruiter, GTM – Field Engineering (Contract)",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8587088002",
+   "posted": "2026-12-04",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "Postman",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Software-Engineer_JR1000159",
+   "posted": "Posted 21 ",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-21"
+  }
+ ]
+}
