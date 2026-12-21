@@ -2,33 +2,35 @@
  "summary": {
   "run_date": "2026-12-21",
   "companies": 100,
-  "jobs": 404,
-  "new": 404,
-  "ok": 65,
+  "jobs": 437,
+  "new": 57,
+  "ok": 62,
   "errors": [
-   "AMD",
-   "Booking Holdings",
+   "Adobe",
    "Cadence",
-   "DocuSign",
-   "Equinix",
-   "Groww",
    "Guidewire",
-   "Intel",
    "Nasdaq Inc",
-   "Pegasystems",
-   "Q2 Holdings",
-   "Rippling",
-   "Visa",
-   "Zoom",
-   "eBay"
+   "Q2 Holdings"
+  ],
+  "empty": [
+   "Atlassian",
+   "Autodesk",
+   "Intuit",
+   "SAP Labs",
+   "ServiceNow",
+   "Workday",
+   "Zoom"
   ],
   "manual_chrome": [
+   "AMD",
    "Akamai",
    "American Express",
+   "Booking Holdings",
    "Check Point",
    "Cisco",
    "Confluent",
    "Delhivery",
+   "DocuSign",
    "Eternal (Zomato / Blinkit)",
    "Flipkart (Walmart)",
    "LinkedIn (Microsoft)",
@@ -36,9 +38,12 @@
    "Mastercard",
    "Meta",
    "Microsoft",
+   "Pegasystems",
    "Pine Labs",
    "Qualcomm",
+   "Rippling",
    "Splunk (Cisco)",
+   "Tesco Technology",
    "Thomson Reuters",
    "Urban Company"
   ]
@@ -55,7 +60,7 @@
    "kept": 0
   },
   "Atlassian": {
-   "status": "ok",
+   "status": "empty",
    "fetched": 0,
    "kept": 0
   },
@@ -72,7 +77,7 @@
    "note": "Eightfold API refused unauthenticated calls"
   },
   "ServiceNow": {
-   "status": "ok",
+   "status": "empty",
    "fetched": 0,
    "kept": 0
   },
@@ -91,13 +96,8 @@
    "fetched": 561,
    "kept": 0
   },
-  "Salesforce": {
-   "status": "ok",
-   "fetched": 70,
-   "kept": 0
-  },
   "Intuit": {
-   "status": "ok",
+   "status": "empty",
    "fetched": 0,
    "kept": 0
   },
@@ -121,27 +121,12 @@
    "kept": 10
   },
   "Booking Holdings": {
-   "status": "error",
-   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
-  },
-  "Adobe": {
-   "status": "ok",
-   "fetched": 29,
-   "kept": 2
-  },
-  "Walmart Global Tech": {
-   "status": "ok",
-   "fetched": 118,
-   "kept": 13
+   "status": "manual",
+   "note": "jobs.booking.com did not resolve from GitHub; check by hand"
   },
   "DocuSign": {
-   "status": "error",
-   "error": "URLError: <urlopen error timed out>"
-  },
-  "Workday": {
-   "status": "ok",
-   "fetched": 5,
-   "kept": 0
+   "status": "manual",
+   "note": "Job API timed out from GitHub; check by hand"
   },
   "JFrog": {
    "status": "ok",
@@ -149,8 +134,8 @@
    "kept": 2
   },
   "AMD": {
-   "status": "error",
-   "error": "URLError: <urlopen error timed out>"
+   "status": "manual",
+   "note": "Job API timed out from GitHub; check by hand"
   },
   "Qualcomm": {
    "status": "manual",
@@ -175,11 +160,6 @@
    "fetched": 402,
    "kept": 1
   },
-  "Nvidia": {
-   "status": "ok",
-   "fetched": 103,
-   "kept": 25
-  },
   "Uber": {
    "status": "ok",
    "fetched": 12,
@@ -194,15 +174,10 @@
    "status": "skipped",
    "note": "Skipped: he already holds a PANW offer"
   },
-  "CrowdStrike": {
-   "status": "ok",
-   "fetched": 10,
-   "kept": 3
-  },
   "Oracle (OCI)": {
    "status": "ok",
    "fetched": 99,
-   "kept": 55
+   "kept": 54
   },
   "PhonePe (Walmart)": {
    "status": "ok",
@@ -221,7 +196,7 @@
   "Nutanix": {
    "status": "ok",
    "fetched": 24,
-   "kept": 1
+   "kept": 5
   },
   "Zscaler": {
    "status": "ok",
@@ -238,32 +213,15 @@
    "fetched": 137,
    "kept": 0
   },
-  "eBay": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
   "PayPal": {
    "status": "ok",
    "fetched": 29,
    "kept": 13
   },
-  "Visa": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
   "Capital One": {
    "status": "ok",
    "fetched": 8,
    "kept": 0
-  },
-  "Zoom": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  "Autodesk": {
-   "status": "ok",
-   "fetched": 1,
-   "kept": 1
   },
   "Couchbase": {
    "status": "ok",
@@ -284,23 +242,15 @@
    "status": "manual",
    "note": "Phenom, JS-only"
   },
-  "Broadcom (VMware)": {
-   "status": "ok",
-   "fetched": 8,
-   "kept": 0
-  },
   "Synopsys": {
    "status": "ok",
-   "fetched": 4,
-   "kept": 1
-  },
-  "Cadence": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "fetched": 18,
+   "kept": 4
   },
   "Groww": {
-   "status": "error",
-   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+   "status": "ok",
+   "fetched": 16,
+   "kept": 4
   },
   "NetApp": {
    "status": "ok",
@@ -354,30 +304,13 @@
    "fetched": 93,
    "kept": 9
   },
-  "Nasdaq Inc": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  "Q2 Holdings": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
   "Guidewire": {
    "status": "error",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
-  "Informatica": {
-   "status": "ok",
-   "fetched": 9,
-   "kept": 0
-  },
   "Pegasystems": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Intel": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "status": "manual",
+   "note": "Site returns 403 to scripts; check by hand"
   },
   "Take-Two (Zynga)": {
    "status": "ok",
@@ -412,7 +345,7 @@
    "kept": 1
   },
   "SAP Labs": {
-   "status": "ok",
+   "status": "empty",
    "fetched": 0,
    "kept": 0
   },
@@ -420,32 +353,22 @@
    "status": "manual",
    "note": "JS-only, ATS unknown"
   },
-  "Equinix": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
   "Thomson Reuters": {
    "status": "manual",
    "note": "Phenom, JS-only"
-  },
-  "LSEG": {
-   "status": "ok",
-   "fetched": 99,
-   "kept": 3
   },
   "Lowe's India": {
    "status": "manual",
    "note": "Phenom, JS-only"
   },
   "Tesco Technology": {
-   "status": "ok",
-   "fetched": 0,
-   "kept": 0
+   "status": "manual",
+   "note": "SmartRecruiters board TescoBengaluru no longer exists; check tesco-careers.com by hand"
   },
   "Target": {
    "status": "ok",
-   "fetched": 21,
-   "kept": 4
+   "fetched": 62,
+   "kept": 8
   },
   "Meesho": {
    "status": "ok",
@@ -462,7 +385,7 @@
   },
   "Adyen": {
    "status": "ok",
-   "fetched": 201,
+   "fetched": 202,
    "kept": 0
   },
   "Stripe": {
@@ -472,17 +395,12 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 742,
+   "fetched": 740,
    "kept": 4
   },
   "Rippling": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "Postman": {
-   "status": "ok",
-   "fetched": 28,
-   "kept": 1
+   "status": "manual",
+   "note": "ATS returns 403 to scripts; check by hand"
   },
   "Anthropic": {
    "status": "ok",
@@ -506,8 +424,99 @@
   },
   "Sarvam AI": {
    "status": "ok",
+   "fetched": 46,
+   "kept": 15
+  },
+  "Salesforce": {
+   "status": "ok",
+   "fetched": 16,
+   "kept": 1
+  },
+  "Adobe": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Walmart Global Tech": {
+   "status": "ok",
+   "fetched": 100,
+   "kept": 13
+  },
+  "Workday": {
+   "status": "empty",
    "fetched": 0,
    "kept": 0
+  },
+  "Nvidia": {
+   "status": "ok",
+   "fetched": 11,
+   "kept": 8
+  },
+  "CrowdStrike": {
+   "status": "ok",
+   "fetched": 2,
+   "kept": 2
+  },
+  "eBay": {
+   "status": "ok",
+   "fetched": 8,
+   "kept": 7
+  },
+  "Visa": {
+   "status": "ok",
+   "fetched": 3,
+   "kept": 1
+  },
+  "Zoom": {
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Autodesk": {
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
+  },
+  "Broadcom (VMware)": {
+   "status": "ok",
+   "fetched": 4,
+   "kept": 0
+  },
+  "Cadence": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Nasdaq Inc": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Q2 Holdings": {
+   "status": "error",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Informatica": {
+   "status": "ok",
+   "fetched": 1,
+   "kept": 0
+  },
+  "Intel": {
+   "status": "ok",
+   "fetched": 31,
+   "kept": 13
+  },
+  "Equinix": {
+   "status": "ok",
+   "fetched": 12,
+   "kept": 1
+  },
+  "LSEG": {
+   "status": "ok",
+   "fetched": 19,
+   "kept": 5
+  },
+  "Postman": {
+   "status": "ok",
+   "fetched": 28,
+   "kept": 1
   }
  }
 }
