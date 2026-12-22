@@ -1,5 +1,15 @@
 [
  {
+  "company": "JPMorgan Chase",
+  "title": "Specialty Product Analyst",
+  "location": "Bengaluru, Karnataka, India",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816561",
+  "posted": "2026-12-22",
+  "min_years": null,
+  "source": "oracle_hcm",
+  "first_seen": "2026-12-22"
+ },
+ {
   "company": "apna",
   "title": "Associate Product Manager",
   "location": "Bengaluru, India",
@@ -54,7 +64,7 @@
   "title": "Finance Systems Manager (Data Product Management, Databricks Lakehouse, Finance Data Platform) (8-12 years)",
   "location": "IN - Bengaluru, India",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
-  "posted": "Posted Tod",
+  "posted": "Posted Yes",
   "min_years": null,
   "source": "workday",
   "first_seen": "2026-12-21"
@@ -64,7 +74,7 @@
   "title": "Manager, Product Management | AI/ML & Generative AI Platforms",
   "location": "IN - Bengaluru, India",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
-  "posted": "Posted 13 ",
+  "posted": "Posted 14 ",
   "min_years": null,
   "source": "workday",
   "first_seen": "2026-12-21"
@@ -161,7 +171,7 @@
  },
  {
   "company": "Paytm (One97)",
-  "title": "Product Management - UPI Product | Experience : 6-9 yrs",
+  "title": "Product Management - UPI Product | Experience : 2-3 yrs",
   "location": "Bangalore, Karnataka",
   "url": "https://jobs.lever.co/paytm/fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
   "posted": "2026-07-28",
@@ -250,16 +260,6 @@
   "first_seen": "2026-12-21"
  },
  {
-  "company": "JPMorgan Chase",
-  "title": "Specialty Product Specialist",
-  "location": "Bengaluru, Karnataka, India",
-  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816558",
-  "posted": "2026-12-16",
-  "min_years": null,
-  "source": "oracle_hcm",
-  "first_seen": "2026-12-21"
- },
- {
   "company": "Infineon",
   "title": "Product Owner Digital Product Experience",
   "location": "Bangalore BTP",
@@ -277,16 +277,6 @@
   "posted": "2026-10-26",
   "min_years": null,
   "source": "eightfold",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Gushwork",
-  "title": "Associate Product Manager",
-  "location": "Bengaluru",
-  "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
-  "posted": "2026-11-30",
-  "min_years": null,
-  "source": "lever",
   "first_seen": "2026-12-21"
  },
  {
@@ -384,7 +374,7 @@
   "title": "Product Owner",
   "location": "Bangalore",
   "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bangalore/Product-Owner_R37827-2",
-  "posted": "Posted 6 D",
+  "posted": "Posted 7 D",
   "min_years": null,
   "source": "workday",
   "first_seen": "2026-12-21"
@@ -394,7 +384,7 @@
   "title": "Product Definition Analyst 3",
   "location": "Bangalore",
   "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bangalore/Technical-Business-Analyst_R37719",
-  "posted": "Posted 5 D",
+  "posted": "Posted 6 D",
   "min_years": null,
   "source": "workday",
   "first_seen": "2026-12-21"
@@ -404,7 +394,7 @@
   "title": "Product Definition Analyst 3",
   "location": "Bangalore",
   "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Bangalore/Product-Definition-Analyst-3_R37821",
-  "posted": "Posted 5 D",
+  "posted": "Posted 6 D",
   "min_years": null,
   "source": "workday",
   "first_seen": "2026-12-21"

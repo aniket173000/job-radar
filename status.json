@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-22",
   "companies": 126,
-  "jobs": 557,
-  "new": 557,
+  "jobs": 561,
+  "new": 561,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -59,7 +59,7 @@
   },
   "Airbnb": {
    "status": "ok",
-   "fetched": 196,
+   "fetched": 195,
    "kept": 0
   },
   "Atlassian": {
@@ -113,12 +113,12 @@
   },
   "Pure Storage": {
    "status": "ok",
-   "fetched": 467,
-   "kept": 23
+   "fetched": 468,
+   "kept": 22
   },
   "Okta": {
    "status": "ok",
-   "fetched": 338,
+   "fetched": 336,
    "kept": 11
   },
   "Booking Holdings": {
@@ -158,12 +158,12 @@
   },
   "Snowflake": {
    "status": "ok",
-   "fetched": 399,
+   "fetched": 398,
    "kept": 1
   },
   "Uber": {
    "status": "ok",
-   "fetched": 12,
+   "fetched": 13,
    "kept": 1
   },
   "Arista Networks": {
@@ -182,8 +182,8 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 189,
-   "kept": 26
+   "fetched": 186,
+   "kept": 25
   },
   "Flipkart (Walmart)": {
    "status": "manual",
@@ -201,17 +201,17 @@
   },
   "Zscaler": {
    "status": "ok",
-   "fetched": 338,
+   "fetched": 336,
    "kept": 6
   },
   "SentinelOne": {
    "status": "ok",
-   "fetched": 161,
+   "fetched": 162,
    "kept": 1
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 137,
+   "fetched": 134,
    "kept": 0
   },
   "PayPal": {
@@ -221,7 +221,7 @@
   },
   "Capital One": {
    "status": "ok",
-   "fetched": 8,
+   "fetched": 9,
    "kept": 0
   },
   "Couchbase": {
@@ -250,7 +250,7 @@
   },
   "Groww": {
    "status": "ok",
-   "fetched": 16,
+   "fetched": 15,
    "kept": 4
   },
   "NetApp": {
@@ -264,7 +264,7 @@
   },
   "Morgan Stanley": {
    "status": "ok",
-   "fetched": 5,
+   "fetched": 6,
    "kept": 0
   },
   "Mastercard": {
@@ -283,8 +283,8 @@
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 219,
-   "kept": 104
+   "fetched": 220,
+   "kept": 103
   },
   "Rubrik": {
    "status": "ok",
@@ -293,8 +293,8 @@
   },
   "Goldman Sachs": {
    "status": "ok",
-   "fetched": 43,
-   "kept": 12
+   "fetched": 47,
+   "kept": 14
   },
   "Eternal (Zomato / Blinkit)": {
    "status": "manual",
@@ -302,8 +302,8 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 96,
-   "kept": 10
+   "fetched": 86,
+   "kept": 7
   },
   "Guidewire": {
    "status": "error",
@@ -372,7 +372,7 @@
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 63,
+   "fetched": 62,
    "kept": 2
   },
   "Pine Labs": {
@@ -390,7 +390,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 732,
+   "fetched": 730,
    "kept": 0
   },
   "Databricks": {
@@ -404,7 +404,7 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 730,
+   "fetched": 732,
    "kept": 0
   },
   "Glean": {
@@ -414,7 +414,7 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 24,
+   "fetched": 25,
    "kept": 0
   },
   "Cashfree Payments": {
@@ -477,17 +477,17 @@
   },
   "Endor Labs": {
    "status": "ok",
-   "fetched": 37,
-   "kept": 1
+   "fetched": 35,
+   "kept": 0
   },
   "Harvey": {
    "status": "ok",
-   "fetched": 318,
+   "fetched": 320,
    "kept": 0
   },
   "MOLOCO": {
    "status": "ok",
-   "fetched": 46,
+   "fetched": 44,
    "kept": 0
   },
   "GitLab": {
@@ -512,7 +512,7 @@
   },
   "Toast": {
    "status": "ok",
-   "fetched": 322,
+   "fetched": 323,
    "kept": 0
   },
   "Kong": {
@@ -527,7 +527,7 @@
   },
   "Celonis": {
    "status": "ok",
-   "fetched": 252,
+   "fetched": 251,
    "kept": 2
   },
   "Grafana Labs": {
@@ -551,7 +551,7 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 24,
+   "fetched": 23,
    "kept": 1
   },
   "Adobe": {
@@ -562,7 +562,7 @@
   "Walmart Global Tech": {
    "status": "ok",
    "fetched": 100,
-   "kept": 12
+   "kept": 13
   },
   "Workday": {
    "status": "ok",
@@ -572,22 +572,22 @@
   "Nvidia": {
    "status": "ok",
    "fetched": 100,
-   "kept": 44
+   "kept": 45
   },
   "CrowdStrike": {
    "status": "ok",
-   "fetched": 9,
+   "fetched": 10,
    "kept": 3
   },
   "eBay": {
    "status": "ok",
    "fetched": 54,
-   "kept": 37
+   "kept": 36
   },
   "Visa": {
    "status": "ok",
    "fetched": 45,
-   "kept": 21
+   "kept": 22
   },
   "Zoom": {
    "status": "empty",
@@ -616,8 +616,8 @@
   },
   "Q2 Holdings": {
    "status": "ok",
-   "fetched": 7,
-   "kept": 1
+   "fetched": 16,
+   "kept": 7
   },
   "Informatica": {
    "status": "ok",
@@ -626,8 +626,8 @@
   },
   "Intel": {
    "status": "ok",
-   "fetched": 32,
-   "kept": 14
+   "fetched": 33,
+   "kept": 15
   },
   "Equinix": {
    "status": "ok",

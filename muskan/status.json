@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-22",
   "companies": 213,
-  "jobs": 41,
-  "new": 41,
+  "jobs": 40,
+  "new": 40,
   "ok": 95,
   "errors": [
    "AiDash",
@@ -162,7 +162,7 @@
   },
   "AppsForBharat": {
    "status": "ok",
-   "fetched": 32,
+   "fetched": 31,
    "kept": 0
   },
   "Aspora": {
@@ -295,7 +295,7 @@
   },
   "Glance (InMobi)": {
    "status": "ok",
-   "fetched": 25,
+   "fetched": 24,
    "kept": 0
   },
   "Glean": {
@@ -310,7 +310,7 @@
   },
   "Goodera": {
    "status": "ok",
-   "fetched": 41,
+   "fetched": 40,
    "kept": 0
   },
   "Google": {
@@ -325,13 +325,13 @@
   },
   "Groww": {
    "status": "ok",
-   "fetched": 16,
+   "fetched": 15,
    "kept": 1
   },
   "Gushwork": {
    "status": "ok",
-   "fetched": 10,
-   "kept": 1
+   "fetched": 9,
+   "kept": 0
   },
   "H1": {
    "status": "ok",
@@ -360,7 +360,7 @@
   },
   "Infineon": {
    "status": "ok",
-   "fetched": 99,
+   "fetched": 97,
    "kept": 2
   },
   "InMobi": {
@@ -428,7 +428,7 @@
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 63,
+   "fetched": 62,
    "kept": 0
   },
   "Mindtickle": {
@@ -462,7 +462,7 @@
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 63,
+   "fetched": 61,
    "kept": 0
   },
   "Nium": {
@@ -477,12 +477,12 @@
   },
   "OneTrust": {
    "status": "ok",
-   "fetched": 116,
+   "fetched": 115,
    "kept": 0
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 31,
+   "fetched": 32,
    "kept": 0
   },
   "Paytm (One97)": {
@@ -492,7 +492,7 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 189,
+   "fetched": 186,
    "kept": 1
   },
   "Plivo": {
@@ -501,12 +501,12 @@
   },
   "Plum": {
    "status": "ok",
-   "fetched": 29,
+   "fetched": 30,
    "kept": 0
   },
   "Prodigal": {
    "status": "ok",
-   "fetched": 7,
+   "fetched": 8,
    "kept": 0
   },
   "project44": {
@@ -516,7 +516,7 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 24,
+   "fetched": 25,
    "kept": 0
   },
   "Rubrik": {
@@ -556,12 +556,12 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 731,
+   "fetched": 730,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 137,
+   "fetched": 134,
    "kept": 0
   },
   "Target": {
@@ -571,7 +571,7 @@
   },
   "Tide": {
    "status": "ok",
-   "fetched": 89,
+   "fetched": 90,
    "kept": 0
   },
   "Truckbook": {
@@ -591,7 +591,7 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 34,
+   "fetched": 35,
    "kept": 0
   },
   "Uniphore": {
@@ -1069,7 +1069,7 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 66,
+   "fetched": 60,
    "kept": 0
   },
   "Visa": {
