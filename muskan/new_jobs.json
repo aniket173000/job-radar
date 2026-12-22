@@ -1,10 +1,10 @@
 {
  "summary": {
-  "run_date": "2026-12-21",
+  "run_date": "2026-12-22",
   "companies": 213,
-  "jobs": 42,
-  "new": 42,
-  "ok": 96,
+  "jobs": 41,
+  "new": 41,
+  "ok": 95,
   "errors": [
    "AiDash",
    "Atomicwork",
@@ -19,6 +19,7 @@
   "empty": [
    "Aspora",
    "Atlassian",
+   "Autodesk",
    "Epifi / Fi Money"
   ],
   "manual_chrome": [
@@ -448,16 +449,6 @@
    "posted": "",
    "min_years": null,
    "source": "freshteam",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "company": "Uber",
-   "title": "Program Manager, Product Rollouts",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jobs.uber.com/en/jobs/306028/",
-   "posted": "2026-12-18",
-   "min_years": null,
-   "source": "oracle_hcm",
    "first_seen": "2026-12-21"
   },
   {
