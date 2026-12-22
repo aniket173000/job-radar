@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-22",
   "companies": 126,
-  "jobs": 561,
-  "new": 561,
+  "jobs": 562,
+  "new": 562,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -55,11 +55,11 @@
   "Google": {
    "status": "ok",
    "fetched": 100,
-   "kept": 39
+   "kept": 38
   },
   "Airbnb": {
    "status": "ok",
-   "fetched": 195,
+   "fetched": 193,
    "kept": 0
   },
   "Atlassian": {
@@ -85,12 +85,12 @@
   },
   "MongoDB": {
    "status": "ok",
-   "fetched": 448,
+   "fetched": 445,
    "kept": 2
   },
   "Elastic": {
    "status": "ok",
-   "fetched": 329,
+   "fetched": 318,
    "kept": 0
   },
   "Cloudflare": {
@@ -104,7 +104,7 @@
   },
   "Twilio": {
    "status": "ok",
-   "fetched": 107,
+   "fetched": 108,
    "kept": 0
   },
   "Splunk (Cisco)": {
@@ -113,12 +113,12 @@
   },
   "Pure Storage": {
    "status": "ok",
-   "fetched": 468,
-   "kept": 22
+   "fetched": 465,
+   "kept": 21
   },
   "Okta": {
    "status": "ok",
-   "fetched": 336,
+   "fetched": 331,
    "kept": 11
   },
   "Booking Holdings": {
@@ -131,7 +131,7 @@
   },
   "JFrog": {
    "status": "ok",
-   "fetched": 83,
+   "fetched": 85,
    "kept": 2
   },
   "AMD": {
@@ -158,17 +158,17 @@
   },
   "Snowflake": {
    "status": "ok",
-   "fetched": 398,
+   "fetched": 400,
    "kept": 1
   },
   "Uber": {
    "status": "ok",
-   "fetched": 13,
+   "fetched": 14,
    "kept": 1
   },
   "Arista Networks": {
    "status": "ok",
-   "fetched": 25,
+   "fetched": 27,
    "kept": 9
   },
   "Palo Alto Networks": {
@@ -183,7 +183,7 @@
   "PhonePe (Walmart)": {
    "status": "ok",
    "fetched": 186,
-   "kept": 25
+   "kept": 24
   },
   "Flipkart (Walmart)": {
    "status": "manual",
@@ -191,7 +191,7 @@
   },
   "Grab": {
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "kept": 1
   },
   "Nutanix": {
@@ -201,27 +201,27 @@
   },
   "Zscaler": {
    "status": "ok",
-   "fetched": 336,
+   "fetched": 335,
    "kept": 6
   },
   "SentinelOne": {
    "status": "ok",
-   "fetched": 162,
+   "fetched": 165,
    "kept": 1
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 134,
+   "fetched": 132,
    "kept": 0
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 31,
-   "kept": 15
+   "fetched": 33,
+   "kept": 16
   },
   "Capital One": {
    "status": "ok",
-   "fetched": 9,
+   "fetched": 8,
    "kept": 0
   },
   "Couchbase": {
@@ -236,8 +236,8 @@
   },
   "UiPath": {
    "status": "ok",
-   "fetched": 104,
-   "kept": 1
+   "fetched": 105,
+   "kept": 0
   },
   "Cisco": {
    "status": "manual",
@@ -246,17 +246,17 @@
   "Synopsys": {
    "status": "ok",
    "fetched": 19,
-   "kept": 2
+   "kept": 5
   },
   "Groww": {
    "status": "ok",
-   "fetched": 15,
+   "fetched": 14,
    "kept": 4
   },
   "NetApp": {
    "status": "ok",
    "fetched": 18,
-   "kept": 3
+   "kept": 4
   },
   "Akamai": {
    "status": "manual",
@@ -264,7 +264,7 @@
   },
   "Morgan Stanley": {
    "status": "ok",
-   "fetched": 6,
+   "fetched": 7,
    "kept": 0
   },
   "Mastercard": {
@@ -278,13 +278,13 @@
   },
   "Coinbase": {
    "status": "ok",
-   "fetched": 219,
+   "fetched": 220,
    "kept": 1
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 220,
-   "kept": 103
+   "fetched": 221,
+   "kept": 102
   },
   "Rubrik": {
    "status": "ok",
@@ -293,8 +293,8 @@
   },
   "Goldman Sachs": {
    "status": "ok",
-   "fetched": 47,
-   "kept": 14
+   "fetched": 48,
+   "kept": 15
   },
   "Eternal (Zomato / Blinkit)": {
    "status": "manual",
@@ -302,8 +302,8 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 86,
-   "kept": 7
+   "fetched": 93,
+   "kept": 10
   },
   "Guidewire": {
    "status": "error",
@@ -333,7 +333,7 @@
   },
   "Commvault": {
    "status": "ok",
-   "fetched": 56,
+   "fetched": 57,
    "kept": 2
   },
   "Check Point": {
@@ -342,7 +342,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 188,
+   "fetched": 187,
    "kept": 1
   },
   "SAP Labs": {
@@ -385,18 +385,18 @@
   },
   "Adyen": {
    "status": "ok",
-   "fetched": 201,
+   "fetched": 200,
    "kept": 0
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 730,
+   "fetched": 732,
    "kept": 0
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 729,
-   "kept": 4
+   "fetched": 730,
+   "kept": 3
   },
   "Rippling": {
    "status": "manual",
@@ -404,22 +404,22 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 732,
+   "fetched": 730,
    "kept": 0
   },
   "Glean": {
    "status": "ok",
-   "fetched": 113,
+   "fetched": 110,
    "kept": 0
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 25,
+   "fetched": 24,
    "kept": 0
   },
   "Cashfree Payments": {
    "status": "ok",
-   "fetched": 44,
+   "fetched": 45,
    "kept": 0
   },
   "Sarvam AI": {
@@ -468,7 +468,7 @@
   },
   "FalconX": {
    "status": "ok",
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0
   },
   "Kredivo (FinAccel)": {
@@ -482,17 +482,17 @@
   },
   "Harvey": {
    "status": "ok",
-   "fetched": 320,
+   "fetched": 317,
    "kept": 0
   },
   "MOLOCO": {
    "status": "ok",
-   "fetched": 44,
+   "fetched": 46,
    "kept": 0
   },
   "GitLab": {
    "status": "ok",
-   "fetched": 230,
+   "fetched": 232,
    "kept": 2
   },
   "Samsara": {
@@ -502,22 +502,22 @@
   },
   "Netskope": {
    "status": "ok",
-   "fetched": 130,
+   "fetched": 132,
    "kept": 0
   },
   "Navan": {
    "status": "ok",
-   "fetched": 229,
+   "fetched": 230,
    "kept": 0
   },
   "Toast": {
    "status": "ok",
-   "fetched": 323,
+   "fetched": 317,
    "kept": 0
   },
   "Kong": {
    "status": "ok",
-   "fetched": 130,
+   "fetched": 129,
    "kept": 1
   },
   "Harness": {
@@ -527,17 +527,17 @@
   },
   "Celonis": {
    "status": "ok",
-   "fetched": 251,
-   "kept": 2
+   "fetched": 250,
+   "kept": 3
   },
   "Grafana Labs": {
    "status": "ok",
-   "fetched": 104,
+   "fetched": 103,
    "kept": 0
   },
   "InMobi": {
    "status": "ok",
-   "fetched": 55,
+   "fetched": 53,
    "kept": 0
   },
   "Media.net": {
@@ -551,8 +551,8 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 23,
-   "kept": 1
+   "fetched": 21,
+   "kept": 3
   },
   "Adobe": {
    "status": "ok",
@@ -572,22 +572,22 @@
   "Nvidia": {
    "status": "ok",
    "fetched": 100,
-   "kept": 45
+   "kept": 44
   },
   "CrowdStrike": {
    "status": "ok",
    "fetched": 10,
-   "kept": 3
+   "kept": 2
   },
   "eBay": {
    "status": "ok",
-   "fetched": 54,
-   "kept": 36
+   "fetched": 53,
+   "kept": 35
   },
   "Visa": {
    "status": "ok",
    "fetched": 45,
-   "kept": 22
+   "kept": 20
   },
   "Zoom": {
    "status": "empty",
@@ -621,22 +621,22 @@
   },
   "Informatica": {
    "status": "ok",
-   "fetched": 3,
-   "kept": 0
+   "fetched": 4,
+   "kept": 1
   },
   "Intel": {
    "status": "ok",
-   "fetched": 33,
+   "fetched": 32,
    "kept": 15
   },
   "Equinix": {
    "status": "ok",
-   "fetched": 13,
+   "fetched": 12,
    "kept": 1
   },
   "LSEG": {
    "status": "ok",
-   "fetched": 98,
+   "fetched": 99,
    "kept": 10
   },
   "Postman": {
