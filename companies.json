@@ -710,5 +710,161 @@
   "pages": 1,
   "careers_url": "https://www.sarvam.ai/careers",
   "extra": true
+ },
+ {
+  "name": "Mercari India",
+  "type": "workable",
+  "token": "mercari-india",
+  "careers_url": "https://apply.workable.com/mercari-india/"
+ },
+ {
+  "name": "Cerebras Systems",
+  "type": "greenhouse",
+  "token": "cerebrassystems",
+  "careers_url": "https://job-boards.greenhouse.io/cerebrassystems"
+ },
+ {
+  "name": "Wayfair",
+  "type": "chrome",
+  "careers_url": "https://www.wayfair.com/careers/jobs",
+  "note": "ATS not verified"
+ },
+ {
+  "name": "Zerodha",
+  "type": "chrome",
+  "careers_url": "https://careers.zerodha.com/",
+  "note": "Careers page is JS-only"
+ },
+ {
+  "name": "Cockroach Labs",
+  "type": "greenhouse",
+  "token": "cockroachlabs",
+  "careers_url": "https://job-boards.greenhouse.io/cockroachlabs"
+ },
+ {
+  "name": "D. E. Shaw India",
+  "type": "chrome",
+  "careers_url": "https://www.deshawindia.com/careers",
+  "note": "Careers page is JS-only"
+ },
+ {
+  "name": "ThoughtSpot",
+  "type": "chrome",
+  "careers_url": "https://www.thoughtspot.com/careers",
+  "note": "Rippling ATS behind a JS page"
+ },
+ {
+  "name": "Globalization Partners (G-P)",
+  "type": "greenhouse",
+  "token": "globalizationpartners",
+  "careers_url": "https://job-boards.greenhouse.io/globalizationpartners"
+ },
+ {
+  "name": "Deel",
+  "type": "chrome",
+  "careers_url": "https://jobs.ashbyhq.com/Deel",
+  "note": "Ashby board empty Dec 2026; ATS may have moved"
+ },
+ {
+  "name": "FalconX",
+  "type": "greenhouse",
+  "token": "falconx",
+  "careers_url": "https://job-boards.greenhouse.io/falconx"
+ },
+ {
+  "name": "Kredivo (FinAccel)",
+  "type": "chrome",
+  "careers_url": "https://careers.kredivocorp.com",
+  "note": "JSON feed not supported yet"
+ },
+ {
+  "name": "Endor Labs",
+  "type": "greenhouse",
+  "token": "endorlabs",
+  "careers_url": "https://job-boards.greenhouse.io/endorlabs"
+ },
+ {
+  "name": "Harvey",
+  "type": "ashby",
+  "token": "harvey",
+  "careers_url": "https://www.harvey.ai/careers"
+ },
+ {
+  "name": "MOLOCO",
+  "type": "greenhouse",
+  "token": "moloco",
+  "careers_url": "https://job-boards.greenhouse.io/moloco"
+ },
+ {
+  "name": "GitLab",
+  "type": "greenhouse",
+  "token": "gitlab",
+  "careers_url": "https://job-boards.greenhouse.io/gitlab"
+ },
+ {
+  "name": "Samsara",
+  "type": "greenhouse",
+  "token": "samsara",
+  "careers_url": "https://job-boards.greenhouse.io/samsara"
+ },
+ {
+  "name": "Netskope",
+  "type": "greenhouse",
+  "token": "netskope",
+  "careers_url": "https://job-boards.greenhouse.io/netskope"
+ },
+ {
+  "name": "Navan",
+  "type": "greenhouse",
+  "token": "tripactions",
+  "careers_url": "https://job-boards.greenhouse.io/tripactions"
+ },
+ {
+  "name": "Toast",
+  "type": "greenhouse",
+  "token": "toast",
+  "careers_url": "https://job-boards.greenhouse.io/toast"
+ },
+ {
+  "name": "Kong",
+  "type": "ashby",
+  "token": "kong",
+  "careers_url": "https://jobs.ashbyhq.com/kong"
+ },
+ {
+  "name": "Harness",
+  "type": "greenhouse",
+  "token": "harnessinc",
+  "careers_url": "https://job-boards.greenhouse.io/harnessinc"
+ },
+ {
+  "name": "Celonis",
+  "type": "greenhouse",
+  "token": "celonis",
+  "careers_url": "https://careers.celonis.com/"
+ },
+ {
+  "name": "Grafana Labs",
+  "type": "greenhouse",
+  "token": "grafanalabs",
+  "careers_url": "https://job-boards.greenhouse.io/grafanalabs"
+ },
+ {
+  "name": "InMobi",
+  "type": "greenhouse",
+  "token": "inmobi",
+  "careers_url": "https://job-boards.greenhouse.io/inmobi"
+ },
+ {
+  "name": "Media.net",
+  "type": "chrome",
+  "careers_url": "https://careers.media.net/",
+  "note": "Custom careers site"
+ },
+ {
+  "name": "Squarepoint Capital",
+  "type": "greenhouse",
+  "token": "squarepointcapital",
+  "careers_url": "https://www.squarepoint-capital.com/careers"
  }
 ]
