@@ -157,12 +157,12 @@
   },
   "apna": {
    "status": "ok",
-   "fetched": 77,
+   "fetched": 78,
    "kept": 1
   },
   "AppsForBharat": {
    "status": "ok",
-   "fetched": 31,
+   "fetched": 30,
    "kept": 0
   },
   "Aspora": {
@@ -196,7 +196,7 @@
   },
   "Branch International": {
    "status": "ok",
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0
   },
   "Canonical": {
@@ -206,7 +206,7 @@
   },
   "Cashfree Payments": {
    "status": "ok",
-   "fetched": 44,
+   "fetched": 42,
    "kept": 0
   },
   "CleverTap": {
@@ -225,7 +225,7 @@
   },
   "Couchbase": {
    "status": "ok",
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0
   },
   "CRED": {
@@ -235,7 +235,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 728,
+   "fetched": 726,
    "kept": 0
   },
   "DevRev": {
@@ -290,7 +290,7 @@
   },
   "Freshworks": {
    "status": "ok",
-   "fetched": 25,
+   "fetched": 26,
    "kept": 0
   },
   "Glance (InMobi)": {
@@ -310,7 +310,7 @@
   },
   "Goodera": {
    "status": "ok",
-   "fetched": 40,
+   "fetched": 38,
    "kept": 0
   },
   "Google": {
@@ -350,22 +350,22 @@
   },
   "Hevo Data": {
    "status": "ok",
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0
   },
   "HighLevel": {
    "status": "ok",
-   "fetched": 81,
+   "fetched": 80,
    "kept": 0
   },
   "Infineon": {
    "status": "ok",
-   "fetched": 97,
+   "fetched": 95,
    "kept": 2
   },
   "InMobi": {
    "status": "ok",
-   "fetched": 53,
+   "fetched": 54,
    "kept": 0
   },
   "Innovaccer": {
@@ -393,7 +393,7 @@
   },
   "JoVE": {
    "status": "ok",
-   "fetched": 126,
+   "fetched": 129,
    "kept": 4
   },
   "JPMorgan Chase": {
@@ -423,7 +423,7 @@
   },
   "Lokal": {
    "status": "ok",
-   "fetched": 66,
+   "fetched": 67,
    "kept": 2
   },
   "Meesho": {
@@ -457,12 +457,12 @@
   },
   "Neuron7.ai": {
    "status": "ok",
-   "fetched": 19,
+   "fetched": 20,
    "kept": 0
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 64,
+   "fetched": 66,
    "kept": 0
   },
   "Nium": {
@@ -477,7 +477,7 @@
   },
   "OneTrust": {
    "status": "ok",
-   "fetched": 112,
+   "fetched": 117,
    "kept": 0
   },
   "PayPal": {
@@ -487,7 +487,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 185,
+   "fetched": 186,
    "kept": 1
   },
   "PhonePe (Walmart)": {
@@ -521,7 +521,7 @@
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 234,
+   "fetched": 235,
    "kept": 1
   },
   "Sarvam AI": {
@@ -531,7 +531,7 @@
   },
   "Simpplr": {
    "status": "ok",
-   "fetched": 3,
+   "fetched": 4,
    "kept": 0
   },
   "slice": {
@@ -546,7 +546,7 @@
   },
   "Sprinto": {
    "status": "ok",
-   "fetched": 31,
+   "fetched": 30,
    "kept": 0
   },
   "Stable Money": {
@@ -556,12 +556,12 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 727,
+   "fetched": 724,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 131,
+   "fetched": 132,
    "kept": 0
   },
   "Target": {
@@ -1049,12 +1049,12 @@
   },
   "Adobe": {
    "status": "ok",
-   "fetched": 58,
+   "fetched": 57,
    "kept": 0
   },
   "Amadeus": {
    "status": "ok",
-   "fetched": 11,
+   "fetched": 12,
    "kept": 2
   },
   "Autodesk": {
@@ -1064,7 +1064,7 @@
   },
   "Postman": {
    "status": "ok",
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0
   },
   "Salesforce": {
@@ -1074,7 +1074,7 @@
   },
   "Visa": {
    "status": "ok",
-   "fetched": 86,
+   "fetched": 87,
    "kept": 2
   },
   "Walmart Global Tech": {
