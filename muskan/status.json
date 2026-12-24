@@ -236,7 +236,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 723,
+   "fetched": 721,
    "kept": 0
   },
   "DevRev": {
@@ -251,7 +251,7 @@
   },
   "Dozee": {
    "status": "ok",
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0
   },
   "Drivetrain": {
@@ -261,7 +261,7 @@
   },
   "Ema": {
    "status": "ok",
-   "fetched": 38,
+   "fetched": 37,
    "kept": 0
   },
   "Emergent": {
@@ -316,7 +316,7 @@
   },
   "Google": {
    "status": "ok",
-   "fetched": 65,
+   "fetched": 64,
    "kept": 2
   },
   "Grab": {
@@ -351,7 +351,7 @@
   },
   "Hevo Data": {
    "status": "ok",
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0
   },
   "HighLevel": {
@@ -361,12 +361,12 @@
   },
   "Infineon": {
    "status": "ok",
-   "fetched": 94,
+   "fetched": 92,
    "kept": 2
   },
   "InMobi": {
    "status": "ok",
-   "fetched": 54,
+   "fetched": 55,
    "kept": 0
   },
   "Innovaccer": {
@@ -394,7 +394,7 @@
   },
   "JoVE": {
    "status": "ok",
-   "fetched": 130,
+   "fetched": 137,
    "kept": 4
   },
   "JPMorgan Chase": {
@@ -423,12 +423,12 @@
   },
   "Lokal": {
    "status": "ok",
-   "fetched": 67,
+   "fetched": 70,
    "kept": 2
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 64,
+   "fetched": 63,
    "kept": 0
   },
   "Mindtickle": {
@@ -462,7 +462,7 @@
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 67,
+   "fetched": 70,
    "kept": 0
   },
   "Nium": {
@@ -477,7 +477,7 @@
   },
   "OneTrust": {
    "status": "ok",
-   "fetched": 115,
+   "fetched": 117,
    "kept": 0
   },
   "PayPal": {
@@ -487,7 +487,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 187,
+   "fetched": 188,
    "kept": 1
   },
   "PhonePe (Walmart)": {
@@ -516,12 +516,12 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 236,
+   "fetched": 234,
    "kept": 2
   },
   "Sarvam AI": {
@@ -536,12 +536,12 @@
   },
   "slice": {
    "status": "ok",
-   "fetched": 44,
+   "fetched": 46,
    "kept": 0
   },
   "SpotDraft": {
    "status": "ok",
-   "fetched": 6,
+   "fetched": 7,
    "kept": 0
   },
   "Sprinto": {
@@ -556,12 +556,12 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 725,
+   "fetched": 724,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 129,
+   "fetched": 123,
    "kept": 0
   },
   "Target": {
@@ -571,7 +571,7 @@
   },
   "Tide": {
    "status": "ok",
-   "fetched": 87,
+   "fetched": 84,
    "kept": 0
   },
   "Truckbook": {
@@ -591,7 +591,7 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 33,
+   "fetched": 34,
    "kept": 0
   },
   "Uniphore": {
@@ -619,7 +619,7 @@
   },
   "Zeta": {
    "status": "ok",
-   "fetched": 30,
+   "fetched": 31,
    "kept": 0
   },
   "Zolve": {
@@ -1069,7 +1069,7 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 58,
+   "fetched": 57,
    "kept": 0
   },
   "Visa": {

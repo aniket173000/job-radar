@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-24",
   "companies": 126,
-  "jobs": 543,
-  "new": 27,
+  "jobs": 536,
+  "new": 31,
   "ok": 84,
   "errors": [
    "Cerebras Systems",
@@ -105,6 +105,16 @@
   },
   {
    "company": "Oracle (OCI)",
+   "title": "Software Developer 4",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354696",
+   "posted": "2026-12-17",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "company": "Oracle (OCI)",
    "title": "Senior Platform Software Engineer",
    "location": "BENGALURU, KARNATAKA, India",
    "url": "https://careers.oracle.com/en/sites/jobsearch/job/354349",
@@ -124,6 +134,16 @@
    "first_seen": "2026-12-23"
   },
   {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353422",
+   "posted": "2026-12-24",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-24"
+  },
+  {
    "company": "PhonePe (Walmart)",
    "title": "Software Engineer - Backend (5-7) YOE, Core",
    "location": "Bengaluru, in",
@@ -131,26 +151,6 @@
    "posted": "2026-12-24",
    "min_years": null,
    "source": "smartrecruiters",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Nutanix",
-   "title": "Senior Systems Engineer - 中央省庁担当",
-   "location": "Senior Systems Engineer - 中央省庁担当 Senior Systems Engineer - 中央省庁担当 Tokyo, Japan Systems Reliability Engineer II Bangalore, India Open Positions Engineering Job listing Job location Backend Engineer 3 - Kubernetes Development Platform Vancouver, British Columbia Backend Engineer 3 - Kubernetes Development Platform <td class=\"jv-j",
-   "url": "https://jobs.jobvite.com/nutanix/job/okxeBfwq",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Nutanix",
-   "title": "Systems Reliability Engineer II",
-   "location": "Systems Reliability Engineer II Systems Reliability Engineer II Bangalore, India Open Positions Engineering Job listing Job location Backend Engineer 3 - Kubernetes Development Platform Vancouver, British Columbia Backend Engineer 3 - Kubernetes Development Platform Vancouver, British Columbia Backend Engineer 4 <td class=\"jv-jo",
-   "url": "https://jobs.jobvite.com/nutanix/job/oXCVAfwO",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
    "first_seen": "2026-12-24"
   },
   {
@@ -185,6 +185,16 @@
   },
   {
    "company": "Synopsys",
+   "title": "Salesforce Developer Hyderabad, India + 1 additional location Category: Information Technology Posted: 10/22/2026 Job ID: 16609",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.synopsys.com/job/hyderabad/salesforce-developer/44408/94055936032",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "company": "Synopsys",
    "title": "Layout Design, Sr Engineer ( Standard Cell ) Bengaluru, India Category: Engineering Posted: 12/22/2026 Job ID: 20518",
    "location": "Bengaluru (from page filter)",
    "url": "https://careers.synopsys.com/job/bengaluru/layout-design-sr-engineer-standard-cell/44408/104956741776",
@@ -194,10 +204,10 @@
    "first_seen": "2026-12-23"
   },
   {
-   "company": "Synopsys",
-   "title": "Network Cybersecurity Engineer",
+   "company": "NetApp",
+   "title": "Supportability Engineer",
    "location": "Bengaluru (from page filter)",
-   "url": "https://careers.synopsys.com/job/united-states/network-cybersecurity-engineer/44408/91625669280",
+   "url": "https://careers.netapp.com/job/schiphol-rijk/supportability-engineer/27600/105007555424",
    "posted": "",
    "min_years": null,
    "source": "html",
@@ -224,6 +234,16 @@
    "first_seen": "2026-12-24"
   },
   {
+   "company": "Databricks",
+   "title": "Workday Integration Developer",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+   "posted": "2026-12-24",
+   "min_years": 4,
+   "source": "greenhouse",
+   "first_seen": "2026-12-24"
+  },
+  {
    "company": "GitLab",
    "title": "Software Engineer, Delivery : Release",
    "location": "Bangalore, India",
@@ -238,7 +258,7 @@
    "title": "Senior Salesforce Developer- SMTS",
    "location": "2 Locations",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
@@ -248,7 +268,7 @@
    "title": "Senior, Software Engineer",
    "location": "IN KA BANGALORE Home Office PTPP1",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2655406",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
@@ -258,27 +278,47 @@
    "title": "Software Engineer III",
    "location": "IN KA BANGALORE Home Office Building 11",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III_R-2744072",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
+  },
+  {
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/SENIOR--SOFTWARE-ENGINEER_R-2734010-1",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-24"
   },
   {
    "company": "Nvidia",
    "title": "Senior AI CAD Tool Development Engineer",
    "location": "India, Bengaluru",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-AI-CAD-Tool-Development-Engineer_JR2032216-1",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Infrastructure Engineer, TechOps CICD (Hybrid, IND)",
+   "location": "India - Bangalore",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Infrastructure-Engineer--TechOps-CICD_R29461",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-24"
   },
   {
    "company": "eBay",
    "title": "Physical Security Engineer",
    "location": "Bengaluru, India",
    "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Physical-Security-Engineer_R0077741",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
@@ -288,7 +328,7 @@
    "title": "Senior Software Engineer",
    "location": "Bangalore, India",
    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Bangalore-India/Senior-Software-Engineer_REQ-13257",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
@@ -298,7 +338,7 @@
    "title": "Service Now Enterprise Application Development Engineer",
    "location": "2 Locations",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Service-Now-Enterprise-Application-Development-Engineer_JR0290378",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
@@ -308,7 +348,7 @@
    "title": "Infrastructure Devops Platform Engineer",
    "location": "India, Bangalore",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Infrastructure-Devops-Platform-Engineer_JR0290379",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-23"
