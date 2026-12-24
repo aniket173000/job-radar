@@ -1,13 +1,14 @@
 {
  "summary": {
-  "run_date": "2026-12-23",
+  "run_date": "2026-12-24",
   "companies": 126,
-  "jobs": 550,
-  "new": 72,
-  "ok": 85,
+  "jobs": 543,
+  "new": 27,
+  "ok": 84,
   "errors": [
    "Cerebras Systems",
-   "Guidewire"
+   "Guidewire",
+   "JPMorgan Chase"
   ],
   "empty": [
    "Atlassian",
@@ -85,12 +86,12 @@
   },
   "MongoDB": {
    "status": "ok",
-   "fetched": 448,
+   "fetched": 445,
    "kept": 3
   },
   "Elastic": {
    "status": "ok",
-   "fetched": 317,
+   "fetched": 315,
    "kept": 0
   },
   "Cloudflare": {
@@ -113,12 +114,12 @@
   },
   "Pure Storage": {
    "status": "ok",
-   "fetched": 459,
-   "kept": 18
+   "fetched": 454,
+   "kept": 16
   },
   "Okta": {
    "status": "ok",
-   "fetched": 327,
+   "fetched": 326,
    "kept": 10
   },
   "Booking Holdings": {
@@ -154,11 +155,11 @@
   "Apple": {
    "status": "ok",
    "fetched": 62,
-   "kept": 12
+   "kept": 11
   },
   "Snowflake": {
    "status": "ok",
-   "fetched": 400,
+   "fetched": 397,
    "kept": 1
   },
   "Uber": {
@@ -182,8 +183,8 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 185,
-   "kept": 24
+   "fetched": 186,
+   "kept": 25
   },
   "Flipkart (Walmart)": {
    "status": "manual",
@@ -196,12 +197,12 @@
   },
   "Nutanix": {
    "status": "ok",
-   "fetched": 23,
-   "kept": 5
+   "fetched": 24,
+   "kept": 7
   },
   "Zscaler": {
    "status": "ok",
-   "fetched": 322,
+   "fetched": 321,
    "kept": 5
   },
   "SentinelOne": {
@@ -211,27 +212,27 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 132,
+   "fetched": 129,
    "kept": 0
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 30,
-   "kept": 14
+   "fetched": 28,
+   "kept": 13
   },
   "Capital One": {
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "kept": 0
   },
   "Couchbase": {
    "status": "ok",
-   "fetched": 20,
-   "kept": 1
+   "fetched": 22,
+   "kept": 2
   },
   "DigitalOcean": {
    "status": "ok",
-   "fetched": 117,
+   "fetched": 122,
    "kept": 1
   },
   "UiPath": {
@@ -245,8 +246,8 @@
   },
   "Synopsys": {
    "status": "ok",
-   "fetched": 18,
-   "kept": 5
+   "fetched": 19,
+   "kept": 4
   },
   "Groww": {
    "status": "ok",
@@ -278,13 +279,13 @@
   },
   "Coinbase": {
    "status": "ok",
-   "fetched": 218,
+   "fetched": 215,
    "kept": 1
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 215,
-   "kept": 100
+   "fetched": 217,
+   "kept": 101
   },
   "Rubrik": {
    "status": "ok",
@@ -293,7 +294,7 @@
   },
   "Goldman Sachs": {
    "status": "ok",
-   "fetched": 45,
+   "fetched": 44,
    "kept": 14
   },
   "Eternal (Zomato / Blinkit)": {
@@ -301,9 +302,8 @@
    "note": "JS-only, ATS unknown"
   },
   "JPMorgan Chase": {
-   "status": "ok",
-   "fetched": 90,
-   "kept": 7
+   "status": "error",
+   "error": "HTTPError: HTTP Error 302: Moved Temporarily"
   },
   "Guidewire": {
    "status": "error",
@@ -333,7 +333,7 @@
   },
   "Commvault": {
    "status": "ok",
-   "fetched": 51,
+   "fetched": 52,
    "kept": 1
   },
   "Check Point": {
@@ -342,7 +342,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 186,
+   "fetched": 187,
    "kept": 1
   },
   "SAP Labs": {
@@ -367,12 +367,12 @@
   },
   "Target": {
    "status": "ok",
-   "fetched": 58,
+   "fetched": 60,
    "kept": 7
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 63,
+   "fetched": 64,
    "kept": 2
   },
   "Pine Labs": {
@@ -385,18 +385,18 @@
   },
   "Adyen": {
    "status": "ok",
-   "fetched": 196,
+   "fetched": 191,
    "kept": 0
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 724,
+   "fetched": 725,
    "kept": 0
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 726,
-   "kept": 2
+   "fetched": 723,
+   "kept": 3
   },
   "Rippling": {
    "status": "manual",
@@ -404,22 +404,22 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 737,
+   "fetched": 736,
    "kept": 0
   },
   "Glean": {
    "status": "ok",
-   "fetched": 113,
+   "fetched": 111,
    "kept": 0
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 23,
+   "fetched": 21,
    "kept": 0
   },
   "Cashfree Payments": {
    "status": "ok",
-   "fetched": 42,
+   "fetched": 41,
    "kept": 0
   },
   "Sarvam AI": {
@@ -468,7 +468,7 @@
   },
   "FalconX": {
    "status": "ok",
-   "fetched": 16,
+   "fetched": 17,
    "kept": 0
   },
   "Kredivo (FinAccel)": {
@@ -477,12 +477,12 @@
   },
   "Endor Labs": {
    "status": "ok",
-   "fetched": 32,
+   "fetched": 29,
    "kept": 0
   },
   "Harvey": {
    "status": "ok",
-   "fetched": 319,
+   "fetched": 329,
    "kept": 0
   },
   "MOLOCO": {
@@ -492,27 +492,27 @@
   },
   "GitLab": {
    "status": "ok",
-   "fetched": 235,
+   "fetched": 243,
    "kept": 3
   },
   "Samsara": {
    "status": "ok",
-   "fetched": 308,
+   "fetched": 309,
    "kept": 1
   },
   "Netskope": {
    "status": "ok",
-   "fetched": 133,
+   "fetched": 132,
    "kept": 0
   },
   "Navan": {
    "status": "ok",
-   "fetched": 233,
+   "fetched": 231,
    "kept": 0
   },
   "Toast": {
    "status": "ok",
-   "fetched": 312,
+   "fetched": 308,
    "kept": 0
   },
   "Kong": {
@@ -522,7 +522,7 @@
   },
   "Harness": {
    "status": "ok",
-   "fetched": 58,
+   "fetched": 59,
    "kept": 0
   },
   "Celonis": {
@@ -562,11 +562,11 @@
   "Walmart Global Tech": {
    "status": "ok",
    "fetched": 100,
-   "kept": 15
+   "kept": 14
   },
   "Workday": {
    "status": "ok",
-   "fetched": 2,
+   "fetched": 1,
    "kept": 0
   },
   "Nvidia": {
@@ -586,8 +586,8 @@
   },
   "Visa": {
    "status": "ok",
-   "fetched": 45,
-   "kept": 20
+   "fetched": 44,
+   "kept": 19
   },
   "Zoom": {
    "status": "empty",
@@ -626,8 +626,8 @@
   },
   "Intel": {
    "status": "ok",
-   "fetched": 34,
-   "kept": 16
+   "fetched": 36,
+   "kept": 17
   },
   "Equinix": {
    "status": "ok",

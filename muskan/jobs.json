@@ -1,13 +1,23 @@
 [
  {
-  "company": "JPMorgan Chase",
-  "title": "Specialty Product Analyst",
-  "location": "Bengaluru, Karnataka, India",
-  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816561",
-  "posted": "2026-12-22",
+  "company": "Rubrik",
+  "title": "Product Management Intern",
+  "location": "Bangalore",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+  "posted": "2026-12-24",
   "min_years": null,
-  "source": "oracle_hcm",
-  "first_seen": "2026-12-22"
+  "source": "greenhouse",
+  "first_seen": "2026-12-24"
+ },
+ {
+  "company": "Headout",
+  "title": "Product Analyst",
+  "location": "Bengaluru / Remote Bengaluru",
+  "url": "https://jobs.ashbyhq.com/headout/12182874-e512-405c-8851-13931a5b4c69",
+  "posted": "2026-12-24",
+  "min_years": null,
+  "source": "ashby",
+  "first_seen": "2026-12-24"
  },
  {
   "company": "apna",
@@ -247,16 +257,6 @@
   "posted": "2026-12-09",
   "min_years": null,
   "source": "workable",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "JPMorgan Chase",
-  "title": "Product Associate",
-  "location": "Bengaluru, Karnataka, India",
-  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800523",
-  "posted": "2026-11-25",
-  "min_years": null,
-  "source": "oracle_hcm",
   "first_seen": "2026-12-21"
  },
  {

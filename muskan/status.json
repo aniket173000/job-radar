@@ -1,16 +1,17 @@
 {
  "summary": {
-  "run_date": "2026-12-23",
+  "run_date": "2026-12-24",
   "companies": 213,
   "jobs": 39,
-  "new": 1,
-  "ok": 95,
+  "new": 2,
+  "ok": 94,
   "errors": [
    "AiDash",
    "Atomicwork",
    "CleverTap",
    "Innovaccer",
    "Interview Kickstart",
+   "JPMorgan Chase",
    "Myntra",
    "Plivo",
    "Uniphore",
@@ -186,7 +187,7 @@
   },
   "Bluevine India": {
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "kept": 0
   },
   "Bolna AI": {
@@ -206,7 +207,7 @@
   },
   "Cashfree Payments": {
    "status": "ok",
-   "fetched": 42,
+   "fetched": 41,
    "kept": 0
   },
   "CleverTap": {
@@ -225,7 +226,7 @@
   },
   "Couchbase": {
    "status": "ok",
-   "fetched": 20,
+   "fetched": 22,
    "kept": 0
   },
   "CRED": {
@@ -235,7 +236,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 726,
+   "fetched": 723,
    "kept": 0
   },
   "DevRev": {
@@ -280,7 +281,7 @@
   },
   "Ethos Life": {
    "status": "ok",
-   "fetched": 74,
+   "fetched": 75,
    "kept": 0
   },
   "FamPay": {
@@ -300,7 +301,7 @@
   },
   "Glean": {
    "status": "ok",
-   "fetched": 113,
+   "fetched": 111,
    "kept": 0
   },
   "Glomopay": {
@@ -340,13 +341,13 @@
   },
   "HackerRank": {
    "status": "ok",
-   "fetched": 29,
+   "fetched": 30,
    "kept": 0
   },
   "Headout": {
    "status": "ok",
-   "fetched": 15,
-   "kept": 0
+   "fetched": 16,
+   "kept": 1
   },
   "Hevo Data": {
    "status": "ok",
@@ -355,12 +356,12 @@
   },
   "HighLevel": {
    "status": "ok",
-   "fetched": 80,
+   "fetched": 79,
    "kept": 0
   },
   "Infineon": {
    "status": "ok",
-   "fetched": 95,
+   "fetched": 94,
    "kept": 2
   },
   "InMobi": {
@@ -393,13 +394,12 @@
   },
   "JoVE": {
    "status": "ok",
-   "fetched": 129,
+   "fetched": 130,
    "kept": 4
   },
   "JPMorgan Chase": {
-   "status": "ok",
-   "fetched": 100,
-   "kept": 2
+   "status": "error",
+   "error": "HTTPError: HTTP Error 302: Moved Temporarily"
   },
   "Karya": {
    "status": "ok",
@@ -428,12 +428,12 @@
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 63,
+   "fetched": 64,
    "kept": 0
   },
   "Mindtickle": {
    "status": "ok",
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0
   },
   "MiQ": {
@@ -457,12 +457,12 @@
   },
   "Neuron7.ai": {
    "status": "ok",
-   "fetched": 20,
+   "fetched": 19,
    "kept": 0
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 66,
+   "fetched": 67,
    "kept": 0
   },
   "Nium": {
@@ -472,27 +472,27 @@
   },
   "Observe.AI": {
    "status": "ok",
-   "fetched": 7,
+   "fetched": 6,
    "kept": 0
   },
   "OneTrust": {
    "status": "ok",
-   "fetched": 117,
+   "fetched": 115,
    "kept": 0
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 32,
+   "fetched": 30,
    "kept": 0
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 186,
+   "fetched": 187,
    "kept": 1
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 185,
+   "fetched": 186,
    "kept": 1
   },
   "Plivo": {
@@ -516,13 +516,13 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 23,
+   "fetched": 21,
    "kept": 0
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 235,
-   "kept": 1
+   "fetched": 236,
+   "kept": 2
   },
   "Sarvam AI": {
    "status": "ok",
@@ -536,7 +536,7 @@
   },
   "slice": {
    "status": "ok",
-   "fetched": 43,
+   "fetched": 44,
    "kept": 0
   },
   "SpotDraft": {
@@ -546,7 +546,7 @@
   },
   "Sprinto": {
    "status": "ok",
-   "fetched": 30,
+   "fetched": 31,
    "kept": 0
   },
   "Stable Money": {
@@ -556,22 +556,22 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 724,
+   "fetched": 725,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 132,
+   "fetched": 129,
    "kept": 0
   },
   "Target": {
    "status": "ok",
-   "fetched": 58,
+   "fetched": 60,
    "kept": 1
   },
   "Tide": {
    "status": "ok",
-   "fetched": 89,
+   "fetched": 87,
    "kept": 0
   },
   "Truckbook": {
@@ -1074,7 +1074,7 @@
   },
   "Visa": {
    "status": "ok",
-   "fetched": 87,
+   "fetched": 85,
    "kept": 2
   },
   "Walmart Global Tech": {
