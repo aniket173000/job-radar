@@ -423,7 +423,7 @@
   },
   "Lokal": {
    "status": "ok",
-   "fetched": 70,
+   "fetched": 69,
    "kept": 2
   },
   "Meesho": {
@@ -571,7 +571,7 @@
   },
   "Tide": {
    "status": "ok",
-   "fetched": 84,
+   "fetched": 81,
    "kept": 0
   },
   "Truckbook": {
@@ -591,7 +591,7 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 33,
+   "fetched": 32,
    "kept": 0
   },
   "Uniphore": {

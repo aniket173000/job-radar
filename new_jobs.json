@@ -2,13 +2,15 @@
  "summary": {
   "run_date": "2026-12-25",
   "companies": 126,
-  "jobs": 530,
-  "new": 14,
-  "ok": 84,
+  "jobs": 518,
+  "new": 16,
+  "ok": 82,
   "errors": [
    "Cerebras Systems",
    "Guidewire",
-   "JPMorgan Chase"
+   "JPMorgan Chase",
+   "Morgan Stanley",
+   "PayPal"
   ],
   "empty": [
    "Atlassian",
@@ -92,6 +94,26 @@
    "min_years": null,
    "source": "oracle_hcm",
    "first_seen": "2026-12-24"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Data Systems Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354930",
+   "posted": "2026-12-21",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Systems Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/355409",
+   "posted": "2026-12-24",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-25"
   },
   {
    "company": "Oracle (OCI)",

@@ -2,13 +2,15 @@
  "summary": {
   "run_date": "2026-12-25",
   "companies": 126,
-  "jobs": 530,
-  "new": 14,
-  "ok": 84,
+  "jobs": 518,
+  "new": 16,
+  "ok": 82,
   "errors": [
    "Cerebras Systems",
    "Guidewire",
-   "JPMorgan Chase"
+   "JPMorgan Chase",
+   "Morgan Stanley",
+   "PayPal"
   ],
   "empty": [
    "Atlassian",
@@ -179,7 +181,7 @@
   "Oracle (OCI)": {
    "status": "ok",
    "fetched": 99,
-   "kept": 51
+   "kept": 52
   },
   "PhonePe (Walmart)": {
    "status": "ok",
@@ -216,9 +218,8 @@
    "kept": 0
   },
   "PayPal": {
-   "status": "ok",
-   "fetched": 27,
-   "kept": 12
+   "status": "error",
+   "error": "HTTPError: HTTP Error 405: Not Allowed"
   },
   "Capital One": {
    "status": "ok",
@@ -246,7 +247,7 @@
   },
   "Synopsys": {
    "status": "ok",
-   "fetched": 18,
+   "fetched": 19,
    "kept": 2
   },
   "Groww": {
@@ -264,9 +265,8 @@
    "note": "Oracle HCM host behind jobs.akamai.com not found"
   },
   "Morgan Stanley": {
-   "status": "ok",
-   "fetched": 6,
-   "kept": 0
+   "status": "error",
+   "error": "HTTPError: HTTP Error 405: Not Allowed"
   },
   "Mastercard": {
    "status": "manual",
@@ -284,8 +284,8 @@
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 213,
-   "kept": 99
+   "fetched": 211,
+   "kept": 98
   },
   "Rubrik": {
    "status": "ok",
@@ -497,7 +497,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "fetched": 308,
+   "fetched": 314,
    "kept": 1
   },
   "Netskope": {
@@ -566,7 +566,7 @@
   },
   "Workday": {
    "status": "ok",
-   "fetched": 1,
+   "fetched": 3,
    "kept": 0
   },
   "Nvidia": {
