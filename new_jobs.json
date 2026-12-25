@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-24",
+  "run_date": "2026-12-25",
   "companies": 126,
-  "jobs": 536,
-  "new": 31,
+  "jobs": 530,
+  "new": 14,
   "ok": 84,
   "errors": [
    "Cerebras Systems",
@@ -54,54 +54,24 @@
  },
  "new": [
   {
-   "company": "Google",
-   "title": "Software Engineer Knowledge Catalog Data Products",
-   "location": "Bengaluru, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/118668749489218246-software-engineer-knowledge-catalog-data-products",
+   "company": "Apple",
+   "title": "Site Reliability Engineer",
+   "location": "Site Reliability Engineer Site Reliability Engineer Software and Services 24 Dec 2026 Location Bengaluru Actions <div data-core-accordion-content=\"",
+   "url": "https://jobs.apple.com/en-in/details/200701540-0321/site-reliability-engineer?team=SFTWR",
    "posted": "",
    "min_years": null,
-   "source": "google_html",
-   "first_seen": "2026-12-23"
+   "source": "html",
+   "first_seen": "2026-12-25"
   },
   {
-   "company": "Google",
-   "title": "Api Management Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/137868421533442758-api-management-engineer",
+   "company": "Apple",
+   "title": "Site Reliability Engineer",
+   "location": "Site Reliability Engineer Site Reliability Engineer Software and Services 24 Dec 2026 Location Bengaluru Actions <div data-core-accordion-content=\"",
+   "url": "https://jobs.apple.com/en-in/details/200701539-0321/site-reliability-engineer?team=SFTWR",
    "posted": "",
    "min_years": null,
-   "source": "google_html",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Google",
-   "title": "Data And Ai Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer",
-   "posted": "",
-   "min_years": null,
-   "source": "google_html",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "MongoDB",
-   "title": "Associate Technical Services Engineer, Cloud",
-   "location": "Bengaluru",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
-   "posted": "2026-12-23",
-   "min_years": 3,
-   "source": "greenhouse",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "JFrog",
-   "title": "PlatformOps Engineer",
-   "location": "Bangalore",
-   "url": "https://join.jfrog.com/job/?job=8509030&gh_jid=8509030",
-   "posted": "2026-12-22",
-   "min_years": null,
-   "source": "greenhouse",
-   "first_seen": "2026-12-23"
+   "source": "html",
+   "first_seen": "2026-12-25"
   },
   {
    "company": "Oracle (OCI)",
@@ -125,16 +95,6 @@
   },
   {
    "company": "Oracle (OCI)",
-   "title": "Data Systems Software Engineer 2",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354754",
-   "posted": "2026-12-18",
-   "min_years": 4,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Oracle (OCI)",
    "title": "Senior Platform Software Engineer",
    "location": "BENGALURU, KARNATAKA, India",
    "url": "https://careers.oracle.com/en/sites/jobsearch/job/353422",
@@ -154,26 +114,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "company": "PayPal",
-   "title": "Sr Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923957879?domain=paypal.com",
-   "posted": "2026-12-23",
-   "min_years": null,
-   "source": "eightfold",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "PayPal",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274924248126?domain=paypal.com",
-   "posted": "2026-12-23",
-   "min_years": null,
-   "source": "eightfold",
-   "first_seen": "2026-12-23"
-  },
-  {
    "company": "Couchbase",
    "title": "Full Stack Web Developer",
    "location": "Bangalore, India",
@@ -188,26 +128,6 @@
    "title": "Salesforce Developer Hyderabad, India + 1 additional location Category: Information Technology Posted: 10/22/2026 Job ID: 16609",
    "location": "Bengaluru (from page filter)",
    "url": "https://careers.synopsys.com/job/hyderabad/salesforce-developer/44408/94055936032",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Layout Design, Sr Engineer ( Standard Cell ) Bengaluru, India Category: Engineering Posted: 12/22/2026 Job ID: 20518",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://careers.synopsys.com/job/bengaluru/layout-design-sr-engineer-standard-cell/44408/104956741776",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "NetApp",
-   "title": "Supportability Engineer",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://careers.netapp.com/job/schiphol-rijk/supportability-engineer/27600/105007555424",
    "posted": "",
    "min_years": null,
    "source": "html",
@@ -244,121 +164,31 @@
    "first_seen": "2026-12-24"
   },
   {
-   "company": "GitLab",
-   "title": "Software Engineer, Delivery : Release",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
-   "posted": "2026-12-23",
-   "min_years": null,
-   "source": "greenhouse",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Senior Salesforce Developer- SMTS",
-   "location": "2 Locations",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Walmart Global Tech",
-   "title": "Senior, Software Engineer",
-   "location": "IN KA BANGALORE Home Office PTPP1",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2655406",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Walmart Global Tech",
-   "title": "Software Engineer III",
-   "location": "IN KA BANGALORE Home Office Building 11",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III_R-2744072",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-23"
-  },
-  {
    "company": "Walmart Global Tech",
    "title": "SENIOR, SOFTWARE ENGINEER",
    "location": "IN KA BANGALORE Home Office Building 11",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/SENIOR--SOFTWARE-ENGINEER_R-2734010-1",
-   "posted": "Posted Tod",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Senior AI CAD Tool Development Engineer",
-   "location": "India, Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-AI-CAD-Tool-Development-Engineer_JR2032216-1",
    "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-24"
   },
   {
    "company": "CrowdStrike",
    "title": "Infrastructure Engineer, TechOps CICD (Hybrid, IND)",
    "location": "India - Bangalore",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Infrastructure-Engineer--TechOps-CICD_R29461",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-24"
-  },
-  {
-   "company": "eBay",
-   "title": "Physical Security Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Physical-Security-Engineer_R0077741",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Q2 Holdings",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Bangalore-India/Senior-Software-Engineer_REQ-13257",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Intel",
-   "title": "Service Now Enterprise Application Development Engineer",
-   "location": "2 Locations",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Service-Now-Enterprise-Application-Development-Engineer_JR0290378",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "Intel",
-   "title": "Infrastructure Devops Platform Engineer",
-   "location": "India, Bangalore",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Infrastructure-Devops-Platform-Engineer_JR0290379",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-23"
   },
   {
    "company": "Intel",
    "title": "CPU Circuit Engineer",
    "location": "India, Bangalore",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/CPU-Circuit-Engineer_JR0290337",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-24"

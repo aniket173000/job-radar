@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-24",
+  "run_date": "2026-12-25",
   "companies": 126,
-  "jobs": 536,
-  "new": 31,
+  "jobs": 530,
+  "new": 14,
   "ok": 84,
   "errors": [
    "Cerebras Systems",
@@ -56,7 +56,7 @@
   "Google": {
    "status": "ok",
    "fetched": 100,
-   "kept": 41
+   "kept": 40
   },
   "Airbnb": {
    "status": "ok",
@@ -86,7 +86,7 @@
   },
   "MongoDB": {
    "status": "ok",
-   "fetched": 443,
+   "fetched": 441,
    "kept": 3
   },
   "Elastic": {
@@ -96,7 +96,7 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "fetched": 543,
+   "fetched": 542,
    "kept": 0
   },
   "Intuit": {
@@ -114,12 +114,12 @@
   },
   "Pure Storage": {
    "status": "ok",
-   "fetched": 455,
+   "fetched": 454,
    "kept": 16
   },
   "Okta": {
    "status": "ok",
-   "fetched": 318,
+   "fetched": 314,
    "kept": 8
   },
   "Booking Holdings": {
@@ -155,11 +155,11 @@
   "Apple": {
    "status": "ok",
    "fetched": 62,
-   "kept": 11
+   "kept": 12
   },
   "Snowflake": {
    "status": "ok",
-   "fetched": 398,
+   "fetched": 399,
    "kept": 1
   },
   "Uber": {
@@ -179,7 +179,7 @@
   "Oracle (OCI)": {
    "status": "ok",
    "fetched": 99,
-   "kept": 52
+   "kept": 51
   },
   "PhonePe (Walmart)": {
    "status": "ok",
@@ -217,12 +217,12 @@
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 28,
-   "kept": 13
+   "fetched": 27,
+   "kept": 12
   },
   "Capital One": {
    "status": "ok",
-   "fetched": 10,
+   "fetched": 8,
    "kept": 0
   },
   "Couchbase": {
@@ -256,8 +256,8 @@
   },
   "NetApp": {
    "status": "ok",
-   "fetched": 18,
-   "kept": 5
+   "fetched": 17,
+   "kept": 4
   },
   "Akamai": {
    "status": "manual",
@@ -367,8 +367,8 @@
   },
   "Target": {
    "status": "ok",
-   "fetched": 60,
-   "kept": 7
+   "fetched": 61,
+   "kept": 6
   },
   "Meesho": {
    "status": "ok",
@@ -390,12 +390,12 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 724,
+   "fetched": 721,
    "kept": 0
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 721,
+   "fetched": 719,
    "kept": 4
   },
   "Rippling": {
@@ -492,7 +492,7 @@
   },
   "GitLab": {
    "status": "ok",
-   "fetched": 244,
+   "fetched": 246,
    "kept": 3
   },
   "Samsara": {
@@ -522,7 +522,7 @@
   },
   "Harness": {
    "status": "ok",
-   "fetched": 59,
+   "fetched": 60,
    "kept": 0
   },
   "Celonis": {
@@ -551,7 +551,7 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 22,
+   "fetched": 21,
    "kept": 2
   },
   "Adobe": {
@@ -562,7 +562,7 @@
   "Walmart Global Tech": {
    "status": "ok",
    "fetched": 100,
-   "kept": 14
+   "kept": 12
   },
   "Workday": {
    "status": "ok",
@@ -636,7 +636,7 @@
   },
   "LSEG": {
    "status": "ok",
-   "fetched": 97,
+   "fetched": 96,
    "kept": 9
   },
   "Postman": {

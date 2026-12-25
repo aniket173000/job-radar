@@ -1,6 +1,6 @@
 {
  "summary": {
-  "run_date": "2026-12-24",
+  "run_date": "2026-12-25",
   "companies": 213,
   "jobs": 39,
   "new": 2,
@@ -236,7 +236,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 721,
+   "fetched": 719,
    "kept": 0
   },
   "DevRev": {
@@ -462,12 +462,12 @@
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 70,
+   "fetched": 68,
    "kept": 0
   },
   "Nium": {
    "status": "ok",
-   "fetched": 39,
+   "fetched": 40,
    "kept": 0
   },
   "Observe.AI": {
@@ -482,7 +482,7 @@
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 30,
+   "fetched": 28,
    "kept": 0
   },
   "Paytm (One97)": {
@@ -536,7 +536,7 @@
   },
   "slice": {
    "status": "ok",
-   "fetched": 46,
+   "fetched": 47,
    "kept": 0
   },
   "SpotDraft": {
@@ -556,7 +556,7 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 724,
+   "fetched": 721,
    "kept": 0
   },
   "Swiggy": {
@@ -566,7 +566,7 @@
   },
   "Target": {
    "status": "ok",
-   "fetched": 60,
+   "fetched": 61,
    "kept": 1
   },
   "Tide": {
@@ -591,7 +591,7 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 34,
+   "fetched": 33,
    "kept": 0
   },
   "Uniphore": {
@@ -1054,7 +1054,7 @@
   },
   "Amadeus": {
    "status": "ok",
-   "fetched": 12,
+   "fetched": 8,
    "kept": 2
   },
   "Autodesk": {
@@ -1069,12 +1069,12 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 57,
+   "fetched": 56,
    "kept": 0
   },
   "Visa": {
    "status": "ok",
-   "fetched": 85,
+   "fetched": 84,
    "kept": 2
   },
   "Walmart Global Tech": {
