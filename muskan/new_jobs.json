@@ -1,13 +1,15 @@
 {
  "summary": {
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "companies": 213,
-  "jobs": 39,
-  "new": 2,
-  "ok": 94,
+  "jobs": 37,
+  "new": 0,
+  "ok": 92,
   "errors": [
+   "Adobe",
    "AiDash",
    "Atomicwork",
+   "Autodesk",
    "CleverTap",
    "Innovaccer",
    "Interview Kickstart",
@@ -15,12 +17,12 @@
    "Myntra",
    "Plivo",
    "Uniphore",
-   "Upstox"
+   "Upstox",
+   "Visa"
   ],
   "empty": [
    "Aspora",
    "Atlassian",
-   "Autodesk",
    "Epifi / Fi Money"
   ],
   "manual_chrome": [
@@ -131,26 +133,5 @@
    "tmrw house of brands"
   ]
  },
- "new": [
-  {
-   "company": "Headout",
-   "title": "Product Analyst",
-   "location": "Bengaluru / Remote Bengaluru",
-   "url": "https://jobs.ashbyhq.com/headout/12182874-e512-405c-8851-13931a5b4c69",
-   "posted": "2026-12-24",
-   "min_years": null,
-   "source": "ashby",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Rubrik",
-   "title": "Product Management Intern",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-   "posted": "2026-12-24",
-   "min_years": null,
-   "source": "greenhouse",
-   "first_seen": "2026-12-24"
-  }
- ]
+ "new": []
 }

@@ -1,13 +1,15 @@
 {
  "summary": {
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "companies": 213,
-  "jobs": 39,
-  "new": 2,
-  "ok": 94,
+  "jobs": 37,
+  "new": 0,
+  "ok": 92,
   "errors": [
+   "Adobe",
    "AiDash",
    "Atomicwork",
+   "Autodesk",
    "CleverTap",
    "Innovaccer",
    "Interview Kickstart",
@@ -15,12 +17,12 @@
    "Myntra",
    "Plivo",
    "Uniphore",
-   "Upstox"
+   "Upstox",
+   "Visa"
   ],
   "empty": [
    "Aspora",
    "Atlassian",
-   "Autodesk",
    "Epifi / Fi Money"
   ],
   "manual_chrome": [
@@ -187,7 +189,7 @@
   },
   "Bluevine India": {
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "kept": 0
   },
   "Bolna AI": {
@@ -256,7 +258,7 @@
   },
   "Drivetrain": {
    "status": "ok",
-   "fetched": 37,
+   "fetched": 32,
    "kept": 3
   },
   "Ema": {
@@ -462,7 +464,7 @@
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 68,
+   "fetched": 69,
    "kept": 0
   },
   "Nium": {
@@ -561,7 +563,7 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 123,
+   "fetched": 120,
    "kept": 0
   },
   "Target": {
@@ -1048,9 +1050,8 @@
    "note": "SenseHQ portal"
   },
   "Adobe": {
-   "status": "ok",
-   "fetched": 57,
-   "kept": 0
+   "status": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "Amadeus": {
    "status": "ok",
@@ -1058,9 +1059,8 @@
    "kept": 2
   },
   "Autodesk": {
-   "status": "empty",
-   "fetched": 0,
-   "kept": 0
+   "status": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "Postman": {
    "status": "ok",
@@ -1073,9 +1073,8 @@
    "kept": 0
   },
   "Visa": {
-   "status": "ok",
-   "fetched": 84,
-   "kept": 2
+   "status": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "Walmart Global Tech": {
    "status": "ok",

@@ -1,21 +1,32 @@
 {
  "summary": {
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "companies": 126,
-  "jobs": 518,
-  "new": 16,
-  "ok": 82,
+  "jobs": 389,
+  "new": 4,
+  "ok": 71,
   "errors": [
+   "Adobe",
+   "Autodesk",
+   "Broadcom (VMware)",
+   "Cadence",
    "Cerebras Systems",
+   "CrowdStrike",
+   "Equinix",
    "Guidewire",
+   "Intel",
    "JPMorgan Chase",
-   "Morgan Stanley",
-   "PayPal"
+   "LSEG",
+   "Nasdaq Inc",
+   "Nvidia",
+   "Q2 Holdings",
+   "Visa",
+   "Workday",
+   "Zoom",
+   "eBay"
   ],
   "empty": [
-   "Atlassian",
-   "Autodesk",
-   "Zoom"
+   "Atlassian"
   ],
   "manual_chrome": [
    "AMD",
@@ -77,26 +88,6 @@
   },
   {
    "company": "Oracle (OCI)",
-   "title": "Software Developer 4",
-   "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354696",
-   "posted": "2026-12-17",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Platform Software Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354349",
-   "posted": "2026-12-16",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Oracle (OCI)",
    "title": "Senior Data Systems Software Engineer",
    "location": "BENGALURU, KARNATAKA, India",
    "url": "https://careers.oracle.com/en/sites/jobsearch/job/354930",
@@ -114,106 +105,6 @@
    "min_years": null,
    "source": "oracle_hcm",
    "first_seen": "2026-12-25"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Platform Software Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353422",
-   "posted": "2026-12-24",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "PhonePe (Walmart)",
-   "title": "Software Engineer - Backend (5-7) YOE, Core",
-   "location": "Bengaluru, in",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009154",
-   "posted": "2026-12-24",
-   "min_years": null,
-   "source": "smartrecruiters",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Couchbase",
-   "title": "Full Stack Web Developer",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4738379006",
-   "posted": "2026-12-24",
-   "min_years": 3,
-   "source": "greenhouse",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Salesforce Developer Hyderabad, India + 1 additional location Category: Information Technology Posted: 10/22/2026 Job ID: 16609",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://careers.synopsys.com/job/hyderabad/salesforce-developer/44408/94055936032",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Development Engineer II, Featured Merchant Algorithm",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm",
-   "posted": "December 2",
-   "min_years": 2,
-   "source": "amazon",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Goldman Sachs",
-   "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://higher.gs.com/roles/192019",
-   "posted": "2026-12-24",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Databricks",
-   "title": "Workday Integration Developer",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
-   "posted": "2026-12-24",
-   "min_years": 4,
-   "source": "greenhouse",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Walmart Global Tech",
-   "title": "SENIOR, SOFTWARE ENGINEER",
-   "location": "IN KA BANGALORE Home Office Building 11",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/SENIOR--SOFTWARE-ENGINEER_R-2734010-1",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "CrowdStrike",
-   "title": "Infrastructure Engineer, TechOps CICD (Hybrid, IND)",
-   "location": "India - Bangalore",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Infrastructure-Engineer--TechOps-CICD_R29461",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "company": "Intel",
-   "title": "CPU Circuit Engineer",
-   "location": "India, Bangalore",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/CPU-Circuit-Engineer_JR0290337",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-24"
   }
  ]
 }
