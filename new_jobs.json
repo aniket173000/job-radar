@@ -2,31 +2,18 @@
  "summary": {
   "run_date": "2026-12-26",
   "companies": 126,
-  "jobs": 389,
+  "jobs": 529,
   "new": 4,
-  "ok": 71,
+  "ok": 84,
   "errors": [
-   "Adobe",
-   "Autodesk",
-   "Broadcom (VMware)",
-   "Cadence",
    "Cerebras Systems",
-   "CrowdStrike",
-   "Equinix",
    "Guidewire",
-   "Intel",
-   "JPMorgan Chase",
-   "LSEG",
-   "Nasdaq Inc",
-   "Nvidia",
-   "Q2 Holdings",
-   "Visa",
-   "Workday",
-   "Zoom",
-   "eBay"
+   "JPMorgan Chase"
   ],
   "empty": [
-   "Atlassian"
+   "Atlassian",
+   "Autodesk",
+   "Zoom"
   ],
   "manual_chrome": [
    "AMD",

@@ -2,31 +2,18 @@
  "summary": {
   "run_date": "2026-12-26",
   "companies": 126,
-  "jobs": 389,
+  "jobs": 529,
   "new": 4,
-  "ok": 71,
+  "ok": 84,
   "errors": [
-   "Adobe",
-   "Autodesk",
-   "Broadcom (VMware)",
-   "Cadence",
    "Cerebras Systems",
-   "CrowdStrike",
-   "Equinix",
    "Guidewire",
-   "Intel",
-   "JPMorgan Chase",
-   "LSEG",
-   "Nasdaq Inc",
-   "Nvidia",
-   "Q2 Holdings",
-   "Visa",
-   "Workday",
-   "Zoom",
-   "eBay"
+   "JPMorgan Chase"
   ],
   "empty": [
-   "Atlassian"
+   "Atlassian",
+   "Autodesk",
+   "Zoom"
   ],
   "manual_chrome": [
    "AMD",
@@ -132,7 +119,7 @@
   },
   "Okta": {
    "status": "ok",
-   "fetched": 314,
+   "fetched": 313,
    "kept": 8
   },
   "Booking Holdings": {
@@ -225,7 +212,7 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 120,
+   "fetched": 121,
    "kept": 0
   },
   "PayPal": {
@@ -269,7 +256,7 @@
   },
   "NetApp": {
    "status": "ok",
-   "fetched": 17,
+   "fetched": 18,
    "kept": 4
   },
   "Akamai": {
@@ -297,8 +284,8 @@
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 210,
-   "kept": 98
+   "fetched": 209,
+   "kept": 97
   },
   "Rubrik": {
    "status": "ok",
@@ -398,7 +385,7 @@
   },
   "Adyen": {
    "status": "ok",
-   "fetched": 194,
+   "fetched": 193,
    "kept": 0
   },
   "Stripe": {
@@ -417,7 +404,7 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 736,
+   "fetched": 737,
    "kept": 0
   },
   "Glean": {
@@ -510,12 +497,12 @@
   },
   "Samsara": {
    "status": "ok",
-   "fetched": 311,
+   "fetched": 313,
    "kept": 1
   },
   "Netskope": {
    "status": "ok",
-   "fetched": 132,
+   "fetched": 131,
    "kept": 0
   },
   "Navan": {
@@ -525,7 +512,7 @@
   },
   "Toast": {
    "status": "ok",
-   "fetched": 307,
+   "fetched": 306,
    "kept": 0
   },
   "Kong": {
@@ -568,8 +555,9 @@
    "kept": 2
   },
   "Adobe": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 27,
+   "kept": 2
   },
   "Walmart Global Tech": {
    "status": "ok",
@@ -577,48 +565,59 @@
    "kept": 12
   },
   "Workday": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 3,
+   "kept": 0
   },
   "Nvidia": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 100,
+   "kept": 44
   },
   "CrowdStrike": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 10,
+   "kept": 3
   },
   "eBay": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 53,
+   "kept": 35
   },
   "Visa": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 44,
+   "kept": 19
   },
   "Zoom": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
   },
   "Autodesk": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
   },
   "Broadcom (VMware)": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 13,
+   "kept": 1
   },
   "Cadence": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 100,
+   "kept": 2
   },
   "Nasdaq Inc": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1
   },
   "Q2 Holdings": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 17,
+   "kept": 8
   },
   "Informatica": {
    "status": "ok",
@@ -626,16 +625,19 @@
    "kept": 1
   },
   "Intel": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 36,
+   "kept": 17
   },
   "Equinix": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 10,
+   "kept": 0
   },
   "LSEG": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 96,
+   "kept": 9
   },
   "Postman": {
    "status": "ok",

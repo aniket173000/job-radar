@@ -2,14 +2,12 @@
  "summary": {
   "run_date": "2026-12-26",
   "companies": 213,
-  "jobs": 37,
+  "jobs": 38,
   "new": 0,
-  "ok": 92,
+  "ok": 94,
   "errors": [
-   "Adobe",
    "AiDash",
    "Atomicwork",
-   "Autodesk",
    "CleverTap",
    "Innovaccer",
    "Interview Kickstart",
@@ -17,12 +15,12 @@
    "Myntra",
    "Plivo",
    "Uniphore",
-   "Upstox",
-   "Visa"
+   "Upstox"
   ],
   "empty": [
    "Aspora",
    "Atlassian",
+   "Autodesk",
    "Epifi / Fi Money"
   ],
   "manual_chrome": [

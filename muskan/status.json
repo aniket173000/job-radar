@@ -2,14 +2,12 @@
  "summary": {
   "run_date": "2026-12-26",
   "companies": 213,
-  "jobs": 37,
+  "jobs": 38,
   "new": 0,
-  "ok": 92,
+  "ok": 94,
   "errors": [
-   "Adobe",
    "AiDash",
    "Atomicwork",
-   "Autodesk",
    "CleverTap",
    "Innovaccer",
    "Interview Kickstart",
@@ -17,12 +15,12 @@
    "Myntra",
    "Plivo",
    "Uniphore",
-   "Upstox",
-   "Visa"
+   "Upstox"
   ],
   "empty": [
    "Aspora",
    "Atlassian",
+   "Autodesk",
    "Epifi / Fi Money"
   ],
   "manual_chrome": [
@@ -348,8 +346,8 @@
   },
   "Headout": {
    "status": "ok",
-   "fetched": 16,
-   "kept": 1
+   "fetched": 15,
+   "kept": 0
   },
   "Hevo Data": {
    "status": "ok",
@@ -563,7 +561,7 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 120,
+   "fetched": 121,
    "kept": 0
   },
   "Target": {
@@ -1050,8 +1048,9 @@
    "note": "SenseHQ portal"
   },
   "Adobe": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 57,
+   "kept": 0
   },
   "Amadeus": {
    "status": "ok",
@@ -1059,8 +1058,9 @@
    "kept": 2
   },
   "Autodesk": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0
   },
   "Postman": {
    "status": "ok",
@@ -1073,8 +1073,9 @@
    "kept": 0
   },
   "Visa": {
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "fetched": 84,
+   "kept": 2
   },
   "Walmart Global Tech": {
    "status": "ok",
