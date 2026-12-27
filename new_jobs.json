@@ -2,12 +2,13 @@
  "summary": {
   "run_date": "2026-12-27",
   "companies": 126,
-  "jobs": 532,
-  "new": 0,
-  "ok": 85,
+  "jobs": 527,
+  "new": 1,
+  "ok": 84,
   "errors": [
    "Cerebras Systems",
-   "Guidewire"
+   "Guidewire",
+   "JPMorgan Chase"
   ],
   "empty": [
    "Atlassian",
@@ -51,5 +52,16 @@
    "Zerodha"
   ]
  },
- "new": []
+ "new": [
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff, Kernel",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210171",
+   "posted": "2026-12-27",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-27"
+  }
+ ]
 }
