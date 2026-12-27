@@ -1,14 +1,13 @@
 {
  "summary": {
-  "run_date": "2026-12-26",
+  "run_date": "2026-12-27",
   "companies": 126,
-  "jobs": 529,
-  "new": 4,
-  "ok": 84,
+  "jobs": 532,
+  "new": 0,
+  "ok": 85,
   "errors": [
    "Cerebras Systems",
-   "Guidewire",
-   "JPMorgan Chase"
+   "Guidewire"
   ],
   "empty": [
    "Atlassian",
@@ -96,7 +95,7 @@
   },
   "Cloudflare": {
    "status": "ok",
-   "fetched": 542,
+   "fetched": 541,
    "kept": 0
   },
   "Intuit": {
@@ -132,7 +131,7 @@
   },
   "JFrog": {
    "status": "ok",
-   "fetched": 85,
+   "fetched": 86,
    "kept": 3
   },
   "AMD": {
@@ -302,8 +301,9 @@
    "note": "JS-only, ATS unknown"
   },
   "JPMorgan Chase": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+   "status": "ok",
+   "fetched": 65,
+   "kept": 5
   },
   "Guidewire": {
    "status": "error",
@@ -395,8 +395,8 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 719,
-   "kept": 4
+   "fetched": 717,
+   "kept": 3
   },
   "Rippling": {
    "status": "manual",
@@ -404,7 +404,7 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 737,
+   "fetched": 738,
    "kept": 0
   },
   "Glean": {
@@ -497,7 +497,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "fetched": 313,
+   "fetched": 324,
    "kept": 1
   },
   "Netskope": {
@@ -512,7 +512,7 @@
   },
   "Toast": {
    "status": "ok",
-   "fetched": 306,
+   "fetched": 307,
    "kept": 0
   },
   "Kong": {
@@ -551,8 +551,8 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 21,
-   "kept": 2
+   "fetched": 20,
+   "kept": 1
   },
   "Adobe": {
    "status": "ok",
@@ -621,8 +621,8 @@
   },
   "Informatica": {
    "status": "ok",
-   "fetched": 4,
-   "kept": 1
+   "fetched": 3,
+   "kept": 0
   },
   "Intel": {
    "status": "ok",

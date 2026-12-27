@@ -1,14 +1,13 @@
 {
  "summary": {
-  "run_date": "2026-12-26",
+  "run_date": "2026-12-27",
   "companies": 126,
-  "jobs": 529,
-  "new": 4,
-  "ok": 84,
+  "jobs": 532,
+  "new": 0,
+  "ok": 85,
   "errors": [
    "Cerebras Systems",
-   "Guidewire",
-   "JPMorgan Chase"
+   "Guidewire"
   ],
   "empty": [
    "Atlassian",
@@ -52,46 +51,5 @@
    "Zerodha"
   ]
  },
- "new": [
-  {
-   "company": "Apple",
-   "title": "Site Reliability Engineer",
-   "location": "Site Reliability Engineer Site Reliability Engineer Software and Services 24 Dec 2026 Location Bengaluru Actions <div data-core-accordion-content=\"",
-   "url": "https://jobs.apple.com/en-in/details/200701540-0321/site-reliability-engineer?team=SFTWR",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "company": "Apple",
-   "title": "Site Reliability Engineer",
-   "location": "Site Reliability Engineer Site Reliability Engineer Software and Services 24 Dec 2026 Location Bengaluru Actions <div data-core-accordion-content=\"",
-   "url": "https://jobs.apple.com/en-in/details/200701539-0321/site-reliability-engineer?team=SFTWR",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Data Systems Software Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354930",
-   "posted": "2026-12-21",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Systems Software Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/355409",
-   "posted": "2026-12-24",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-25"
-  }
- ]
+ "new": []
 }

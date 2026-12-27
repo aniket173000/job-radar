@@ -1,17 +1,16 @@
 {
  "summary": {
-  "run_date": "2026-12-26",
+  "run_date": "2026-12-27",
   "companies": 213,
-  "jobs": 38,
+  "jobs": 40,
   "new": 0,
-  "ok": 94,
+  "ok": 95,
   "errors": [
    "AiDash",
    "Atomicwork",
    "CleverTap",
    "Innovaccer",
    "Interview Kickstart",
-   "JPMorgan Chase",
    "Myntra",
    "Plivo",
    "Uniphore",
@@ -236,7 +235,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 719,
+   "fetched": 717,
    "kept": 0
   },
   "DevRev": {
@@ -398,8 +397,9 @@
    "kept": 4
   },
   "JPMorgan Chase": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+   "status": "ok",
+   "fetched": 100,
+   "kept": 2
   },
   "Karya": {
    "status": "ok",
@@ -477,7 +477,7 @@
   },
   "OneTrust": {
    "status": "ok",
-   "fetched": 117,
+   "fetched": 114,
    "kept": 0
   },
   "PayPal": {
@@ -1049,7 +1049,7 @@
   },
   "Adobe": {
    "status": "ok",
-   "fetched": 57,
+   "fetched": 56,
    "kept": 0
   },
   "Amadeus": {
@@ -1069,7 +1069,7 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 56,
+   "fetched": 55,
    "kept": 0
   },
   "Visa": {
