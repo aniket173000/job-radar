@@ -1,17 +1,17 @@
 {
  "summary": {
-  "run_date": "2026-12-27",
+  "run_date": "2026-12-28",
   "companies": 213,
-  "jobs": 38,
+  "jobs": 40,
   "new": 0,
   "ok": 94,
   "errors": [
    "AiDash",
    "Atomicwork",
    "CleverTap",
+   "Enterpret",
    "Innovaccer",
    "Interview Kickstart",
-   "JPMorgan Chase",
    "Myntra",
    "Plivo",
    "Uniphore",

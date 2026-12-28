@@ -1,14 +1,13 @@
 {
  "summary": {
-  "run_date": "2026-12-27",
+  "run_date": "2026-12-28",
   "companies": 126,
-  "jobs": 527,
-  "new": 1,
-  "ok": 84,
+  "jobs": 529,
+  "new": 6,
+  "ok": 85,
   "errors": [
    "Cerebras Systems",
-   "Guidewire",
-   "JPMorgan Chase"
+   "Guidewire"
   ],
   "empty": [
    "Atlassian",
@@ -62,6 +61,56 @@
    "min_years": null,
    "source": "greenhouse",
    "first_seen": "2026-12-27"
+  },
+  {
+   "company": "JFrog",
+   "title": "Software Engineer (Java/Go)",
+   "location": "Bangalore",
+   "url": "https://join.jfrog.com/job/?job=8512731&gh_jid=8512731",
+   "posted": "2026-12-27",
+   "min_years": null,
+   "source": "greenhouse",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Application Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354690",
+   "posted": "2026-12-17",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Platform Software Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354202",
+   "posted": "2026-12-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "PayPal",
+   "title": "Sr Data Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274923957921?domain=paypal.com",
+   "posted": "2026-12-28",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "Visa",
+   "title": "Sr. Software Engineer (3+ years, Golang, Event Driven)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
+   "first_seen": "2026-12-28"
   }
  ]
 }

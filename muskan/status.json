@@ -1,17 +1,17 @@
 {
  "summary": {
-  "run_date": "2026-12-27",
+  "run_date": "2026-12-28",
   "companies": 213,
-  "jobs": 38,
+  "jobs": 40,
   "new": 0,
   "ok": 94,
   "errors": [
    "AiDash",
    "Atomicwork",
    "CleverTap",
+   "Enterpret",
    "Innovaccer",
    "Interview Kickstart",
-   "JPMorgan Chase",
    "Myntra",
    "Plivo",
    "Uniphore",
@@ -158,12 +158,12 @@
   },
   "apna": {
    "status": "ok",
-   "fetched": 78,
+   "fetched": 76,
    "kept": 1
   },
   "AppsForBharat": {
    "status": "ok",
-   "fetched": 30,
+   "fetched": 29,
    "kept": 0
   },
   "Aspora": {
@@ -187,7 +187,7 @@
   },
   "Bluevine India": {
    "status": "ok",
-   "fetched": 9,
+   "fetched": 8,
    "kept": 0
   },
   "Bolna AI": {
@@ -236,7 +236,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 716,
+   "fetched": 715,
    "kept": 0
   },
   "DevRev": {
@@ -270,9 +270,8 @@
    "kept": 0
   },
   "Enterpret": {
-   "status": "ok",
-   "fetched": 16,
-   "kept": 0
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "Epifi / Fi Money": {
    "status": "empty",
@@ -316,7 +315,7 @@
   },
   "Google": {
    "status": "ok",
-   "fetched": 64,
+   "fetched": 60,
    "kept": 2
   },
   "Grab": {
@@ -326,7 +325,7 @@
   },
   "Groww": {
    "status": "ok",
-   "fetched": 13,
+   "fetched": 11,
    "kept": 1
   },
   "Gushwork": {
@@ -356,7 +355,7 @@
   },
   "HighLevel": {
    "status": "ok",
-   "fetched": 79,
+   "fetched": 80,
    "kept": 0
   },
   "Infineon": {
@@ -384,7 +383,7 @@
   },
   "Jar": {
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "kept": 0
   },
   "Josys": {
@@ -398,8 +397,9 @@
    "kept": 4
   },
   "JPMorgan Chase": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+   "status": "ok",
+   "fetched": 100,
+   "kept": 2
   },
   "Karya": {
    "status": "ok",
@@ -423,12 +423,12 @@
   },
   "Lokal": {
    "status": "ok",
-   "fetched": 69,
+   "fetched": 68,
    "kept": 2
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 63,
+   "fetched": 62,
    "kept": 0
   },
   "Mindtickle": {
@@ -457,7 +457,7 @@
   },
   "Neuron7.ai": {
    "status": "ok",
-   "fetched": 19,
+   "fetched": 17,
    "kept": 0
   },
   "Nielsen / Gracenote": {
@@ -482,7 +482,7 @@
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 28,
+   "fetched": 29,
    "kept": 0
   },
   "Paytm (One97)": {
@@ -492,7 +492,7 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 186,
+   "fetched": 184,
    "kept": 1
   },
   "Plivo": {
@@ -516,12 +516,12 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 19,
+   "fetched": 21,
    "kept": 0
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 234,
+   "fetched": 233,
    "kept": 2
   },
   "Sarvam AI": {
@@ -556,12 +556,12 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 722,
+   "fetched": 721,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 121,
+   "fetched": 120,
    "kept": 0
   },
   "Target": {
@@ -571,7 +571,7 @@
   },
   "Tide": {
    "status": "ok",
-   "fetched": 81,
+   "fetched": 82,
    "kept": 0
   },
   "Truckbook": {
@@ -591,7 +591,7 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 32,
+   "fetched": 33,
    "kept": 0
   },
   "Uniphore": {
@@ -1054,7 +1054,7 @@
   },
   "Amadeus": {
    "status": "ok",
-   "fetched": 8,
+   "fetched": 7,
    "kept": 2
   },
   "Autodesk": {
@@ -1069,12 +1069,12 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 55,
+   "fetched": 53,
    "kept": 0
   },
   "Visa": {
    "status": "ok",
-   "fetched": 84,
+   "fetched": 86,
    "kept": 2
   },
   "Walmart Global Tech": {
