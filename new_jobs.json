@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-28",
   "companies": 126,
-  "jobs": 529,
-  "new": 6,
+  "jobs": 530,
+  "new": 14,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -53,6 +53,16 @@
  },
  "new": [
   {
+   "company": "Google",
+   "title": "Senior Systems Engineer Site Reliability Engineering",
+   "location": "Bengaluru, India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/116457030310339270-senior-systems-engineer-site-reliability-engineering",
+   "posted": "",
+   "min_years": null,
+   "source": "google_html",
+   "first_seen": "2026-12-28"
+  },
+  {
    "company": "Pure Storage",
    "title": "Member of Technical Staff, Kernel",
    "location": "Bangalore, India",
@@ -61,6 +71,26 @@
    "min_years": null,
    "source": "greenhouse",
    "first_seen": "2026-12-27"
+  },
+  {
+   "company": "JFrog",
+   "title": "Backend Engineer (Java)",
+   "location": "Bangalore",
+   "url": "https://join.jfrog.com/job/?job=8512733&gh_jid=8512733",
+   "posted": "2026-12-28",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "JFrog",
+   "title": "Full Stack Engineer",
+   "location": "Bangalore",
+   "url": "https://join.jfrog.com/job/?job=8512732&gh_jid=8512732",
+   "posted": "2026-12-28",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-28"
   },
   {
    "company": "JFrog",
@@ -84,6 +114,16 @@
   },
   {
    "company": "Oracle (OCI)",
+   "title": "Application Software Engineer 1",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354416",
+   "posted": "2026-12-28",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "Oracle (OCI)",
    "title": "Senior Platform Software Engineer",
    "location": "BENGALURU, KARNATAKA, India",
    "url": "https://careers.oracle.com/en/sites/jobsearch/job/354202",
@@ -94,12 +134,52 @@
   },
   {
    "company": "PayPal",
+   "title": "Senior Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274924240364?domain=paypal.com",
+   "posted": "2026-12-28",
+   "min_years": null,
+   "source": "eightfold",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "PayPal",
    "title": "Sr Data Engineer",
    "location": "Bangalore, Karnataka, India",
    "url": "https://paypal.eightfold.ai/careers/job/274923957921?domain=paypal.com",
    "posted": "2026-12-28",
    "min_years": null,
    "source": "eightfold",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III – Java Backend, Microservices & Payments",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819748",
+   "posted": "2026-12-28",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "Sarvam AI",
+   "title": "Full Stack Engineer, Kivi Bengaluru Full Time On-Site",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://www.sarvam.ai/careers/jobs/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "company": "eBay",
+   "title": "MTS2 - Platform Security",
+   "location": "Bengaluru, India",
+   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS2---Platform-Security_R0077831",
+   "posted": "Posted Tod",
+   "min_years": null,
+   "source": "workday",
    "first_seen": "2026-12-28"
   },
   {
