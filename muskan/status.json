@@ -1,15 +1,14 @@
 {
  "summary": {
-  "run_date": "2026-12-28",
+  "run_date": "2026-12-29",
   "companies": 213,
   "jobs": 40,
   "new": 0,
-  "ok": 94,
+  "ok": 95,
   "errors": [
    "AiDash",
    "Atomicwork",
    "CleverTap",
-   "Enterpret",
    "Innovaccer",
    "Interview Kickstart",
    "Myntra",
@@ -207,7 +206,7 @@
   },
   "Cashfree Payments": {
    "status": "ok",
-   "fetched": 41,
+   "fetched": 44,
    "kept": 0
   },
   "CleverTap": {
@@ -231,12 +230,12 @@
   },
   "CRED": {
    "status": "ok",
-   "fetched": 15,
+   "fetched": 12,
    "kept": 0
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 710,
+   "fetched": 696,
    "kept": 0
   },
   "DevRev": {
@@ -270,8 +269,9 @@
    "kept": 0
   },
   "Enterpret": {
-   "status": "error",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "status": "ok",
+   "fetched": 16,
+   "kept": 0
   },
   "Epifi / Fi Money": {
    "status": "empty",
@@ -300,12 +300,12 @@
   },
   "Glean": {
    "status": "ok",
-   "fetched": 111,
+   "fetched": 112,
    "kept": 0
   },
   "Glomopay": {
    "status": "ok",
-   "fetched": 12,
+   "fetched": 13,
    "kept": 1
   },
   "Goodera": {
@@ -340,7 +340,7 @@
   },
   "HackerRank": {
    "status": "ok",
-   "fetched": 31,
+   "fetched": 30,
    "kept": 0
   },
   "Headout": {
@@ -428,7 +428,7 @@
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 63,
+   "fetched": 62,
    "kept": 0
   },
   "Mindtickle": {
@@ -462,7 +462,7 @@
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 67,
+   "fetched": 66,
    "kept": 0
   },
   "Nium": {
@@ -492,7 +492,7 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 187,
+   "fetched": 186,
    "kept": 1
   },
   "Plivo": {
@@ -516,7 +516,7 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 24,
+   "fetched": 26,
    "kept": 0
   },
   "Rubrik": {
@@ -526,7 +526,7 @@
   },
   "Sarvam AI": {
    "status": "ok",
-   "fetched": 50,
+   "fetched": 47,
    "kept": 1
   },
   "Simpplr": {
@@ -546,7 +546,7 @@
   },
   "Sprinto": {
    "status": "ok",
-   "fetched": 29,
+   "fetched": 30,
    "kept": 0
   },
   "Stable Money": {
@@ -556,22 +556,22 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 722,
+   "fetched": 720,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 123,
+   "fetched": 118,
    "kept": 0
   },
   "Target": {
    "status": "ok",
-   "fetched": 61,
+   "fetched": 58,
    "kept": 1
   },
   "Tide": {
    "status": "ok",
-   "fetched": 80,
+   "fetched": 81,
    "kept": 0
   },
   "Truckbook": {
