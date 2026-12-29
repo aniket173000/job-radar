@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-29",
   "companies": 213,
-  "jobs": 40,
-  "new": 0,
+  "jobs": 41,
+  "new": 1,
   "ok": 95,
   "errors": [
    "AiDash",
@@ -130,5 +130,16 @@
    "tmrw house of brands"
   ]
  },
- "new": []
+ "new": [
+  {
+   "company": "Lokal",
+   "title": "Product Analyst - II",
+   "location": "Bengaluru, India",
+   "url": "https://apply.workable.com/j/CD0EE1FF64",
+   "posted": "2026-12-29",
+   "min_years": null,
+   "source": "workable",
+   "first_seen": "2026-12-29"
+  }
+ ]
 }

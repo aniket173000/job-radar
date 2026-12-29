@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-29",
   "companies": 126,
-  "jobs": 525,
-  "new": 16,
+  "jobs": 519,
+  "new": 14,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -71,16 +71,6 @@
    "min_years": null,
    "source": "oracle_hcm",
    "first_seen": "2026-12-29"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Application Software Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354690",
-   "posted": "2026-12-17",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-28"
   },
   {
    "company": "Oracle (OCI)",
@@ -161,16 +151,6 @@
    "min_years": null,
    "source": "html",
    "first_seen": "2026-12-28"
-  },
-  {
-   "company": "Salesforce",
-   "title": "MTS/SMTS/LMTS/ Software Engineer",
-   "location": "2 Locations",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413",
-   "posted": "Posted Tod",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-29"
   },
   {
    "company": "eBay",

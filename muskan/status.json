@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2026-12-29",
   "companies": 213,
-  "jobs": 40,
-  "new": 0,
+  "jobs": 41,
+  "new": 1,
   "ok": 95,
   "errors": [
    "AiDash",
@@ -143,7 +143,7 @@
   },
   "ACKO": {
    "status": "ok",
-   "fetched": 22,
+   "fetched": 23,
    "kept": 0
   },
   "AiDash": {
@@ -186,12 +186,12 @@
   },
   "Bluevine India": {
    "status": "ok",
-   "fetched": 8,
+   "fetched": 9,
    "kept": 0
   },
   "Bolna AI": {
    "status": "ok",
-   "fetched": 11,
+   "fetched": 12,
    "kept": 0
   },
   "Branch International": {
@@ -235,7 +235,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 696,
+   "fetched": 690,
    "kept": 0
   },
   "DevRev": {
@@ -245,7 +245,7 @@
   },
   "Diligent": {
    "status": "ok",
-   "fetched": 12,
+   "fetched": 8,
    "kept": 0
   },
   "Dozee": {
@@ -280,7 +280,7 @@
   },
   "Ethos Life": {
    "status": "ok",
-   "fetched": 77,
+   "fetched": 76,
    "kept": 0
   },
   "FamPay": {
@@ -315,7 +315,7 @@
   },
   "Google": {
    "status": "ok",
-   "fetched": 55,
+   "fetched": 57,
    "kept": 2
   },
   "Grab": {
@@ -393,7 +393,7 @@
   },
   "JoVE": {
    "status": "ok",
-   "fetched": 132,
+   "fetched": 126,
    "kept": 4
   },
   "JPMorgan Chase": {
@@ -423,8 +423,8 @@
   },
   "Lokal": {
    "status": "ok",
-   "fetched": 66,
-   "kept": 2
+   "fetched": 69,
+   "kept": 3
   },
   "Meesho": {
    "status": "ok",
@@ -462,12 +462,12 @@
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 66,
+   "fetched": 64,
    "kept": 0
   },
   "Nium": {
    "status": "ok",
-   "fetched": 41,
+   "fetched": 40,
    "kept": 0
   },
   "Observe.AI": {
@@ -487,7 +487,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 187,
+   "fetched": 188,
    "kept": 1
   },
   "PhonePe (Walmart)": {
@@ -516,12 +516,12 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 26,
+   "fetched": 25,
    "kept": 0
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 233,
+   "fetched": 232,
    "kept": 2
   },
   "Sarvam AI": {
@@ -536,7 +536,7 @@
   },
   "slice": {
    "status": "ok",
-   "fetched": 47,
+   "fetched": 46,
    "kept": 0
   },
   "SpotDraft": {
@@ -546,7 +546,7 @@
   },
   "Sprinto": {
    "status": "ok",
-   "fetched": 30,
+   "fetched": 31,
    "kept": 0
   },
   "Stable Money": {
@@ -561,7 +561,7 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 118,
+   "fetched": 119,
    "kept": 0
   },
   "Target": {
@@ -571,7 +571,7 @@
   },
   "Tide": {
    "status": "ok",
-   "fetched": 81,
+   "fetched": 80,
    "kept": 0
   },
   "Truckbook": {
@@ -581,7 +581,7 @@
   },
   "Truecaller": {
    "status": "ok",
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0
   },
   "Turing": {
@@ -1069,12 +1069,12 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 57,
+   "fetched": 58,
    "kept": 0
   },
   "Visa": {
    "status": "ok",
-   "fetched": 88,
+   "fetched": 87,
    "kept": 2
   },
   "Walmart Global Tech": {
