@@ -225,7 +225,7 @@
   },
   "Couchbase": {
    "status": "ok",
-   "fetched": 22,
+   "fetched": 23,
    "kept": 0
   },
   "CRED": {
@@ -235,7 +235,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 686,
+   "fetched": 683,
    "kept": 0
   },
   "DevRev": {
@@ -325,7 +325,7 @@
   },
   "Groww": {
    "status": "ok",
-   "fetched": 9,
+   "fetched": 10,
    "kept": 1
   },
   "Gushwork": {
@@ -383,7 +383,7 @@
   },
   "Jar": {
    "status": "ok",
-   "fetched": 8,
+   "fetched": 7,
    "kept": 0
   },
   "Josys": {
@@ -501,7 +501,7 @@
   },
   "Plum": {
    "status": "ok",
-   "fetched": 28,
+   "fetched": 33,
    "kept": 0
   },
   "Prodigal": {
@@ -516,17 +516,17 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 24,
+   "fetched": 18,
    "kept": 0
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 233,
+   "fetched": 234,
    "kept": 2
   },
   "Sarvam AI": {
    "status": "ok",
-   "fetched": 47,
+   "fetched": 48,
    "kept": 1
   },
   "Simpplr": {
@@ -561,7 +561,7 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 120,
+   "fetched": 119,
    "kept": 0
   },
   "Target": {
@@ -571,7 +571,7 @@
   },
   "Tide": {
    "status": "ok",
-   "fetched": 80,
+   "fetched": 76,
    "kept": 0
   },
   "Truckbook": {
@@ -581,12 +581,12 @@
   },
   "Truecaller": {
    "status": "ok",
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0
   },
   "Turing": {
    "status": "ok",
-   "fetched": 31,
+   "fetched": 30,
    "kept": 0
   },
   "Uber": {
@@ -609,12 +609,12 @@
   },
   "Wing Assistant": {
    "status": "ok",
-   "fetched": 450,
+   "fetched": 449,
    "kept": 2
   },
   "Zamp": {
    "status": "ok",
-   "fetched": 21,
+   "fetched": 23,
    "kept": 0
   },
   "Zeta": {
@@ -1064,12 +1064,12 @@
   },
   "Postman": {
    "status": "ok",
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 58,
+   "fetched": 59,
    "kept": 0
   },
   "Visa": {
