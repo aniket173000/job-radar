@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-29",
+  "run_date": "2026-12-30",
   "companies": 126,
-  "jobs": 519,
-  "new": 14,
+  "jobs": 518,
+  "new": 8,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -53,16 +53,6 @@
  },
  "new": [
   {
-   "company": "Google",
-   "title": "Senior Systems Engineer Site Reliability Engineering",
-   "location": "Bengaluru, India",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/116457030310339270-senior-systems-engineer-site-reliability-engineering",
-   "posted": "",
-   "min_years": null,
-   "source": "google_html",
-   "first_seen": "2026-12-28"
-  },
-  {
    "company": "Oracle (OCI)",
    "title": "Senior Platform Software Engineer",
    "location": "BENGALURU, KARNATAKA, India",
@@ -74,23 +64,33 @@
   },
   {
    "company": "Oracle (OCI)",
-   "title": "Application Software Engineer 1",
+   "title": "Senior Data Systems Software Engineer",
    "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354416",
-   "posted": "2026-12-28",
-   "min_years": null,
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/355434",
+   "posted": "2026-12-29",
+   "min_years": 4,
    "source": "oracle_hcm",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-30"
   },
   {
    "company": "Oracle (OCI)",
-   "title": "Senior Platform Software Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354202",
-   "posted": "2026-12-16",
+   "title": "Senior Software Engineer, Platform",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354805",
+   "posted": "2026-12-18",
    "min_years": null,
    "source": "oracle_hcm",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-30"
+  },
+  {
+   "company": "Zscaler",
+   "title": "Implementation Engineer, SecOps (Exposure Management)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
+   "posted": "2026-12-30",
+   "min_years": 3,
+   "source": "greenhouse",
+   "first_seen": "2026-12-30"
   },
   {
    "company": "Zscaler",
@@ -103,81 +103,21 @@
    "first_seen": "2026-12-29"
   },
   {
-   "company": "PayPal",
-   "title": "Sr Data Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923957921?domain=paypal.com",
-   "posted": "2026-12-28",
-   "min_years": null,
-   "source": "eightfold",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "company": "Groww",
-   "title": "Software Development Engineer - I Bengaluru-VTP, India",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://job-boards.eu.greenhouse.io/growwreferrals/jobs/4897928101",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Software Engineer III – Java Backend, Microservices & Payments",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819748",
-   "posted": "2026-12-28",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "company": "Razorpay",
-   "title": "Senior Software Development Engineer",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
-   "posted": "2026-12-29",
-   "min_years": null,
-   "source": "greenhouse",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "company": "Sarvam AI",
-   "title": "Full Stack Engineer, Kivi Bengaluru Full Time On-Site",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://www.sarvam.ai/careers/jobs/ea60e03a-dc05-4fe3-818e-f94f98404e19",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "company": "eBay",
-   "title": "MTS2 - Platform Security",
-   "location": "Bengaluru, India",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/MTS2---Platform-Security_R0077831",
-   "posted": "Posted Yes",
+   "company": "Salesforce",
+   "title": "Data Engineering SMTS",
+   "location": "2 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1",
+   "posted": "Posted Tod",
    "min_years": null,
    "source": "workday",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "company": "Visa",
-   "title": "Sr. Software Engineer (3+ years, Golang, Event Driven)",
-   "location": "IN - Bengaluru, India",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-30"
   },
   {
    "company": "Intel",
    "title": "AI Model Optimization Engineer",
    "location": "India, Bangalore",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-29"
@@ -187,7 +127,7 @@
    "title": "Software Engineer",
    "location": "IND-Bangalore-A, RMZ Infinity",
    "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-A-RMZ-Infinity/Software-Engineer_R0126100",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-29"

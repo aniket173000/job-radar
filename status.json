@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-29",
+  "run_date": "2026-12-30",
   "companies": 126,
-  "jobs": 519,
-  "new": 14,
+  "jobs": 518,
+  "new": 8,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -54,12 +54,12 @@
  "companies": {
   "Google": {
    "status": "ok",
-   "fetched": 96,
-   "kept": 37
+   "fetched": 93,
+   "kept": 36
   },
   "Airbnb": {
    "status": "ok",
-   "fetched": 198,
+   "fetched": 197,
    "kept": 0
   },
   "Atlassian": {
@@ -85,12 +85,12 @@
   },
   "MongoDB": {
    "status": "ok",
-   "fetched": 433,
+   "fetched": 431,
    "kept": 3
   },
   "Elastic": {
    "status": "ok",
-   "fetched": 298,
+   "fetched": 296,
    "kept": 0
   },
   "Cloudflare": {
@@ -113,7 +113,7 @@
   },
   "Pure Storage": {
    "status": "ok",
-   "fetched": 455,
+   "fetched": 453,
    "kept": 16
   },
   "Okta": {
@@ -131,7 +131,7 @@
   },
   "JFrog": {
    "status": "ok",
-   "fetched": 94,
+   "fetched": 93,
    "kept": 3
   },
   "AMD": {
@@ -158,7 +158,7 @@
   },
   "Snowflake": {
    "status": "ok",
-   "fetched": 393,
+   "fetched": 392,
    "kept": 1
   },
   "Uber": {
@@ -178,7 +178,7 @@
   "Oracle (OCI)": {
    "status": "ok",
    "fetched": 99,
-   "kept": 53
+   "kept": 54
   },
   "PhonePe (Walmart)": {
    "status": "ok",
@@ -201,17 +201,17 @@
   },
   "Zscaler": {
    "status": "ok",
-   "fetched": 309,
-   "kept": 6
+   "fetched": 315,
+   "kept": 7
   },
   "SentinelOne": {
    "status": "ok",
-   "fetched": 155,
+   "fetched": 154,
    "kept": 1
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 119,
+   "fetched": 121,
    "kept": 0
   },
   "PayPal": {
@@ -226,7 +226,7 @@
   },
   "Couchbase": {
    "status": "ok",
-   "fetched": 23,
+   "fetched": 22,
    "kept": 2
   },
   "DigitalOcean": {
@@ -245,13 +245,13 @@
   },
   "Synopsys": {
    "status": "ok",
-   "fetched": 17,
+   "fetched": 19,
    "kept": 2
   },
   "Groww": {
    "status": "ok",
-   "fetched": 11,
-   "kept": 1
+   "fetched": 9,
+   "kept": 0
   },
   "NetApp": {
    "status": "ok",
@@ -283,12 +283,12 @@
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 209,
+   "fetched": 210,
    "kept": 95
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 232,
+   "fetched": 233,
    "kept": 3
   },
   "Goldman Sachs": {
@@ -302,7 +302,7 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 71,
+   "fetched": 67,
    "kept": 5
   },
   "Guidewire": {
@@ -333,8 +333,8 @@
   },
   "Commvault": {
    "status": "ok",
-   "fetched": 55,
-   "kept": 1
+   "fetched": 53,
+   "kept": 0
   },
   "Check Point": {
    "status": "manual",
@@ -342,7 +342,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 188,
+   "fetched": 187,
    "kept": 1
   },
   "SAP Labs": {
@@ -367,12 +367,12 @@
   },
   "Target": {
    "status": "ok",
-   "fetched": 58,
-   "kept": 6
+   "fetched": 59,
+   "kept": 8
   },
   "Meesho": {
    "status": "ok",
-   "fetched": 62,
+   "fetched": 61,
    "kept": 2
   },
   "Pine Labs": {
@@ -385,7 +385,7 @@
   },
   "Adyen": {
    "status": "ok",
-   "fetched": 191,
+   "fetched": 190,
    "kept": 0
   },
   "Stripe": {
@@ -395,7 +395,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 690,
+   "fetched": 686,
    "kept": 3
   },
   "Rippling": {
@@ -404,7 +404,7 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 737,
+   "fetched": 735,
    "kept": 0
   },
   "Glean": {
@@ -414,8 +414,8 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 25,
-   "kept": 1
+   "fetched": 24,
+   "kept": 0
   },
   "Cashfree Payments": {
    "status": "ok",
@@ -482,7 +482,7 @@
   },
   "Harvey": {
    "status": "ok",
-   "fetched": 324,
+   "fetched": 323,
    "kept": 0
   },
   "MOLOCO": {
@@ -512,7 +512,7 @@
   },
   "Toast": {
    "status": "ok",
-   "fetched": 297,
+   "fetched": 298,
    "kept": 0
   },
   "Kong": {
@@ -522,7 +522,7 @@
   },
   "Harness": {
    "status": "ok",
-   "fetched": 59,
+   "fetched": 56,
    "kept": 0
   },
   "Celonis": {
@@ -551,8 +551,8 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 23,
-   "kept": 2
+   "fetched": 22,
+   "kept": 3
   },
   "Adobe": {
    "status": "ok",
@@ -581,8 +581,8 @@
   },
   "eBay": {
    "status": "ok",
-   "fetched": 52,
-   "kept": 34
+   "fetched": 50,
+   "kept": 32
   },
   "Visa": {
    "status": "ok",
