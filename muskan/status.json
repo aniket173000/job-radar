@@ -157,7 +157,7 @@
   },
   "apna": {
    "status": "ok",
-   "fetched": 76,
+   "fetched": 77,
    "kept": 1
   },
   "AppsForBharat": {
@@ -201,7 +201,7 @@
   },
   "Canonical": {
    "status": "ok",
-   "fetched": 319,
+   "fetched": 320,
    "kept": 0
   },
   "Cashfree Payments": {
@@ -235,7 +235,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 684,
+   "fetched": 683,
    "kept": 0
   },
   "DevRev": {
@@ -315,7 +315,7 @@
   },
   "Google": {
    "status": "ok",
-   "fetched": 55,
+   "fetched": 53,
    "kept": 2
   },
   "Grab": {
@@ -462,7 +462,7 @@
   },
   "Nielsen / Gracenote": {
    "status": "ok",
-   "fetched": 62,
+   "fetched": 61,
    "kept": 0
   },
   "Nium": {
@@ -487,7 +487,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 188,
+   "fetched": 189,
    "kept": 1
   },
   "PhonePe (Walmart)": {
@@ -516,12 +516,12 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 235,
+   "fetched": 239,
    "kept": 2
   },
   "Sarvam AI": {
@@ -571,7 +571,7 @@
   },
   "Tide": {
    "status": "ok",
-   "fetched": 76,
+   "fetched": 78,
    "kept": 0
   },
   "Truckbook": {
@@ -591,7 +591,7 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 30,
+   "fetched": 29,
    "kept": 0
   },
   "Uniphore": {
@@ -1069,12 +1069,12 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 58,
+   "fetched": 57,
    "kept": 0
   },
   "Visa": {
    "status": "ok",
-   "fetched": 86,
+   "fetched": 81,
    "kept": 2
   },
   "Walmart Global Tech": {
