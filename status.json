@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-30",
+  "run_date": "2026-12-31",
   "companies": 126,
-  "jobs": 515,
-  "new": 13,
+  "jobs": 510,
+  "new": 16,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -54,8 +54,8 @@
  "companies": {
   "Google": {
    "status": "ok",
-   "fetched": 92,
-   "kept": 35
+   "fetched": 90,
+   "kept": 34
   },
   "Airbnb": {
    "status": "ok",
@@ -85,12 +85,12 @@
   },
   "MongoDB": {
    "status": "ok",
-   "fetched": 432,
+   "fetched": 430,
    "kept": 3
   },
   "Elastic": {
    "status": "ok",
-   "fetched": 296,
+   "fetched": 295,
    "kept": 0
   },
   "Cloudflare": {
@@ -113,7 +113,7 @@
   },
   "Pure Storage": {
    "status": "ok",
-   "fetched": 453,
+   "fetched": 451,
    "kept": 16
   },
   "Okta": {
@@ -131,7 +131,7 @@
   },
   "JFrog": {
    "status": "ok",
-   "fetched": 97,
+   "fetched": 94,
    "kept": 3
   },
   "AMD": {
@@ -163,8 +163,8 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 14,
-   "kept": 1
+   "fetched": 12,
+   "kept": 0
   },
   "Arista Networks": {
    "status": "ok",
@@ -178,7 +178,7 @@
   "Oracle (OCI)": {
    "status": "ok",
    "fetched": 99,
-   "kept": 53
+   "kept": 54
   },
   "PhonePe (Walmart)": {
    "status": "ok",
@@ -201,7 +201,7 @@
   },
   "Zscaler": {
    "status": "ok",
-   "fetched": 310,
+   "fetched": 303,
    "kept": 7
   },
   "SentinelOne": {
@@ -211,13 +211,13 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 119,
-   "kept": 0
+   "fetched": 121,
+   "kept": 1
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 28,
-   "kept": 13
+   "fetched": 24,
+   "kept": 12
   },
   "Capital One": {
    "status": "ok",
@@ -245,7 +245,7 @@
   },
   "Synopsys": {
    "status": "ok",
-   "fetched": 19,
+   "fetched": 18,
    "kept": 3
   },
   "Groww": {
@@ -283,12 +283,12 @@
   },
   "Amazon": {
    "status": "ok",
-   "fetched": 209,
-   "kept": 95
+   "fetched": 210,
+   "kept": 96
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 234,
+   "fetched": 235,
    "kept": 3
   },
   "Goldman Sachs": {
@@ -302,8 +302,8 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 67,
-   "kept": 5
+   "fetched": 46,
+   "kept": 2
   },
   "Guidewire": {
    "status": "error",
@@ -342,7 +342,7 @@
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 187,
+   "fetched": 188,
    "kept": 1
   },
   "SAP Labs": {
@@ -367,8 +367,8 @@
   },
   "Target": {
    "status": "ok",
-   "fetched": 59,
-   "kept": 8
+   "fetched": 57,
+   "kept": 7
   },
   "Meesho": {
    "status": "ok",
@@ -390,12 +390,12 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 720,
+   "fetched": 717,
    "kept": 0
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 683,
+   "fetched": 684,
    "kept": 3
   },
   "Rippling": {
@@ -414,7 +414,7 @@
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0
   },
   "Cashfree Payments": {
@@ -482,7 +482,7 @@
   },
   "Harvey": {
    "status": "ok",
-   "fetched": 325,
+   "fetched": 324,
    "kept": 0
   },
   "MOLOCO": {
@@ -492,27 +492,27 @@
   },
   "GitLab": {
    "status": "ok",
-   "fetched": 244,
+   "fetched": 243,
    "kept": 2
   },
   "Samsara": {
    "status": "ok",
-   "fetched": 313,
+   "fetched": 306,
    "kept": 1
   },
   "Netskope": {
    "status": "ok",
-   "fetched": 129,
+   "fetched": 127,
    "kept": 0
   },
   "Navan": {
    "status": "ok",
-   "fetched": 231,
+   "fetched": 230,
    "kept": 0
   },
   "Toast": {
    "status": "ok",
-   "fetched": 291,
+   "fetched": 289,
    "kept": 0
   },
   "Kong": {
@@ -527,7 +527,7 @@
   },
   "Celonis": {
    "status": "ok",
-   "fetched": 240,
+   "fetched": 238,
    "kept": 3
   },
   "Grafana Labs": {
@@ -551,8 +551,8 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 23,
-   "kept": 3
+   "fetched": 22,
+   "kept": 2
   },
   "Adobe": {
    "status": "ok",
@@ -572,7 +572,7 @@
   "Nvidia": {
    "status": "ok",
    "fetched": 100,
-   "kept": 43
+   "kept": 44
   },
   "CrowdStrike": {
    "status": "ok",
@@ -601,7 +601,7 @@
   },
   "Broadcom (VMware)": {
    "status": "ok",
-   "fetched": 13,
+   "fetched": 14,
    "kept": 1
   },
   "Cadence": {
@@ -627,7 +627,7 @@
   "Intel": {
    "status": "ok",
    "fetched": 32,
-   "kept": 16
+   "kept": 15
   },
   "Equinix": {
    "status": "ok",

@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-30",
+  "run_date": "2026-12-31",
   "companies": 126,
-  "jobs": 515,
-  "new": 13,
+  "jobs": 510,
+  "new": 16,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -64,23 +64,73 @@
   },
   {
    "company": "Oracle (OCI)",
-   "title": "Senior Software Engineer, Platform",
-   "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354805",
+   "title": "Senior Software Engineer, Core Infrastructure- OCI",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/350730",
+   "posted": "2026-11-16",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Core Infrastructure Engineer 2",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354715",
    "posted": "2026-12-18",
    "min_years": null,
    "source": "oracle_hcm",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Core Infrastructure Engineer -Distributed System Development",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/345710",
+   "posted": "2026-11-19",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Core Infrastructure Engineer 2",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348486",
+   "posted": "2026-12-14",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Oracle (OCI)",
    "title": "Senior Core Infrastructure Engineer",
-   "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/347265",
-   "posted": "2026-10-27",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351621",
+   "posted": "2026-11-25",
    "min_years": null,
    "source": "oracle_hcm",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Core Infrastructure Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351632",
+   "posted": "2026-11-25",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "company": "Oracle (OCI)",
+   "title": "Senior Core Infrastructure Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351620",
+   "posted": "2026-11-25",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Zscaler",
@@ -93,24 +143,14 @@
    "first_seen": "2026-12-30"
   },
   {
-   "company": "Zscaler",
-   "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
-   "location": "Bangalore, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007",
-   "posted": "2026-12-29",
-   "min_years": 3,
-   "source": "greenhouse",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "company": "PayPal",
-   "title": "Sr Software Engineer, Back End",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274922911250?domain=paypal.com",
-   "posted": "2026-12-30",
+   "company": "Swiggy",
+   "title": "Software Dev Engineer III",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001676492",
+   "posted": "2026-12-31",
    "min_years": null,
-   "source": "eightfold",
-   "first_seen": "2026-12-30"
+   "source": "smartrecruiters",
+   "first_seen": "2026-12-31"
   },
   {
    "company": "PayPal",
@@ -133,6 +173,16 @@
    "first_seen": "2026-12-30"
   },
   {
+   "company": "Amazon",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech",
+   "posted": "December 3",
+   "min_years": 2,
+   "source": "amazon",
+   "first_seen": "2026-12-31"
+  },
+  {
    "company": "Sarvam AI",
    "title": "Software Development Engineer 3, Enterprise Platform Bengaluru Full Time On-Site",
    "location": "Bengaluru (from page filter)",
@@ -143,44 +193,24 @@
    "first_seen": "2026-12-30"
   },
   {
-   "company": "Salesforce",
-   "title": "Data Engineering SMTS",
-   "location": "2 Locations",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1",
+   "company": "Nvidia",
+   "title": "Platform Software Engineer – Factory",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
    "posted": "Posted Tod",
    "min_years": null,
    "source": "workday",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   {
    "company": "Visa",
    "title": "SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)",
    "location": "IN - Bengaluru, India",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF091418W-1",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-30"
-  },
-  {
-   "company": "Intel",
-   "title": "AI Model Optimization Engineer",
-   "location": "India, Bangalore",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "company": "LSEG",
-   "title": "Software Engineer",
-   "location": "IND-Bangalore-A, RMZ Infinity",
-   "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-A-RMZ-Infinity/Software-Engineer_R0126100",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-29"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-30",
+  "run_date": "2026-12-31",
   "companies": 213,
-  "jobs": 41,
-  "new": 1,
+  "jobs": 40,
+  "new": 0,
   "ok": 95,
   "errors": [
    "AiDash",
@@ -235,7 +235,7 @@
   },
   "Databricks": {
    "status": "ok",
-   "fetched": 683,
+   "fetched": 684,
    "kept": 0
   },
   "DevRev": {
@@ -350,7 +350,7 @@
   },
   "Hevo Data": {
    "status": "ok",
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0
   },
   "HighLevel": {
@@ -399,7 +399,7 @@
   "JPMorgan Chase": {
    "status": "ok",
    "fetched": 100,
-   "kept": 2
+   "kept": 1
   },
   "Karya": {
    "status": "ok",
@@ -482,12 +482,12 @@
   },
   "PayPal": {
    "status": "ok",
-   "fetched": 28,
+   "fetched": 25,
    "kept": 0
   },
   "Paytm (One97)": {
    "status": "ok",
-   "fetched": 187,
+   "fetched": 188,
    "kept": 1
   },
   "PhonePe (Walmart)": {
@@ -501,7 +501,7 @@
   },
   "Plum": {
    "status": "ok",
-   "fetched": 33,
+   "fetched": 30,
    "kept": 0
   },
   "Prodigal": {
@@ -511,17 +511,17 @@
   },
   "project44": {
    "status": "ok",
-   "fetched": 8,
+   "fetched": 7,
    "kept": 0
   },
   "Razorpay": {
    "status": "ok",
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0
   },
   "Rubrik": {
    "status": "ok",
-   "fetched": 234,
+   "fetched": 235,
    "kept": 2
   },
   "Sarvam AI": {
@@ -531,7 +531,7 @@
   },
   "Simpplr": {
    "status": "ok",
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0
   },
   "slice": {
@@ -556,17 +556,17 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 720,
+   "fetched": 717,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 119,
+   "fetched": 121,
    "kept": 0
   },
   "Target": {
    "status": "ok",
-   "fetched": 59,
+   "fetched": 57,
    "kept": 1
   },
   "Tide": {
@@ -591,7 +591,7 @@
   },
   "Uber": {
    "status": "ok",
-   "fetched": 32,
+   "fetched": 30,
    "kept": 0
   },
   "Uniphore": {
@@ -1069,7 +1069,7 @@
   },
   "Salesforce": {
    "status": "ok",
-   "fetched": 59,
+   "fetched": 58,
    "kept": 0
   },
   "Visa": {
