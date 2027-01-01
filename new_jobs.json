@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-31",
+  "run_date": "2027-01-01",
   "companies": 126,
-  "jobs": 497,
-  "new": 16,
+  "jobs": 498,
+  "new": 12,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -52,16 +52,6 @@
   ]
  },
  "new": [
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Data Systems Software Engineer",
-   "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/355434",
-   "posted": "2026-12-29",
-   "min_years": 4,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-30"
-  },
   {
    "company": "Oracle (OCI)",
    "title": "Senior Software Engineer, Core Infrastructure- OCI",
@@ -143,16 +133,6 @@
    "first_seen": "2026-12-31"
   },
   {
-   "company": "Zscaler",
-   "title": "Implementation Engineer, SecOps (Exposure Management)",
-   "location": "Bangalore, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
-   "posted": "2026-12-30",
-   "min_years": 3,
-   "source": "greenhouse",
-   "first_seen": "2026-12-30"
-  },
-  {
    "company": "Swiggy",
    "title": "Software Dev Engineer III",
    "location": "Bengaluru, in",
@@ -161,26 +141,6 @@
    "min_years": null,
    "source": "smartrecruiters",
    "first_seen": "2026-12-31"
-  },
-  {
-   "company": "PayPal",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274924240530?domain=paypal.com",
-   "posted": "2026-12-30",
-   "min_years": null,
-   "source": "eightfold",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Senior DevOps Engineer Bengaluru, India Category: Engineering Posted: 12/28/2026 Job ID: 20558",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://careers.synopsys.com/job/bengaluru/senior-devops-engineer/44408/105241286016",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-30"
   },
   {
    "company": "Amazon",
@@ -193,21 +153,21 @@
    "first_seen": "2026-12-31"
   },
   {
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, Enterprise Platform Bengaluru Full Time On-Site",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://www.sarvam.ai/careers/jobs/3311324f-d48a-44f1-9993-d26d837d43f8",
-   "posted": "",
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III – Java Backend, Microservices & Payments",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819753",
+   "posted": "2027-01-01",
    "min_years": null,
-   "source": "html",
-   "first_seen": "2026-12-30"
+   "source": "oracle_hcm",
+   "first_seen": "2027-01-01"
   },
   {
    "company": "Nvidia",
    "title": "Platform Software Engineer – Factory",
    "location": "India, Bengaluru",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
-   "posted": "Posted Tod",
+   "posted": "Posted Yes",
    "min_years": null,
    "source": "workday",
    "first_seen": "2026-12-31"

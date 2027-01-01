@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2026-12-31",
+  "run_date": "2027-01-01",
   "companies": 126,
-  "jobs": 497,
-  "new": 16,
+  "jobs": 498,
+  "new": 12,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -85,12 +85,12 @@
   },
   "MongoDB": {
    "status": "ok",
-   "fetched": 431,
+   "fetched": 426,
    "kept": 3
   },
   "Elastic": {
    "status": "ok",
-   "fetched": 294,
+   "fetched": 293,
    "kept": 0
   },
   "Cloudflare": {
@@ -118,7 +118,7 @@
   },
   "Okta": {
    "status": "ok",
-   "fetched": 307,
+   "fetched": 306,
    "kept": 7
   },
   "Booking Holdings": {
@@ -255,7 +255,7 @@
   },
   "NetApp": {
    "status": "ok",
-   "fetched": 18,
+   "fetched": 17,
    "kept": 4
   },
   "Akamai": {
@@ -302,8 +302,8 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 48,
-   "kept": 2
+   "fetched": 50,
+   "kept": 3
   },
   "Guidewire": {
    "status": "error",
@@ -367,7 +367,7 @@
   },
   "Target": {
    "status": "ok",
-   "fetched": 57,
+   "fetched": 56,
    "kept": 7
   },
   "Meesho": {
@@ -404,7 +404,7 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 735,
+   "fetched": 736,
    "kept": 0
   },
   "Glean": {
@@ -507,12 +507,12 @@
   },
   "Navan": {
    "status": "ok",
-   "fetched": 230,
+   "fetched": 227,
    "kept": 0
   },
   "Toast": {
    "status": "ok",
-   "fetched": 288,
+   "fetched": 283,
    "kept": 0
   },
   "Kong": {
