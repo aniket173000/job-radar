@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2027-01-01",
   "companies": 126,
-  "jobs": 498,
-  "new": 12,
+  "jobs": 500,
+  "new": 15,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -182,7 +182,7 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 186,
+   "fetched": 187,
    "kept": 25
   },
   "Flipkart (Walmart)": {
@@ -255,8 +255,8 @@
   },
   "NetApp": {
    "status": "ok",
-   "fetched": 17,
-   "kept": 4
+   "fetched": 18,
+   "kept": 6
   },
   "Akamai": {
    "status": "manual",
@@ -302,7 +302,7 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 50,
+   "fetched": 53,
    "kept": 3
   },
   "Guidewire": {
@@ -333,7 +333,7 @@
   },
   "Commvault": {
    "status": "ok",
-   "fetched": 51,
+   "fetched": 50,
    "kept": 0
   },
   "Check Point": {
@@ -409,7 +409,7 @@
   },
   "Glean": {
    "status": "ok",
-   "fetched": 112,
+   "fetched": 111,
    "kept": 0
   },
   "Razorpay": {
@@ -497,7 +497,7 @@
   },
   "Samsara": {
    "status": "ok",
-   "fetched": 304,
+   "fetched": 306,
    "kept": 1
   },
   "Netskope": {

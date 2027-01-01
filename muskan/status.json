@@ -300,7 +300,7 @@
   },
   "Glean": {
    "status": "ok",
-   "fetched": 112,
+   "fetched": 111,
    "kept": 0
   },
   "Glomopay": {
@@ -360,7 +360,7 @@
   },
   "Infineon": {
    "status": "ok",
-   "fetched": 91,
+   "fetched": 90,
    "kept": 2
   },
   "InMobi": {
@@ -492,7 +492,7 @@
   },
   "PhonePe (Walmart)": {
    "status": "ok",
-   "fetched": 186,
+   "fetched": 187,
    "kept": 1
   },
   "Plivo": {

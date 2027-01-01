@@ -1,5 +1,35 @@
 [
  {
+  "company": "Oracle (OCI)",
+  "title": "Senior Core Infrastructure Engineer",
+  "location": "BENGALURU, KARNATAKA, India",
+  "url": "https://careers.oracle.com/en/sites/jobsearch/job/345704",
+  "posted": "2026-10-26",
+  "min_years": null,
+  "source": "oracle_hcm",
+  "first_seen": "2027-01-01"
+ },
+ {
+  "company": "NetApp",
+  "title": "Software Engineer - Cloud Engineering (C++)",
+  "location": "Bengaluru (from page filter)",
+  "url": "https://careers.netapp.com/job/morrisville/software-engineer-cloud-engineering-c/27600/98077204592",
+  "posted": "",
+  "min_years": null,
+  "source": "html",
+  "first_seen": "2027-01-01"
+ },
+ {
+  "company": "NetApp",
+  "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+  "location": "Bengaluru (from page filter)",
+  "url": "https://careers.netapp.com/job/san-jose/software-engineer-core-systems-and-storage-roles-multiple-individual-contributor-levels/27600/92614166496",
+  "posted": "",
+  "min_years": null,
+  "source": "html",
+  "first_seen": "2027-01-01"
+ },
+ {
   "company": "JPMorgan Chase",
   "title": "Software Engineer III – Java Backend, Microservices & Payments",
   "location": "Bengaluru, Karnataka, India",
@@ -31,20 +61,20 @@
  },
  {
   "company": "Oracle (OCI)",
-  "title": "Core Infrastructure Engineer 2",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://careers.oracle.com/en/sites/jobsearch/job/354715",
-  "posted": "2026-12-18",
+  "title": "Senior Core Infrastructure Engineer -Distributed System Development",
+  "location": "India",
+  "url": "https://careers.oracle.com/en/sites/jobsearch/job/345710",
+  "posted": "2026-11-19",
   "min_years": null,
   "source": "oracle_hcm",
   "first_seen": "2026-12-31"
  },
  {
   "company": "Oracle (OCI)",
-  "title": "Senior Core Infrastructure Engineer -Distributed System Development",
-  "location": "India",
-  "url": "https://careers.oracle.com/en/sites/jobsearch/job/345710",
-  "posted": "2026-11-19",
+  "title": "Core Infrastructure Engineer 2",
+  "location": "BENGALURU, KARNATAKA, India",
+  "url": "https://careers.oracle.com/en/sites/jobsearch/job/354715",
+  "posted": "2026-12-18",
   "min_years": null,
   "source": "oracle_hcm",
   "first_seen": "2026-12-31"
@@ -237,16 +267,6 @@
   "posted": "2026-12-28",
   "min_years": null,
   "source": "eightfold",
-  "first_seen": "2026-12-28"
- },
- {
-  "company": "Oracle (OCI)",
-  "title": "Senior Platform Software Engineer",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://careers.oracle.com/en/sites/jobsearch/job/354202",
-  "posted": "2026-12-16",
-  "min_years": null,
-  "source": "oracle_hcm",
   "first_seen": "2026-12-28"
  },
  {
@@ -671,20 +691,20 @@
  },
  {
   "company": "PayPal",
-  "title": "Sr Software Engineer",
+  "title": "Senior Software Engineer-FullStack",
   "location": "Bangalore, Karnataka, India",
-  "url": "https://paypal.eightfold.ai/careers/job/274923520858?domain=paypal.com",
-  "posted": "2026-12-21",
+  "url": "https://paypal.eightfold.ai/careers/job/274922097066?domain=paypal.com",
+  "posted": "2026-12-30",
   "min_years": null,
   "source": "eightfold",
   "first_seen": "2026-12-22"
  },
  {
   "company": "PayPal",
-  "title": "Senior Software Engineer-FullStack",
+  "title": "Sr Software Engineer",
   "location": "Bangalore, Karnataka, India",
-  "url": "https://paypal.eightfold.ai/careers/job/274922097066?domain=paypal.com",
-  "posted": "2026-12-30",
+  "url": "https://paypal.eightfold.ai/careers/job/274923520858?domain=paypal.com",
+  "posted": "2026-12-21",
   "min_years": null,
   "source": "eightfold",
   "first_seen": "2026-12-22"
@@ -2221,16 +2241,6 @@
  },
  {
   "company": "PayPal",
-  "title": "Senior Software Engineer",
-  "location": "Bangalore, Karnataka, India",
-  "url": "https://paypal.eightfold.ai/careers/job/274923513434?domain=paypal.com",
-  "posted": "2026-12-18",
-  "min_years": null,
-  "source": "eightfold",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "PayPal",
   "title": "Senior Software Engineer - Backend (Java))",
   "location": "Chennai, Tamil Nadu, India / Bangalore, Karnataka, India",
   "url": "https://paypal.eightfold.ai/careers/job/274922260677?domain=paypal.com",
@@ -2251,6 +2261,16 @@
  },
  {
   "company": "PayPal",
+  "title": "Senior Software Engineer",
+  "location": "Bangalore, Karnataka, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923513434?domain=paypal.com",
+  "posted": "2026-12-18",
+  "min_years": null,
+  "source": "eightfold",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "company": "PayPal",
   "title": "Sr Software Engineer",
   "location": "Bangalore, Karnataka, India",
   "url": "https://paypal.eightfold.ai/careers/job/274923957864?domain=paypal.com",
@@ -2261,20 +2281,20 @@
  },
  {
   "company": "Oracle (OCI)",
-  "title": "Senior Platform Software Engineer",
+  "title": "Software Developer Engineer",
   "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://careers.oracle.com/en/sites/jobsearch/job/354902",
-  "posted": "2026-12-21",
+  "url": "https://careers.oracle.com/en/sites/jobsearch/job/352946",
+  "posted": "2026-12-05",
   "min_years": null,
   "source": "oracle_hcm",
   "first_seen": "2026-12-21"
  },
  {
   "company": "Oracle (OCI)",
-  "title": "Software Developer Engineer",
+  "title": "Senior Platform Software Engineer",
   "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://careers.oracle.com/en/sites/jobsearch/job/352946",
-  "posted": "2026-12-05",
+  "url": "https://careers.oracle.com/en/sites/jobsearch/job/354902",
+  "posted": "2026-12-21",
   "min_years": null,
   "source": "oracle_hcm",
   "first_seen": "2026-12-21"
@@ -2441,16 +2461,6 @@
  },
  {
   "company": "Oracle (OCI)",
-  "title": "Data Systems Software Engineer 2",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://careers.oracle.com/en/sites/jobsearch/job/351420",
-  "posted": "2026-11-25",
-  "min_years": null,
-  "source": "oracle_hcm",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Oracle (OCI)",
   "title": "Senior Platform Software Engineer",
   "location": "BENGALURU, KARNATAKA, India",
   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354523",
@@ -2465,6 +2475,16 @@
   "location": "BENGALURU, KARNATAKA, India",
   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354524",
   "posted": "2026-12-18",
+  "min_years": null,
+  "source": "oracle_hcm",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "company": "Oracle (OCI)",
+  "title": "Data Systems Software Engineer 2",
+  "location": "BENGALURU, KARNATAKA, India",
+  "url": "https://careers.oracle.com/en/sites/jobsearch/job/351420",
+  "posted": "2026-11-25",
   "min_years": null,
   "source": "oracle_hcm",
   "first_seen": "2026-12-21"
@@ -2991,20 +3011,20 @@
  },
  {
   "company": "Nvidia",
-  "title": "Senior Site Reliability Engineer – Backup and Data Protection",
+  "title": "CAD Engineer",
   "location": "India, Bengaluru",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Site-Reliability-Engineer---Backup-and-Data-Protection_JR2031312",
-  "posted": "Posted 21 ",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1",
+  "posted": "Posted 18 ",
   "min_years": null,
   "source": "workday",
   "first_seen": "2026-12-21"
  },
  {
   "company": "Nvidia",
-  "title": "CAD Engineer",
+  "title": "Senior Site Reliability Engineer – Backup and Data Protection",
   "location": "India, Bengaluru",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1",
-  "posted": "Posted 18 ",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Site-Reliability-Engineer---Backup-and-Data-Protection_JR2031312",
+  "posted": "Posted 21 ",
   "min_years": null,
   "source": "workday",
   "first_seen": "2026-12-21"
@@ -3441,6 +3461,16 @@
  },
  {
   "company": "Google",
+  "title": "Senior Software Engineer Windows Systems Google Cloud M2Vm",
+  "location": "Bengaluru, India",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/117632300866249414-senior-software-engineer-windows-systems-google-cloud-m2vm",
+  "posted": "",
+  "min_years": null,
+  "source": "google_html",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "company": "Google",
   "title": "Senior Software Engineer Google Cloud",
   "location": "Bengaluru, India",
   "url": "https://www.google.com/about/careers/applications/jobs/results/141387972648805062-senior-software-engineer-google-cloud",
@@ -3454,46 +3484,6 @@
   "title": "Senior Software Engineer Search Ai Infra",
   "location": "Bengaluru, India",
   "url": "https://www.google.com/about/careers/applications/jobs/results/102559582366114502-senior-software-engineer-search-ai-infra",
-  "posted": "",
-  "min_years": null,
-  "source": "google_html",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Google",
-  "title": "Software Engineer Ml Infrastructure Phd Early Career 2027",
-  "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230-software-engineer-ml-infrastructure-phd-early-career-2027",
-  "posted": "",
-  "min_years": null,
-  "source": "google_html",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Google",
-  "title": "Senior Software Engineer Web Data Indexing",
-  "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/78780838455452358-senior-software-engineer-web-data-indexing",
-  "posted": "",
-  "min_years": null,
-  "source": "google_html",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Google",
-  "title": "Senior Software Engineer Full Stack Core",
-  "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/129511213234037446-senior-software-engineer-full-stack-core",
-  "posted": "",
-  "min_years": null,
-  "source": "google_html",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Google",
-  "title": "Senior Software Engineer Windows Systems Google Cloud M2Vm",
-  "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/117632300866249414-senior-software-engineer-windows-systems-google-cloud-m2vm",
   "posted": "",
   "min_years": null,
   "source": "google_html",
@@ -3521,9 +3511,9 @@
  },
  {
   "company": "Google",
-  "title": "Senior Software Engineer Full Stack Google Cloud",
+  "title": "Senior Software Engineer Full Stack Core",
   "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/118302093231432390-senior-software-engineer-full-stack-google-cloud",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/129511213234037446-senior-software-engineer-full-stack-core",
   "posted": "",
   "min_years": null,
   "source": "google_html",
@@ -3531,9 +3521,19 @@
  },
  {
   "company": "Google",
-  "title": "Senior Software Engineer Google Cloud Applied Ai Commerce Ai",
+  "title": "Senior Software Engineer Web Data Indexing",
   "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/73626538397835974-senior-software-engineer-google-cloud-applied-ai-commerce-ai",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/78780838455452358-senior-software-engineer-web-data-indexing",
+  "posted": "",
+  "min_years": null,
+  "source": "google_html",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "company": "Google",
+  "title": "Software Engineer Ml Infrastructure Phd Early Career 2027",
+  "location": "Bengaluru, India",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230-software-engineer-ml-infrastructure-phd-early-career-2027",
   "posted": "",
   "min_years": null,
   "source": "google_html",
@@ -3561,6 +3561,26 @@
  },
  {
   "company": "Google",
+  "title": "Senior Software Engineer Google Cloud Applied Ai Commerce Ai",
+  "location": "Bengaluru, India",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/73626538397835974-senior-software-engineer-google-cloud-applied-ai-commerce-ai",
+  "posted": "",
+  "min_years": null,
+  "source": "google_html",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "company": "Google",
+  "title": "Senior Software Engineer Full Stack Google Cloud",
+  "location": "Bengaluru, India",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/118302093231432390-senior-software-engineer-full-stack-google-cloud",
+  "posted": "",
+  "min_years": null,
+  "source": "google_html",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "company": "Google",
   "title": "Senior Software Engineer Youtube Commerce Platform",
   "location": "Bengaluru, India",
   "url": "https://www.google.com/about/careers/applications/jobs/results/107048938808189638-senior-software-engineer-youtube-commerce-platform",
@@ -3581,9 +3601,9 @@
  },
  {
   "company": "Google",
-  "title": "Silicon Dft Engineer Phd Google Cloud",
+  "title": "Tv Partner Engineer Youtube",
   "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/126075643661034182-silicon-dft-engineer-phd-google-cloud",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/101020698805183174-tv-partner-engineer-youtube",
   "posted": "",
   "min_years": null,
   "source": "google_html",
@@ -3591,9 +3611,9 @@
  },
  {
   "company": "Google",
-  "title": "Tv Partner Engineer Youtube",
+  "title": "Silicon Dft Engineer Phd Google Cloud",
   "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/101020698805183174-tv-partner-engineer-youtube",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/126075643661034182-silicon-dft-engineer-phd-google-cloud",
   "posted": "",
   "min_years": null,
   "source": "google_html",
@@ -3611,9 +3631,9 @@
  },
  {
   "company": "Google",
-  "title": "Data Engineer",
+  "title": "Senior Silicon Product Engineer Google Cloud",
   "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/73001191159538374-senior-silicon-product-engineer-google-cloud",
   "posted": "",
   "min_years": null,
   "source": "google_html",
@@ -3621,9 +3641,9 @@
  },
  {
   "company": "Google",
-  "title": "Senior Silicon Product Engineer Google Cloud",
+  "title": "Data Engineer",
   "location": "Bengaluru, India",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/73001191159538374-senior-silicon-product-engineer-google-cloud",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer",
   "posted": "",
   "min_years": null,
   "source": "google_html",
@@ -4191,16 +4211,6 @@
  },
  {
   "company": "Amazon",
-  "title": "Software Development Engineer II, Amazon",
-  "location": "Bengaluru, Karnataka, IND",
-  "url": "https://www.amazon.jobs/en/jobs/3172711/software-development-engineer-ii-amazon",
-  "posted": "February  ",
-  "min_years": 2,
-  "source": "amazon",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Amazon",
   "title": "Software Development Engineer, RBS Tech",
   "location": "Bengaluru, Karnataka, IND",
   "url": "https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech",
@@ -4215,6 +4225,16 @@
   "location": "Bengaluru, Karnataka, IND",
   "url": "https://www.amazon.jobs/en/jobs/10568413/software-development-engineer-amazon-flex",
   "posted": "October  2",
+  "min_years": 2,
+  "source": "amazon",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer II, Amazon",
+  "location": "Bengaluru, Karnataka, IND",
+  "url": "https://www.amazon.jobs/en/jobs/3172711/software-development-engineer-ii-amazon",
+  "posted": "February  ",
   "min_years": 2,
   "source": "amazon",
   "first_seen": "2026-12-21"

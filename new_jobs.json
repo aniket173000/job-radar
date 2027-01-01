@@ -2,8 +2,8 @@
  "summary": {
   "run_date": "2027-01-01",
   "companies": 126,
-  "jobs": 498,
-  "new": 12,
+  "jobs": 500,
+  "new": 15,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -64,20 +64,20 @@
   },
   {
    "company": "Oracle (OCI)",
-   "title": "Core Infrastructure Engineer 2",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354715",
-   "posted": "2026-12-18",
+   "title": "Senior Core Infrastructure Engineer -Distributed System Development",
+   "location": "India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/345710",
+   "posted": "2026-11-19",
    "min_years": null,
    "source": "oracle_hcm",
    "first_seen": "2026-12-31"
   },
   {
    "company": "Oracle (OCI)",
-   "title": "Senior Core Infrastructure Engineer -Distributed System Development",
-   "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/345710",
-   "posted": "2026-11-19",
+   "title": "Core Infrastructure Engineer 2",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354715",
+   "posted": "2026-12-18",
    "min_years": null,
    "source": "oracle_hcm",
    "first_seen": "2026-12-31"
@@ -133,6 +133,16 @@
    "first_seen": "2026-12-31"
   },
   {
+   "company": "Oracle (OCI)",
+   "title": "Senior Core Infrastructure Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/345704",
+   "posted": "2026-10-26",
+   "min_years": null,
+   "source": "oracle_hcm",
+   "first_seen": "2027-01-01"
+  },
+  {
    "company": "Swiggy",
    "title": "Software Dev Engineer III",
    "location": "Bengaluru, in",
@@ -141,6 +151,26 @@
    "min_years": null,
    "source": "smartrecruiters",
    "first_seen": "2026-12-31"
+  },
+  {
+   "company": "NetApp",
+   "title": "Software Engineer - Cloud Engineering (C++)",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.netapp.com/job/morrisville/software-engineer-cloud-engineering-c/27600/98077204592",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "company": "NetApp",
+   "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+   "location": "Bengaluru (from page filter)",
+   "url": "https://careers.netapp.com/job/san-jose/software-engineer-core-systems-and-storage-roles-multiple-individual-contributor-levels/27600/92614166496",
+   "posted": "",
+   "min_years": null,
+   "source": "html",
+   "first_seen": "2027-01-01"
   },
   {
    "company": "Amazon",
