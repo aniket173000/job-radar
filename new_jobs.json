@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "companies": 126,
-  "jobs": 500,
-  "new": 15,
+  "jobs": 499,
+  "new": 4,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -54,86 +54,6 @@
  "new": [
   {
    "company": "Oracle (OCI)",
-   "title": "Senior Software Engineer, Core Infrastructure- OCI",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/350730",
-   "posted": "2026-11-16",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Core Infrastructure Engineer -Distributed System Development",
-   "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/345710",
-   "posted": "2026-11-19",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Core Infrastructure Engineer 2",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/354715",
-   "posted": "2026-12-18",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Core Infrastructure Engineer 2",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/348486",
-   "posted": "2026-12-14",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Core Infrastructure Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351621",
-   "posted": "2026-11-25",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Core Infrastructure Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351632",
-   "posted": "2026-11-25",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Core Infrastructure Engineer",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351620",
-   "posted": "2026-11-25",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
-   "title": "Senior Core Infrastructure Engineer - AI Infrastructure",
-   "location": "India",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/347218",
-   "posted": "2026-12-04",
-   "min_years": null,
-   "source": "oracle_hcm",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "company": "Oracle (OCI)",
    "title": "Senior Core Infrastructure Engineer",
    "location": "BENGALURU, KARNATAKA, India",
    "url": "https://careers.oracle.com/en/sites/jobsearch/job/345704",
@@ -143,44 +63,24 @@
    "first_seen": "2027-01-01"
   },
   {
-   "company": "Swiggy",
-   "title": "Software Dev Engineer III",
-   "location": "Bengaluru, in",
-   "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001676492",
-   "posted": "2026-12-31",
+   "company": "Oracle (OCI)",
+   "title": "Senior Core Infrastructure Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/347240",
+   "posted": "2026-12-15",
    "min_years": null,
-   "source": "smartrecruiters",
-   "first_seen": "2026-12-31"
+   "source": "oracle_hcm",
+   "first_seen": "2027-01-02"
   },
   {
-   "company": "NetApp",
-   "title": "Software Engineer - Cloud Engineering (C++)",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://careers.netapp.com/job/morrisville/software-engineer-cloud-engineering-c/27600/98077204592",
-   "posted": "",
+   "company": "Oracle (OCI)",
+   "title": "Senior Core Infrastructure Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/347241",
+   "posted": "2026-11-11",
    "min_years": null,
-   "source": "html",
-   "first_seen": "2027-01-01"
-  },
-  {
-   "company": "NetApp",
-   "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
-   "location": "Bengaluru (from page filter)",
-   "url": "https://careers.netapp.com/job/san-jose/software-engineer-core-systems-and-storage-roles-multiple-individual-contributor-levels/27600/92614166496",
-   "posted": "",
-   "min_years": null,
-   "source": "html",
-   "first_seen": "2027-01-01"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Development Engineer, RBS Tech",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech",
-   "posted": "December 3",
-   "min_years": 2,
-   "source": "amazon",
-   "first_seen": "2026-12-31"
+   "source": "oracle_hcm",
+   "first_seen": "2027-01-02"
   },
   {
    "company": "JPMorgan Chase",
@@ -191,16 +91,6 @@
    "min_years": null,
    "source": "oracle_hcm",
    "first_seen": "2027-01-01"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Platform Software Engineer – Factory",
-   "location": "India, Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
-   "posted": "Posted Yes",
-   "min_years": null,
-   "source": "workday",
-   "first_seen": "2026-12-31"
   }
  ]
 }

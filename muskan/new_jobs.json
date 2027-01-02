@@ -1,14 +1,15 @@
 {
  "summary": {
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "companies": 213,
   "jobs": 40,
   "new": 0,
-  "ok": 95,
+  "ok": 94,
   "errors": [
    "AiDash",
    "Atomicwork",
    "CleverTap",
+   "Enterpret",
    "Innovaccer",
    "Interview Kickstart",
    "Myntra",

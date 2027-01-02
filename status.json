@@ -1,9 +1,9 @@
 {
  "summary": {
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "companies": 126,
-  "jobs": 500,
-  "new": 15,
+  "jobs": 499,
+  "new": 4,
   "ok": 85,
   "errors": [
    "Cerebras Systems",
@@ -178,7 +178,7 @@
   "Oracle (OCI)": {
    "status": "ok",
    "fetched": 99,
-   "kept": 52
+   "kept": 53
   },
   "PhonePe (Walmart)": {
    "status": "ok",
@@ -211,7 +211,7 @@
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 121,
+   "fetched": 122,
    "kept": 1
   },
   "PayPal": {
@@ -256,7 +256,7 @@
   "NetApp": {
    "status": "ok",
    "fetched": 18,
-   "kept": 6
+   "kept": 4
   },
   "Akamai": {
    "status": "manual",
@@ -278,7 +278,7 @@
   },
   "Coinbase": {
    "status": "ok",
-   "fetched": 211,
+   "fetched": 210,
    "kept": 1
   },
   "Amazon": {
@@ -302,7 +302,7 @@
   },
   "JPMorgan Chase": {
    "status": "ok",
-   "fetched": 53,
+   "fetched": 52,
    "kept": 3
   },
   "Guidewire": {
@@ -385,12 +385,12 @@
   },
   "Adyen": {
    "status": "ok",
-   "fetched": 190,
+   "fetched": 191,
    "kept": 0
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 717,
+   "fetched": 716,
    "kept": 0
   },
   "Databricks": {
@@ -404,7 +404,7 @@
   },
   "Anthropic": {
    "status": "ok",
-   "fetched": 736,
+   "fetched": 737,
    "kept": 0
   },
   "Glean": {
@@ -492,12 +492,12 @@
   },
   "GitLab": {
    "status": "ok",
-   "fetched": 242,
+   "fetched": 240,
    "kept": 2
   },
   "Samsara": {
    "status": "ok",
-   "fetched": 306,
+   "fetched": 311,
    "kept": 1
   },
   "Netskope": {
@@ -512,7 +512,7 @@
   },
   "Toast": {
    "status": "ok",
-   "fetched": 283,
+   "fetched": 282,
    "kept": 0
   },
   "Kong": {

@@ -1,14 +1,15 @@
 {
  "summary": {
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "companies": 213,
   "jobs": 40,
   "new": 0,
-  "ok": 95,
+  "ok": 94,
   "errors": [
    "AiDash",
    "Atomicwork",
    "CleverTap",
+   "Enterpret",
    "Innovaccer",
    "Interview Kickstart",
    "Myntra",
@@ -269,9 +270,8 @@
    "kept": 0
   },
   "Enterpret": {
-   "status": "ok",
-   "fetched": 16,
-   "kept": 0
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "Epifi / Fi Money": {
    "status": "empty",
@@ -556,12 +556,12 @@
   },
   "Stripe": {
    "status": "ok",
-   "fetched": 717,
+   "fetched": 716,
    "kept": 0
   },
   "Swiggy": {
    "status": "ok",
-   "fetched": 121,
+   "fetched": 122,
    "kept": 0
   },
   "Target": {
